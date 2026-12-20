@@ -1,2 +1,22 @@
 @import "tailwindcss";
 @import "../styles/tokens.css";
+@import "../styles/motion.css";
+
+@layer base {
+  body {
+    @apply min-h-screen bg-background font-sans text-foreground;
+    line-height: 1.42;
+  }
+
+  /* Use script-appropriate typography in Marathi and Hindi. */
+  body:lang(mr),
+  body:lang(hi),
+  :where([lang|="mr"], [lang|="hi"]) {
+    @apply font-devanagari;
+    line-height: 1.5;
+  }
+
+  ::selection {
+    @apply bg-subtle text-foreground;
+  }
+}

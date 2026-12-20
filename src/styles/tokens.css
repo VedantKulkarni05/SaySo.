@@ -1,4 +1,185 @@
 /*
- * Design tokens will be defined from the approved Figma design before
- * feature UI development. Keep shared Tailwind theme values here.
+ * SaySo design tokens — source: approved SaySo Figma design.
+ *
+ * Keep the palette and named theme scales here. Components should use
+ * semantic utilities (bg-background, text-foreground, rounded-card, etc.)
+ * rather than repeating Figma hex values and arbitrary dimensions.
  */
+@theme {
+  /* Colors — Figma: paper, surface, soft, ink, muted, rust, line. */
+  --color-background: #fff9f1;
+  --color-surface: #fffefc;
+  --color-subtle: #f6e9da;
+  --color-primary: #291b14;
+  --color-primary-foreground: #ffffff;
+  --color-muted: #65554b;
+  --color-accent: #a43f19;
+  --color-border: #e8d9cb;
+
+  /* Hero, dark surfaces and positive guidance. */
+  --color-hero-foreground: #291306;
+  --color-dark-surface: #2c2018;
+  --color-success: #235e49;
+  --color-success-surface: #e6f2e9;
+
+  /* Composer and verification notice surfaces. */
+  --color-composer: #fefcf8;
+  --color-composer-border: #e7d8c7;
+  --color-composer-action: #32241d;
+  --color-notice: #f1e5d5;
+
+  /* Typography — sizes and line heights from the approved screens. */
+  --text-caption: 0.8125rem;
+  --text-caption--line-height: 1.1875rem;
+  --text-label: 0.875rem;
+  --text-label--line-height: 1.25rem;
+  --text-nav: 0.9375rem;
+  --text-nav--line-height: 1.25rem;
+  --text-wordmark-compact: 1.625rem;
+  --text-wordmark-compact--line-height: 1.8125rem;
+  --text-wordmark-compact--letter-spacing: -0.0875rem;
+  --text-wordmark: 1.875rem;
+  --text-wordmark--line-height: 2.0625rem;
+  --text-wordmark--letter-spacing: -0.0875rem;
+  --tracking-wordmark-dot: -0.0625rem;
+  --text-control: 1rem;
+  --text-control--line-height: 1.375rem;
+  --text-body: 1rem;
+  --text-body--line-height: 1.42;
+  --text-body-lg: 1.125rem;
+  --text-body-lg--line-height: 1.42;
+  --text-question: 1.1875rem;
+  --text-question--line-height: 1.625rem;
+  --text-question--letter-spacing: -0.009375rem;
+  --text-hero-description: 1.25rem;
+  --text-hero-description--line-height: 1.8125rem;
+  --text-card-title: 1.375rem;
+  --text-card-title--line-height: 1.42;
+  --text-heading-compact: 1.9375rem;
+  --text-heading-compact--line-height: 1.42;
+  --text-heading: 2.75rem;
+  --text-heading--line-height: 1.42;
+  --text-display-compact: 2.875rem;
+  --text-display-compact--line-height: 3.125rem;
+  --text-display-compact--letter-spacing: -0.10625rem;
+  --text-display: 4.75rem;
+  --text-display--line-height: 5.375rem;
+  --text-display--letter-spacing: -0.2125rem;
+  --text-editorial-compact: 2.375rem;
+  --text-editorial-compact--line-height: 2.9375rem;
+  --text-editorial-compact--letter-spacing: -0.05625rem;
+  --text-editorial: 4.9375rem;
+  --text-editorial--line-height: 5.75rem;
+  --text-editorial--letter-spacing: -0.1375rem;
+
+  /* Guide and source section typography. */
+  --text-guide-heading-compact: 1.9375rem;
+  --text-guide-heading-compact--line-height: 2.375rem;
+  --text-guide-heading-compact--letter-spacing: -0.0625rem;
+  --text-guide-heading: 2.625rem;
+  --text-guide-heading--line-height: 3.125rem;
+  --text-guide-heading--letter-spacing: -0.0875rem;
+  --text-guide-step-compact: 1.1875rem;
+  --text-guide-step-compact--line-height: 1.6875rem;
+  --text-guide-step-compact--letter-spacing: -0.025rem;
+  --text-guide-step: 1.4375rem;
+  --text-guide-step--line-height: 1.8125rem;
+  --text-guide-step--letter-spacing: -0.03125rem;
+  --text-source-heading-compact: 1.8125rem;
+  --text-source-heading-compact--line-height: 1.42;
+  --text-source-heading: 2.6875rem;
+  --text-source-heading--line-height: 1.42;
+
+  /* Product preview typography. */
+  --text-preview-heading-compact: 1.9375rem;
+  --text-preview-heading-compact--line-height: 2.3125rem;
+  --text-preview-heading-compact--letter-spacing: -0.05625rem;
+  --text-preview-heading: 2.875rem;
+  --text-preview-heading--line-height: 3.3125rem;
+  --text-preview-heading--letter-spacing: -0.1rem;
+  --text-preview-wordmark-compact: 1.375rem;
+  --text-preview-wordmark-compact--line-height: 1.5rem;
+  --text-preview-wordmark-compact--letter-spacing: -0.0875rem;
+  --text-preview-wordmark: 1.5rem;
+  --text-preview-wordmark--line-height: 1.625rem;
+  --text-preview-wordmark--letter-spacing: -0.0875rem;
+  --text-preview-answer-compact: 1.25rem;
+  --text-preview-answer-compact--line-height: 1.625rem;
+  --text-preview-answer-compact--letter-spacing: -0.025rem;
+  --text-preview-answer: 1.375rem;
+  --text-preview-answer--line-height: 1.8125rem;
+  --text-preview-answer--letter-spacing: -0.025rem;
+
+  --text-body-emphasis: 1.0625rem;
+  --text-body-emphasis--line-height: 1.42;
+  --text-brand-purpose: 1.5625rem;
+  --text-brand-purpose--line-height: 1.42;
+  --text-footer-heading-compact: 1.875rem;
+  --text-footer-heading-compact--line-height: 2.3125rem;
+  --text-footer-heading-compact--letter-spacing: -0.05rem;
+  --text-footer-heading: 3.25rem;
+  --text-footer-heading--line-height: 3.875rem;
+  --text-footer-heading--letter-spacing: -0.10625rem;
+  --text-footer-accent-compact: 2.0625rem;
+  --text-footer-accent-compact--line-height: 2.5rem;
+  --text-footer-accent-compact--letter-spacing: -0.03125rem;
+  --text-footer-accent: 3.75rem;
+  --text-footer-accent--line-height: 4.5rem;
+  --text-footer-accent--letter-spacing: -0.06875rem;
+
+  /* Shape and elevation — reusable component dimensions. */
+  --radius-control: 0.625rem;
+  --radius-accordion: 0.75rem;
+  --radius-card: 1rem;
+  --radius-popover: 1.125rem;
+  --radius-panel: 1.5rem;
+  --radius-dialog: 1.25rem;
+  --radius-preview: 1.375rem;
+  --radius-preview-desktop: 1.75rem;
+  --radius-hero: 1.625rem;
+  --radius-pill: 6.25rem;
+  --shadow-nav: 0 4px 18px 0 #29170a1f;
+  --shadow-popover: 0 9px 28px 0 #29170a26;
+  --shadow-preview: 0 5px 16px 0 #29170a0d;
+
+  /* Keep Tailwind's standard 4px spacing scale for regular spacing. */
+  --spacing-control-y: 0.9375rem;
+  --spacing-gutter-mobile: 1.5rem;
+  --spacing-gutter-tablet: 3rem;
+  --spacing-section: 3.75rem;
+  --container-navbar: 76rem;
+  --container-content: 78rem;
+}
+
+@theme inline {
+  /* Figma's ink is both our default text and primary action color. */
+  --color-foreground: var(--color-primary);
+
+  /* The actual font variables are supplied by next/font in the root layout. */
+  --font-sans: var(--font-dm-sans), var(--font-noto-devanagari), system-ui, sans-serif;
+  --font-editorial: var(--font-fraunces), Georgia, serif;
+  --font-devanagari: var(--font-noto-devanagari), var(--font-dm-sans), sans-serif;
+}
+
+@utility footer-artwork-fade {
+  background-image: linear-gradient(
+    180deg,
+    var(--color-subtle) 0%,
+    color-mix(in srgb, var(--color-subtle) 96%, transparent) 20%,
+    color-mix(in srgb, var(--color-subtle) 30%, transparent) 43%,
+    transparent 65%,
+    transparent 100%
+  );
+}
+
+/* Desktop hero artwork tint, preserving the clear illustrated lower area. */
+@utility hero-readability-fade {
+  background-image: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--color-background) 97%, transparent) 0%,
+    color-mix(in srgb, var(--color-background) 95%, transparent) 46%,
+    color-mix(in srgb, var(--color-background) 90%, transparent) 61%,
+    color-mix(in srgb, var(--color-background) 12%, transparent) 76%,
+    transparent 100%
+  );
+}

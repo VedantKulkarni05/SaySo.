@@ -24,7 +24,7 @@ The planned stack for SaySo:
 | Area | Technologies |
 | --- | --- |
 | Frontend & Backend | Next.js, TypeScript |
-| Styling & UI | Tailwind CSS, Hugeicons |
+| Styling & UI | Tailwind CSS, Hugeicons, Lenis |
 | Data & Processing | Structured JSON, Python |
 | AI & Voice | Google Gemini, Sarvam AI |
 | Internationalization | next-intl |
