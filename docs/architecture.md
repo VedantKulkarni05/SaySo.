@@ -15,6 +15,7 @@
 | Path | Responsibility |
 | --- | --- |
 | `src/app/` | Next.js routes, layouts and route handlers. |
+| `src/features/landing/` | Landing page sections and static presentation copy. |
 | `src/features/schemes/` | Scheme discovery and details. |
 | `src/features/ask/` | Ask SaySo UI and feature logic. |
 | `src/features/eligibility/` | Eligibility form and deterministic rule evaluation. |
@@ -23,7 +24,7 @@
 | `src/components/layout/` | Shared page structure. |
 | `src/lib/` | Cross-feature utilities; provider secrets and retrieval stay in `src/lib/server/`. |
 | `src/types/` | Shared domain types when genuinely needed across features. |
-| `src/styles/tokens.css` | Future Figma-derived Tailwind v4 design tokens. |
+| `src/styles/tokens.css` | Figma-derived Tailwind v4 design tokens. |
 | `data/schemes/` | Human-verified, canonical scheme JSON files. |
 | `data/generated/` | Build output; not edited manually or committed. |
 | `pipeline/` | Independent Python data preparation workflow. |
@@ -52,7 +53,7 @@ The build script checks basic JSON object shape and concatenates records in dete
 
 | Route | Purpose |
 | --- | --- |
-| `/` | Home (initial placeholder exists). |
+| `/` | Home (hero, coverage, category previews and product preview implemented). |
 | `/schemes` | Scheme discovery. |
 | `/schemes/[slug]` | Scheme details. |
 | `/ask` | Ask SaySo. |
@@ -61,11 +62,11 @@ The build script checks basic JSON object shape and concatenates records in dete
 | `POST /api/stt` | Server-side Sarvam speech-to-text. |
 | `POST /api/tts` | Server-side Sarvam text-to-speech. |
 
-Only the home placeholder is implemented. Other route directories are reserved, not functional endpoints.
+The home route is implemented incrementally, including the hero, coverage strip, category previews and example conversation. Other route directories are reserved, not functional endpoints.
 
 ## Design system
 
-Tailwind v4 is initialized; token values are deliberately deferred until the approved Figma design is inspected. Centralize semantic colors, typography, spacing, radii and shadows in `src/styles/tokens.css` using Tailwind's CSS-first theme. Build shared primitives under `components/ui`; keep domain-specific compositions under `features`. Route pages compose features rather than holding business logic. Avoid duplicating styles or introducing abstractions before patterns emerge.
+Tailwind v4 uses the approved Figma-derived theme and font configuration. See [the design system](design-system.md) for token values and component conventions. Centralize semantic colors, typography, spacing, radii and shadows in `src/styles/tokens.css` using Tailwind's CSS-first theme. Build shared primitives under `components/ui`; keep domain-specific compositions under `features`. Route pages compose features rather than holding business logic. Avoid duplicating styles or introducing abstractions before patterns emerge.
 
 ## Planned tooling (not installed yet)
 

@@ -1,0 +1,119 @@
+/* Motion is an enhancement: all content stays visible without JavaScript. */
+:root {
+  --motion-instant: 160ms;
+  --motion-enter: 420ms;
+  --motion-overlay: 240ms;
+  --motion-ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --motion-distance: 0.75rem;
+  --motion-blur: 3px;
+}
+
+.skip-link {
+  position: fixed;
+  top: 0.75rem;
+  left: 0.75rem;
+  z-index: 60;
+}
+.skip-link:not(:focus) {
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+html {
+  scrollbar-gutter: stable;
+}
+
+/* Keep native scrolling within an open dialog, not the underlying page. */
+html:has(dialog[open]) {
+  overflow: hidden;
+}
+
+[data-scroll-target] {
+  scroll-margin-top: calc(var(--landing-header-height, 8.75rem) + 1rem);
+}
+#top[data-scroll-target] {
+  scroll-margin-top: 0;
+}
+
+@media (min-width: 64rem) {
+  [data-scroll-target] {
+    scroll-margin-top: calc(var(--landing-header-height, 7rem) + 1rem);
+  }
+  #top[data-scroll-target] {
+    scroll-margin-top: 0;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  /* Lenis controls scrolling only after its client-side initialization. */
+  html:not(.lenis) {
+    scroll-behavior: smooth;
+  }
+  html.lenis {
+    scroll-behavior: auto;
+  }
+
+  @keyframes sayso-rise {
+    from { transform: translateY(var(--motion-distance)); opacity: 0.88; }
+    to { transform: translateY(0); opacity: 1; }
+  }
+
+  @keyframes sayso-soft-enter {
+    from { transform: translateY(0.4rem); opacity: 0.8; filter: blur(var(--motion-blur)); }
+    to { transform: translateY(0); opacity: 1; filter: blur(0); }
+  }
+
+  @keyframes sayso-dialog-enter {
+    from { transform: translateY(0.5rem) scale(0.985); opacity: 0.65; }
+    to { transform: translateY(0) scale(1); opacity: 1; }
+  }
+
+  @keyframes sayso-backdrop-enter {
+    from { opacity: 0; backdrop-filter: blur(0); }
+    to { opacity: 1; backdrop-filter: blur(var(--motion-blur)); }
+  }
+
+  [data-reveal][data-revealed]:not(:focus-within) {
+    animation: sayso-rise var(--motion-enter) var(--motion-ease-out);
+  }
+
+  [data-reveal="blur"][data-revealed]:not(:focus-within),
+  .motion-suggested-question {
+    animation: sayso-soft-enter var(--motion-enter) var(--motion-ease-out);
+  }
+
+  .motion-example-change {
+    animation: sayso-soft-enter var(--motion-overlay) var(--motion-ease-out);
+  }
+
+  details[open] > .motion-faq-answer {
+    animation: sayso-rise var(--motion-overlay) var(--motion-ease-out);
+  }
+
+  .motion-dialog[open] {
+    animation: sayso-dialog-enter var(--motion-overlay) var(--motion-ease-out);
+  }
+  .motion-dialog[open]::backdrop {
+    backdrop-filter: blur(var(--motion-blur));
+    animation: sayso-backdrop-enter var(--motion-overlay) var(--motion-ease-out);
+  }
+
+  .motion-action:not(:disabled) {
+    transition-property: background-color, border-color, color, box-shadow, transform;
+    transition-duration: var(--motion-instant);
+    transition-timing-function: var(--motion-ease-out);
+  }
+  .motion-action:not(:disabled):active {
+    transform: scale(0.985);
+  }
+
+  @media (hover: hover) and (pointer: fine) and (min-width: 48rem) {
+    .motion-category:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-preview);
+    }
+  }
+}
