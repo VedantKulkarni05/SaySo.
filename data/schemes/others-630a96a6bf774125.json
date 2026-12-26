@@ -1,0 +1,22 @@
+{
+  "application": "The application for this scheme should be submitted through the MahaDBT portal using the registered MahaID.",
+  "benefits": [
+    "5+1 unit\nProject cost:\n5 goats/sheep @ Rs.12,000 — Rs.60,000/-\n1 buck/ram @ Rs.15,000 — Rs.15,000/-\nInsurance (12.75%) — Rs.9,562.50/-\nGST on insurance (18%) — Rs.1,721.25/-\nTotal cost: Rs.86,284/-.\nSubsidy:\nGeneral category (50%) — Rs.43,142/-\nSC/ST category (75%) — Rs.64,713/-\n10+1 unit\nProject cost:\n10 goats/sheep @ Rs.12,000 — Rs.1,20,000/-\n1 buck/ram @ Rs.15,000 — Rs.15,000/-\nInsurance (12.75%) — Rs.17,212.50/-\nGST on insurance (18%) — Rs.3,098.25/-\nTotal cost: Rs.1,55,311/-.\nSubsidy:\nGeneral category (50%) — Rs.77,656/-\nSC/ST category (75%) — Rs.1,16,483/-"
+  ],
+  "department": "Department of Animal Husbandry and Dairying",
+  "documents": [
+    "1. Farmer ID (AgriStack) - land details are fetched automatically, no need to upload 7/12 or 8A (10+1 unit - land-holder applicants)\n2. 5-year registered lease agreement - 10+1 unit, land less than 1 acre (not for forest-right holders)\n3. 7/12 extract with \"other rights\" entry or Annexure \"J\" certificate issued by Collector - forest-right holders\n4. UDID certificate (min. 40% disability) - physically disabled applicants, if not fetched automatically\n5. Ration Card (first page and page with family members’ names) - if not fetched automatically\n6. Caste certificate - SC/ST applicants, if not fetched automatically\n7. Marriage certificate / Grampanchayat Adhikari certificate - women applicants whose name has changed\n8. Certificate of membership of Mahila Bachat Gat (Women SHG) - women applicants who select 'Yes' for SHG member"
+  ],
+  "eligibility": [
+    "Landless (only for 5+1 unit)\nMarginal landholder (up to 1 ha)\nSmall landholder (1 to 2 ha)\nForest-right holders\nWomen SHG beneficiaries (from above)\nReservation: 5% for persons with disability; 50% for women ( and 5+1 unit), 30% for women ( and 10+1 unit)\nEligibility conditions: 1) No land condition for the 5+1 unit 2) For the 10+1 unit, minimum 1 acre owned or at least 5-year registered lease land required if land availability is less than 1 acre(not applicable to forest-right holders) 3) 2 years' experience in goat/sheep farming"
+  ],
+  "id": "others-630a96a6bf774125",
+  "source": {
+    "retrievedOn": "2026-12-24",
+    "title": "Distribution scheme for goat and sheep (5+1/10+1 sheep/goat)",
+    "url": "https://mahadbt2.maharashtra.gov.in/others"
+  },
+  "status": "verified",
+  "summary": "To provide supplementary/self-employment income to alandless, marginal and small farmers and women SHGs by distributing 5+1 or 10+1 goat/sheep units (with 3 years insurance)",
+  "verifiedOn": "2026-12-24"
+}

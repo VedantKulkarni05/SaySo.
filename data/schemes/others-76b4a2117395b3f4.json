@@ -1,0 +1,22 @@
+{
+  "application": "The application for this scheme should be submitted through the MahaDBT portal using the registered MahaID.",
+  "benefits": [
+    "Project cost:\n5000 day-old chicks @ Rs.50/bird — Rs.2,50,000/-\n1 month feed (3kg/bird x 5000 birds x Rs.30/kg) — Rs.4,50,000/-\nShed construction (semi-intensive, capped) — Rs.15,00,000/-\nEquipment — feed/water containers, egg nests, automation — Rs.6,68,000/-\nSolar unit (3kW) — Rs.1,32,000/-\nTotal cost: Rs.30,00,000/-.\nSubsidy:\nGeneral category (50%) — Rs.15,00,000/-\nSC/ST category (75%) — Rs.22,50,000/-"
+  ],
+  "department": "Department of Animal Husbandry and Dairying",
+  "documents": [
+    "1. Farmer ID (AgriStack) - land details are fetched automatically, no need to upload 7/12 or 8A (land-holder applicants)\n2. 7/12 extract with \"other rights\" entry or Annexure \"J\" certificate issued by Collector - forest-right holders\n3. 5-year registered lease agreement - land less than 20 gunthas, or landless educated unemployed (not for forest-right holders)\n4. Ration Card (first page and page with family members’ names) - if not fetched automatically\n5. UDID certificate (min. 40% disability) - physically disabled applicants, if not fetched automatically\n6. Marriage certificate / Grampanchayat Adhikari certificate - women applicants whose name has changed\n7. Caste certificate - SC/ST applicants, if not fetched automatically\n8. In-principle loan sanction from bank (loan cases) or one-month bank statement showing own contribution (self-finance)\n9. Grampanchayat NOC\n10. Certificate of membership of Mahila Bachat Gat (Women SHG) - women applicants who select 'Yes' for SHG member"
+  ],
+  "eligibility": [
+    "Marginal landholders\nSmall landholders\nForest-right holders\nEducated unemployed\nWomen SHG beneficiaries (from above)\nReservation: 5% for persons with Physical disability; 50% for women (benefit extended to other categories if sufficient women applicants are not available)\nEligibility conditions: 1) At least 20 gunthas owned, or 5-year registered lease land if land availability is less than 20 gunthas, (not applicable to forest-right holders) 2) At least 2 years' experience in poultry farming"
+  ],
+  "id": "others-76b4a2117395b3f4",
+  "source": {
+    "retrievedOn": "2026-12-24",
+    "title": "Entrepreneurship development through 5000 poultry bird projects for egg production",
+    "url": "https://mahadbt2.maharashtra.gov.in/others"
+  },
+  "status": "verified",
+  "summary": "To promote commercial layer-poultry entrepreneurship by supporting a 5000-bird egg-laying unit (day-old chicks, feed, shed, equipment, automation and solar power) for marginal/small farmers, educated unemployed and women SHGs.",
+  "verifiedOn": "2026-12-24"
+}

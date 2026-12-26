@@ -1,0 +1,23 @@
+{
+  "application": "The application for this scheme should be submitted through the MahaDBT portal using the registered MahaID.",
+  "benefits": [
+    "Tuition Fee and Exam Fees As per approved college fee structure"
+  ],
+  "department": "Tribal Development Department",
+  "documents": [
+    "Caste certificate issued by Competent authority.\nDomicile certificate of Maharashtra\nCollege admission receipt\nCaste Validity Certificate"
+  ],
+  "eligibility": [
+    "The student must belong to the Scheduled Tribe (ST) category.\nThe applicant must be a resident of Maharashtra and possess a valid domicile certificate.\nThe annual family income must be up to ₹2.50 lakhs. If the Central Government revises the income limit for the Post Matric Scholarship, the revised limit will be applicable.\nAdmission must be secured only through CAP or Government CET. Admissions through Management Quota, Institutional Level Quota, Spot Rounds, or Mock-up Rounds are not eligible.\nThe student must have passed SSC, HSC, or an equivalent examination from a recognized board or university.\nA Caste Validity Certificate is mandatory at the time of admission for professional courses.\nStudents studying in Deemed Universities or Private Self-Financing Universities are not eligible.\nST students from outside Maharashtra, even if studying within the state, are not eligible.\nEmployed students are eligible only if they have sanctioned unpaid leave for the duration of the course."
+  ],
+  "id": "college-e8da9daaa9fda1d8",
+  "renewal": "• The student have to pass the previous year examination\n• If student fails in any year then he is not paid the scholarship for that particular year",
+  "source": {
+    "retrievedOn": "2026-12-24",
+    "title": "Vocational Education Fee Reimbursement",
+    "url": "https://mahadbt2.maharashtra.gov.in/college-student"
+  },
+  "status": "verified",
+  "summary": "The scheme aims to provide financial assistance to students belonging to Scheduled Tribes (ST) pursuing vocational education and skill-based courses. The scheme supports eligible students by reimbursing course fees in recognized institutions, helping them acquire employable skills and continue their education without financial constraints",
+  "verifiedOn": "2026-12-24"
+}

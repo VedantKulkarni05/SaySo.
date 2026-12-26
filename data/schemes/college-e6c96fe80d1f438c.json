@@ -1,0 +1,23 @@
+{
+  "application": "The application for this scheme should be submitted through the MahaDBT portal using the registered MahaID.",
+  "benefits": [
+    "1) Tuition Fees and Exam Fees reimbursed to the concern Applicant vide Govt. Resolution dated 12/3/2007, since 2006-07 the Applicants who are admitted in professional courses through CAP round in the Govt., Govt. approved private non-aided and permanently non granted colleges are applicable to pay 50 % Tuition Fees & Exam Fees approved by Education Fee Committee.\n2) As per the GR dt.8 ’th July 2024, 100 % benefit will be applicable for girl Applicant. Tuition Fee and Exam Fee are paid 100% to applicants who’s studying in government/aided institutions in professional courses.\n3) Tuition Fee and Exam Fee are paid 50% to applicants who’s studying in non-government/unaided institutions in professional courses.\n4) Also those applicants are taken admission in Deemed University for professional courses won’t get benefit of scholarship / freeship.\n5) Start date of application is depending upon the applicant takes admission in college/Institute and End date of application is depend upon the last date of examination.(For 10 months - it will vary every academic year on admission date)\n6) For OBC Applicants studying in private un-aided institutions, fees structure of government aided institutions will be applicable only for Non – Professional courses (Tuition Fees, Exam Fees and other Fees)"
+  ],
+  "department": "OBC, VJNT & SBC Welfare Department",
+  "documents": [
+    "1. Caste certificate- should be issued by competent authority\n2. Income certificate / Non creamy layer certificate\n3. HSC or SSC marksheet or last examination marksheet.\n4. Gap certificate - Not mandatory but in case of gap it is mandatory.\n5. Declaration certificate of parents/guardians about number of children beneficiaries.\n6. If applicable father death certificate.\n7. CAP Allotment Letter (For Professional Courses)\n8. Caste Validity Certificate (For Professional Courses As Per GR Dated 31st July 2008) Exempted Professional courses to be identified\n9. Leaving Certificate\n10. Ration card for identify number of children’s in family"
+  ],
+  "eligibility": [
+    "Applicant must be an Indian National.\nApplicant must be a domicile/resident of Maharashtra.\nApplicant must belong to the Other Backward Class (OBC).\nAnnual family income (both parents together) must be ₹8,00,000 or less.\nStudent must be pursuing a post-matric course (i.e., class XI and above / courses approved by government/competent authority).\nApplicant must be admitted to a full-time course only.\nOpen / Distance / Virtual / Part-time courses are not eligible.\nAdmission through Management Quota / Institutional Level Quota is not eligible.\nApplicants should come through CAP round for only professional courses.\nThe applicant must have an Aadhaar-linked bank account for DBT."
+  ],
+  "id": "college-e6c96fe80d1f438c",
+  "renewal": "1) Applicant need to provide previous years marksheet.\n2) At a time Applicant can apply freeship for only one educational course and it will be applicable till he/she completes that educational course in specified time.\n3) Applicant need to pass each year of the specified educational year [In case of failure in a particular year he/she wont be provided reimbursement of tuition fees, Exam fees for that year].\n4) Applicant cannot take freeship for more than 2 professional courses.\n5) If due to any medical condition or due to any unforeseeable event the Applicant cannot appear in the annual examination, the head master of the college can approve or certify that if the Applicant would have appeared in the annual examination, he would have been able to pass the examination. This will be only allowed if the head of the institution is satisfied by the submission of medical proof or any other required sufficient proof that the Applicant presents to the college.",
+  "source": {
+    "retrievedOn": "2026-12-24",
+    "title": "Tuition Fees and Examination Fees to OBC Students",
+    "url": "https://mahadbt2.maharashtra.gov.in/college-student"
+  },
+  "status": "verified",
+  "summary": "The scheme aims to provide financial assistance to students belonging to Other Backward Classes (OBC) pursuing post-matric education. The scheme supports eligible students by reimbursing tuition and examination fees in recognized institutions, helping reduce financial burden and ensuring continuation of education.",
+  "verifiedOn": "2026-12-24"
+}

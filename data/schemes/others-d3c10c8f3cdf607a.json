@@ -1,0 +1,22 @@
+{
+  "application": "The application for this scheme should be submitted through the MahaDBT portal using the registered MahaID.",
+  "benefits": [
+    "Up to ₹1,500 for general courses; up to ₹2,500 for technical/medical/engineering courses."
+  ],
+  "department": "Department of Labour",
+  "documents": [
+    "Income Certificate/ITR Form 16, Bonafide, Original Textbook Bill,"
+  ],
+  "eligibility": [
+    "Children of registered labours with annual income not exceeding ₹5,00,000."
+  ],
+  "id": "others-d3c10c8f3cdf607a",
+  "source": {
+    "retrievedOn": "2026-12-24",
+    "title": "Textbook Financial Assistance Scheme",
+    "url": "https://mahadbt2.maharashtra.gov.in/others"
+  },
+  "status": "verified",
+  "summary": "Provides 50% assistance on actual purchase cost of textbooks for education from 11th Std onwards. Parental annual income limit: ₹5 Lakh.",
+  "verifiedOn": "2026-12-24"
+}

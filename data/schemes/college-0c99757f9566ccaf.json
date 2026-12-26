@@ -1,0 +1,23 @@
+{
+  "application": "The application for this scheme should be submitted through the MahaDBT portal using the registered MahaID.",
+  "benefits": [
+    "Tuition Fee and Exam Fees As per approved college fee structure"
+  ],
+  "department": "Tribal Development Department",
+  "documents": [
+    "Caste Certificate\nPrevious year's marksheet\nCaste Validity"
+  ],
+  "eligibility": [
+    "Applicable for ST only\nFamily annual income limit is RS. > 2,50,000. The student has to pass the previous year examination\nIf student fails in any year then he is not paid the scholarship for that particular year"
+  ],
+  "id": "college-0c99757f9566ccaf",
+  "renewal": "The student has to pass the previous year examination\nIf student fails in any year, then he is not paid the scholarship for that particular year",
+  "source": {
+    "retrievedOn": "2026-12-24",
+    "title": "Tuition Fee & Exam Fee for Tribal Students ( Freeship)",
+    "url": "https://mahadbt2.maharashtra.gov.in/college-student"
+  },
+  "status": "verified",
+  "summary": "The scheme aims to provide financial assistance to students belonging to Scheduled Tribes (ST) pursuing post-matric education. The scheme supports eligible students by covering tuition and examination fees in recognized institutions, helping reduce financial burden and ensure continuity of education.",
+  "verifiedOn": "2026-12-24"
+}

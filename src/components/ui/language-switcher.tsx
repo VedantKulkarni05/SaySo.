@@ -10,6 +10,8 @@ export type Locale = (typeof languages)[number]["locale"];
 
 type LanguageSwitcherProps = {
   locale: Locale;
+  onChange?: (locale: Locale) => void;
+  label?: string;
   /** Localized destinations are supplied by the routing layer once available. */
   hrefs?: Partial<Record<Locale, string>>;
 };
@@ -23,15 +25,28 @@ const focusClasses =
 export function LanguageSwitcher({
   locale,
   hrefs = {},
+  onChange,
+  label: groupLabel = "Choose language",
 }: LanguageSwitcherProps) {
   return (
     <div
       role="group"
-      aria-label="Choose language"
+      aria-label={groupLabel}
       className="inline-flex shrink-0 items-center gap-0.5 rounded-pill border border-border bg-background p-0.75"
     >
       {languages.map(({ locale: language, label }) => {
         const href = hrefs[language];
+
+        if (onChange) {
+          return (
+            <button key={language} type="button" lang={language} aria-pressed={language === locale}
+              onClick={() => onChange(language)}
+              className={`${optionClasses} ${focusClasses} ${language === locale
+                ? "bg-primary text-primary-foreground" : "text-foreground hover:bg-subtle"}`}>
+              {label}
+            </button>
+          );
+        }
 
         if (language === locale) {
           return (

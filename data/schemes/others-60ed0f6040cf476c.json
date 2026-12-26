@@ -1,0 +1,22 @@
+{
+  "application": "The application for this scheme should be submitted through the MahaDBT portal using the registered MahaID.",
+  "benefits": [
+    "Project cost:\n5 cows/buffaloes @ Rs.1,00,000 — Rs.5,00,000/-\nInsurance (3 years) — Rs.60,180/-\nShed construction — Rs.3,00,000/-\nEquipment (chaff cutter, milking machine, etc.) — Rs.2,75,000/-\nTotal cost: Rs.11,35,180/-.\nSubsidy:\nGeneral category (50%) — Rs.5,67,590/-\nSC/ST category (75%) — Rs.8,51,385/-"
+  ],
+  "department": "Department of Animal Husbandry and Dairying",
+  "documents": [
+    "1. Farmer ID (AgriStack) - land details are fetched automatically, no need to upload 7/12 or 8A (land-holder applicants)\n2. 5-year registered lease agreement - land less than 1 acre (not for forest-right holders)\n3. 7/12 extract with \"\"other rights\"\" entry or Annexure \"\"J\"\" certificate issued by Collector - forest-right holders\n4. UDID certificate (min. 40% disability) - physically disabled applicants, if not fetched automatically\n5. Ration Card (first page and page with family members’ names) - if not fetched automatically\n6. Caste certificate - SC/ST applicants, if not fetched automatically\n7. Marriage certificate / Grampanchayat Adhikari certificate / self-declaration of change in name - women applicants whose name has changed\n8. Certificate of membership of Mahila Bachat Gat (Women SHG) - women applicants who select 'Yes' for SHG member"
+  ],
+  "eligibility": [
+    "Marginal landholders (up to 1 ha)\nSmall landholders (1 to 2 ha) Forest-right holders Women SHG beneficiaries (from above) Reservation: 5% for persons with disability; 30% for women Eligibility conditions: 1) 1 acre owned, or at least 5-year registered lease land if land available is less than 1 acre required (not applicable to forest-right holders) 2)2 years' experience is required in Animal Husbandry and Dairy farming"
+  ],
+  "id": "others-60ed0f6040cf476c",
+  "source": {
+    "retrievedOn": "2026-12-24",
+    "title": "Entrepreneurship development through 5 dairy cow/buffalo rearing projects",
+    "url": "https://mahadbt2.maharashtra.gov.in/others"
+  },
+  "status": "verified",
+  "summary": "To develop dairy-farming entrepreneurship among marginal/small farmers and women SHGs by supporting a 5-animal (cow/buffalo) unit — with shed and equipment and 3-year insurance — thereby scaling up milk production and rural income through Entrepreneurship development",
+  "verifiedOn": "2026-12-24"
+}

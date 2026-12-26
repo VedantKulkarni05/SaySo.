@@ -1,0 +1,23 @@
+{
+  "application": "The application for this scheme is submitted through the MahaDBT portal by the concerned institution.",
+  "benefits": [
+    "• Students studying in class 5-7 std. get Rs.60 per month for up to 10 months.\n• Students studying in class 8-10th std get Rs.100 per month for up to 10 months\n• Disbursement will happen in two instalments.\nNote: No extra benefit for more than 10 months. For less than 10 months, the beneficiary will be paid for only the no. of months he attended school from the date of admission."
+  ],
+  "department": "Social Justice and Special Assistance",
+  "documents": [
+    "Domicile Certificate\nCaste Certificate"
+  ],
+  "eligibility": [
+    "• The student should be a girl child and should belong to the Schedule Caste category\n• No Income Limit\n• Student must be a resident of Maharashtra\n• All board student except Self-Financed student school is eligible for the scheme\n• The student should be studying in Government schools or Government aided schools.\n• If student gets fail for the year, he is not eligible till she passes the class\n• For the second installment, attendance is 60% mandatory for the current academic year."
+  ],
+  "id": "school-59747ba9683b82c3",
+  "renewal": "Renewal applications same eligibility criteria of new application need to follow.",
+  "source": {
+    "retrievedOn": "2026-12-24",
+    "title": "Savitribai Phule Scholarship Scheme for Scheduled Caste girls students studying in 5th to 7th and 8th to 10th STD",
+    "url": "https://mahadbt2.maharashtra.gov.in/school-student"
+  },
+  "status": "verified",
+  "summary": "The Savitribai Phule Scholarship for Scheduled Caste girl students, implemented by the Social Justice and Special Assistance Department of Maharashtra through the MahaDBT portal, aims to promote education among SC girls studying in Classes 5th to 10th. The scheme provides financial assistance to eligible students to encourage continued schooling and reduce dropout rates.",
+  "verifiedOn": "2026-12-24"
+}

@@ -31,7 +31,7 @@ export function RadioGroup({
       <legend className="mb-2 text-body font-semibold">{legend}</legend>
       <div className="flex flex-wrap gap-2">
         {options.map((option) => (
-          <label key={option.value} className="min-w-20 flex-1">
+          <label key={option.value} className="relative min-w-20 flex-1">
             <input
               type="radio"
               name={name}

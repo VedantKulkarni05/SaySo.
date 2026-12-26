@@ -1,0 +1,22 @@
+{
+  "application": "The application for this scheme should be submitted through the MahaDBT portal using the registered MahaID.",
+  "benefits": [
+    "Maintenance Allowance is provided as per Group I, Group II, Group III, Group IV per month from date of admission to date of exam (max 10 months)\nDay Scholar: (Amount in Rupees per month)\nGroup I 550\nGroup II 530\nGroup III 300\nGroup IV 230\nHosteller (Amount in Rupees per month)\nGroup I 1200\nGroup II 820\nGroup III 570\nGroup IV 380\n2. Additional allowances for SC students with disabilities (Type wise disabilities) as mentioned in GR are as follows,\nType of Disability Allowances (Rs per month) Remark\nBlindness/Low vision\nGrp I & II – 150/-\nGrp III – 125/-\nGrp IV – 100/- As per GR (A) of additional allowances\nLeprosy cured All Groups:\nTransportation Allowance up to 100/- (Students residing outside hostel campus)\nEscort Allowance 100/-\nSpecial Pay allowance for hostel employees as care takers. 100/- As per GR (B, C, D) of additional allowances\nHearing Impaired All Groups:\nTransportation Allowance up to 100/- (Students residing outside hostel campus)\nAs per GR (B) additional allowances\nLocomotor Disability All Groups:\nTransportation Allowance up to 100/- (Students residing outside hostel campus)\nAs per GR (B) additional allowances\nMental Retardation/ Mental Illness All Groups:\nTransportation Allowance up to 100/- (Students residing outside hostel campus)\nEscort Allowance 100/-\nSpecial Pay allowance for hostel employees as care takers. 100/-\nExtra Coaching allowance 150/- As per GR (B, C, D, E) of additional allowances\nOrthopedic Disability All Groups:\nTransportation Allowance up to 100/- (Students residing outside hostel campus)\nEscort Allowance 100/-\nSpecial Pay allowance for hostel employees as care takers. 100/- As per GR (B, C, D) of additional allowances\n3. In addition to the maintenance allowance all mandatory fees/ compulsory payable fees i.e. (Tuition Fees, Exam Fees & other Fees) by the student to the institutes are covered under this scheme."
+  ],
+  "department": "Social Justice and Special Assistance",
+  "documents": [
+    "Income Certificate (Provided by Tahsildar)\nCast Certificate.\nMark sheet for last appeared examination\nMark sheet for SSC or HSC\nFather date Certificate (if required)\nGap & Self Declaration (if required)\nHostel Certificate (if required)\nHusband Income Certificate (if girl is married)"
+  ],
+  "eligibility": [
+    "The parents/Guardian annual income shall be less than or equal to Rs. 2,50,000.\nStudent category shall belong to Scheduled caste or Navbouddha\nStudents shall belong to resident of Maharashtra\nStudents should pass SSC/equivalent Matric.\nFailure: if students fail first time, then they should avail themselves of Exam fees & maintenance allowance. If fails second time in same class, then he/she will not get any allowance and after two drops he will pass and go to next class then he will be eligible.\nIn case of students studying outside of Maharashtra then same rules are applicable as per GOI.\nOnly 2 professional Courses are allowed."
+  ],
+  "id": "college-45092fab7528c02f",
+  "source": {
+    "retrievedOn": "2026-12-24",
+    "title": "Government of India Post-Matric Scholarship",
+    "url": "https://mahadbt2.maharashtra.gov.in/college-student"
+  },
+  "status": "verified",
+  "summary": "The Government of India Post-Matric Scholarship provides financial assistance to students belonging to Scheduled Castes (SC) and Neo-Buddhist categories in Maharashtra to pursue education beyond Class 10. The scheme aims to promote higher education and reduce dropout rates by offering reimbursement of tuition fees, examination fees, and other admissible academic expenses, along with a maintenance allowance.",
+  "verifiedOn": "2026-12-24"
+}

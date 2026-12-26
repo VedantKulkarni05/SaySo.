@@ -1,0 +1,22 @@
+{
+  "application": "The application for this scheme should be submitted through the MahaDBT portal using the registered MahaID.",
+  "benefits": [
+    "Quota\nSr.No. | Type | District (Quota)\n1 | Student whose Parents are Small Land Holder Farmer / Registered Labour | All Eligible Students\n2 | Economically Backward Class Student (Annual Family Income - upto 1 Lakh) | All Eligible Students\n3 | Economically Backward Class Student (Annual Family Income - More than 1 Lakh to 8 Lakhs) | 500 Students for Each District (33% Seats are reserved for Female Students, Professional Course-wise Merit)\nSr. No | Allowance | Students pursuing higher education in cities including Mumbai city, Mumbai suburbs, Navi Mumbai, Thane, Pune, Pimpri Chinchwad and Nagpur | Students pursuing higher education in other revenue divisional cities and remaining C class municipal areas | Students pursuing higher education in other districts | Students pursuing higher education in Talukas\n1 | Food Allowance | 32,000 | 28,000 | 25,000 | 23,000\n2 | Residence Allowance | 20,000 | 15,000 | 12,000 | 10,000\n3 | Subsistence Allowance | 8,000 | 8,000 | 6,000 | 5,000\nTotal Amount | 60,000 | 51,000 | 43,000 | 38,000"
+  ],
+  "department": "Department of Animal Husbandry",
+  "documents": [
+    "a). Mark sheet of 10th(S.S.C) & Onwards.\nb). Domicile Certificate of Maharashtra State.\nc). Register Labor Certificate / Alpabhudharak (Marginal Land Holder) Certificate ( In case of not a child of Alpabudharak or Registered Labour then family Annual Income Certificate ).\nd). Undertaking “In current year, not more than 2 beneficiaries from family”.\ne). CAP Related document.\nf). Hosteller documents (In case of private hostel or Paying Guest, Agreement with owner will be required.\ng). Attendance Certificate.\nh). Previous year Mark sheet.\ni). Gap Related Documents (if Gap is there)"
+  ],
+  "eligibility": [
+    "Applicant should have Nationality of India.\nCandidate should be Domicile of Maharashtra State.\nApplicant should be ”Bonafide Student of Institute” and admitted for Professional and Technical course (Graduation / Post Graduation Degree) as mentioned in GR.\nDeemed University and Private university is not applicable.\nCandidate should be admitted through Centralized Admission Process (CAP).\nApplicant should not avail any other Maintenance Allowance Scheme.\nFor current Academic Year, Only 2 child from family are allowed for benefit of scheme.\nApplicant should be child of Registered Labour or Child of Alpabhudharak or Both / Total Annual Income of Family / Guardian should not be more than 6 Lakhs.\nMinimum 50 % attendance in previous semester (Exception for fresh admitted in College).\nDuring course duration, candidate should not have a gap of 2 years.\nApplicant should be Hosteller.\nShould not avail maintenance allowance of any other scheme.\nCandidates are eligible those who have taken an admission under general category.\nApplicant should attempt every semester or annual exam."
+  ],
+  "id": "college-872f696b838730b2",
+  "source": {
+    "retrievedOn": "2026-12-24",
+    "title": "Dr Panjabrao Deshmukh Hostel Maintenance Allowance",
+    "url": "https://mahadbt2.maharashtra.gov.in/college-student"
+  },
+  "status": "verified",
+  "summary": "The Panjabrao Deshmukh Vastigruh Nirvah Bhatta Yojana is designed to provide financial assistance to eligible students towards their accommodation and daily living expenses during the course of their education. Under this scheme, students who are unable to access hostel facilities or who reside away from their native place for pursuing higher education are granted a maintenance allowance to support their lodging and related expenses.",
+  "verifiedOn": "2026-12-24"
+}

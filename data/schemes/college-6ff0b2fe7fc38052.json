@@ -1,0 +1,22 @@
+{
+  "application": "The application for this scheme should be submitted through the MahaDBT portal using the registered MahaID.",
+  "benefits": [
+    "Sr. No. | Type | Income Limit | Course | Student | Tuition Fee | Exam Fee | Other Fee | Development Fee\n1 | Scholarship | Upto 8 Lakhs | Professional | Male | 50% | 50% | 0% | 0%\n2 | Female | 100% | 100% | 0% | 0%"
+  ],
+  "department": "Directorate of Technical Education",
+  "documents": [
+    "For Fresh Application-\na) Mark sheet of 10th (S.S.C) & Onwards.\nb) Domicile Certificate of Maharashtra State.\nc) Previous Year Family Annual Income certificate.\nd) Undertaking \"In current year, not more than 2 beneficiary from family\".\ne) CAP Related document.\nFor Renewal Application-\na) Previous Year Family Annual Income certificate\nb) Previous Year Marksheet."
+  ],
+  "eligibility": [
+    "As per the GR Dated 07th Oct 2017, 01st March 2018, 31st March 2018, 11th July 2019, 08 July 2024\nApplicant should have Nationality of India.\nCandidate should be Domicile of Maharashtra State.\nApplicant should be ”Bonafide Student of Institute” and admitted for Professional and Technical course (Diploma / Graduation / Post Graduation Degree) as mentioned in GR.\nDeemed University and Private university is not applicable.\nCandidate should be admitted through Centralized Admission Process (CAP).\nApplicant should not avail any other scholarship/stipend.\nFor current Academic Year, Only 2 child from family are allowed for benefit of scheme.\nThe Total Annual Income of Family / Guardian should not be more than 8 Lakhs.\nMinimum 50 % attendance in previous semester (Exception for first semester fresh admitted Student ).\nDuring course duration, candidate should not have a gap of 2 or more than 2 years."
+  ],
+  "id": "college-6ff0b2fe7fc38052",
+  "source": {
+    "retrievedOn": "2026-12-24",
+    "title": "Rajarshi Chhatrapati Shahu Maharaj Shikshan Shulkh Shishyavrutti Scheme",
+    "url": "https://mahadbt2.maharashtra.gov.in/college-student"
+  },
+  "status": "verified",
+  "summary": "The Rajarshi Chhatrapati Shahu Maharaj Shikshan Shulkh Shishyavrutti Yojana aims to provide financial assistance to students belonging to the Economically Backward Class (EBC) and Economically Weaker Section (EWS). Under this scheme, eligible students who secure admission through the Centralized Admission Process (CAP) conducted by the Government of Maharashtra can receive support for pursuing Diploma, Degree, and Postgraduate courses in technical and professional fields",
+  "verifiedOn": "2026-12-24"
+}

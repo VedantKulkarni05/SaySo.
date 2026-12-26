@@ -1,0 +1,22 @@
+{
+  "application": "The application for this scheme should be submitted through the MahaDBT portal using the registered MahaID.",
+  "benefits": [
+    "\"Slab-based reimbursement of hospitalisation/treatment expense: ₹10,000–25,000 → ₹5,000; ₹25,000–50,000 → ₹10,000; ₹50,001–75,000 → ₹15,000; ₹75,001–1,00,000 → ₹20,000; ₹1,00,001–2,00,000 → ₹25,000; above ₹2,00,001 → ₹25,000 (capped).\""
+  ],
+  "department": "Department of Labour",
+  "documents": [
+    "\"Hospital Bills / Treatment Receipts * Medical Report / MLC / Surgeon Certificate Operation Discharge Summary * \""
+  ],
+  "eligibility": [
+    "Registered labour or family member undergoing critical illness treatment."
+  ],
+  "id": "others-7b497574375e5c01",
+  "source": {
+    "retrievedOn": "2026-12-24",
+    "title": "Serious Illness Treatment Assistance Scheme",
+    "url": "https://mahadbt2.maharashtra.gov.in/others"
+  },
+  "status": "verified",
+  "summary": "Financial assistance for medical treatment expenses incurred by workers/dependents. (Note: Previous ₹5,000 assistance for ₹10k–₹25k expenses is proposed to be canceled).",
+  "verifiedOn": "2026-12-24"
+}

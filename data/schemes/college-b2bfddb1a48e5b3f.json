@@ -1,0 +1,22 @@
+{
+  "application": "The application for this scheme should be submitted through the MahaDBT portal using the registered MahaID.",
+  "benefits": [
+    "Exam Fee and Tution Fee"
+  ],
+  "department": "Directorate of Higher Education",
+  "documents": [
+    "Domicile certificate issued by the competent authority.\nPrevious year's marksheet.\nBonafide certificate."
+  ],
+  "eligibility": [
+    "This scheme is applicable to minority students studying from the first year to the final year of recognized courses after Class 12 (Arts, Commerce, and Science). The student must be a resident of the State of Maharashtra and must have passed the Higher Secondary Certificate (HSC) examination from Maharashtra State. A student receiving a scholarship under this scheme cannot avail the benefit of any other scholarship or stipend. The annual income of the parents should be ₹8.00 lakh or less. For renewal, the student must have taken admission to the next academic year. Under this scheme, 30% of the scholarships will be reserved for female students. If it is found that a student has obtained the scholarship based on incorrect information, the scholarship of that student will be cancelled immediately."
+  ],
+  "id": "college-b2bfddb1a48e5b3f",
+  "source": {
+    "retrievedOn": "2026-12-24",
+    "title": "Free Professional Education Scheme for Girls - Higher Education",
+    "url": "https://mahadbt2.maharashtra.gov.in/college-student"
+  },
+  "status": "verified",
+  "summary": "Providing assistance to girls for professional education.",
+  "verifiedOn": "2026-12-24"
+}

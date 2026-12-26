@@ -1,0 +1,22 @@
+{
+  "application": "The application for this scheme should be submitted through the MahaDBT portal using the registered MahaID.",
+  "benefits": [
+    "One-time assistance of ₹5,000 upon completing training and obtaining a permanent license."
+  ],
+  "department": "Department of Labour",
+  "documents": [
+    "Permanent Driving Licence, Training Fees Receipt"
+  ],
+  "eligibility": [
+    "Labour or family members completing training at a government-approved driving centre."
+  ],
+  "id": "others-7f5473efbb773b4f",
+  "source": {
+    "retrievedOn": "2026-12-24",
+    "title": "Driving Training Assistance Scheme",
+    "url": "https://mahadbt2.maharashtra.gov.in/others"
+  },
+  "status": "verified",
+  "summary": "A subsidy is provided to workers—or their family members—who obtain a permanent driving license after completing training at a government-recognized motor driving school.",
+  "verifiedOn": "2026-12-24"
+}

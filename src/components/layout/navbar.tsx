@@ -18,6 +18,7 @@ type NavbarProps = {
   /** Only expose destinations that have already been implemented. */
   availableSections?: readonly LandingSection[];
   askHref?: string;
+  schemePage?: boolean;
   className?: string;
 };
 
@@ -52,11 +53,13 @@ function SectionLink({
     );
   }
 
+  const linkClasses = `${classes} ${focusClasses} text-foreground transition-colors hover:text-accent motion-reduce:transition-none`;
+  if (id === "explore-schemes") {
+    return <Link href="/schemes" className={linkClasses}>{label}</Link>;
+  }
+
   return (
-    <a
-      href={`/#${id}`}
-      className={`${classes} ${focusClasses} text-foreground transition-colors hover:text-accent motion-reduce:transition-none`}
-    >
+    <a href={`/#${id}`} className={linkClasses}>
       {label}
     </a>
   );
@@ -71,6 +74,7 @@ export function Navbar({
   localeHrefs,
   availableSections = [],
   askHref,
+  schemePage = false,
   className = "",
 }: NavbarProps) {
   return (
@@ -122,6 +126,7 @@ export function Navbar({
 
       <nav
         aria-label="Page sections"
+        hidden={schemePage}
         className="mx-3 md:mx-6 lg:hidden"
       >
         <ul className="grid grid-cols-3">

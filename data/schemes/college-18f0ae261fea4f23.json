@@ -1,0 +1,23 @@
+{
+  "application": "The application for this scheme should be submitted through the MahaDBT portal using the registered MahaID.",
+  "benefits": [
+    "SSC Pass and Family income Less than or equal to 2,50,000 then As Per GOI scholarship.\nSSC Pass and Family income above 2,50,000 to Less than or up to 8,00,000 Lakh then 100 % reimbursement of Course Fee.\nSSC Fail and Family income up to 8,00,000 Lakh then 100 % reimbursement of Course Fee."
+  ],
+  "department": "Social Justice and Special Assistance",
+  "documents": [
+    "Required Documents As per GR\nAadhaar Card.\nRation Card.\nMark sheet SSC /HSC.\nPrevious year mark sheet for renewal.\nDomicile certificate.\nIncome certificate by competent authority.\nCaste certificate"
+  ],
+  "eligibility": [
+    "Admission taken through PPP scheme in Government Skill Development Institute or Private Institute and admitted through central Online Admission Process.\nNo scholarship for Management Quota Admission\nStudent should belong to Scheduled Caste Category (SC Category) and should provide caste certificate.\nOverall Family Income Limit should be Rs.8.00 lacs\nOrphan candidate requires Recommendation Letter.\nCandidate should not have taken any benefit for course previously from Government or Private ITI.\nCandidate should not have taken any benefit for training program sponsored by State / Central Government / Department / Local Body / Company or Corporation.\nDomicile of Maharashtra.\nAdmission taken for DGT, New Delhi or MSCVT approved courses.\nAttendance criteria is mandatory.\nCandidate need to attend each semester /annual exam. If any medical emergency then after recommendation by institute Regional Joint Director should certify or recommend.\nNon Satisfactory educational progress due to misconduct- Failure in academic year, not fulfilling attendance criteria if found then candidate will not be eligible for scholarship."
+  ],
+  "id": "college-18f0ae261fea4f23",
+  "renewal": "i) The student have to be on roll in next year.\nii) Attendance is As per DGT criteria.",
+  "source": {
+    "retrievedOn": "2026-12-24",
+    "title": "Vocational Training Fee reimbursement for the students belonging to Scheduled Caste category Students",
+    "url": "https://mahadbt2.maharashtra.gov.in/college-student"
+  },
+  "status": "verified",
+  "summary": "The scheme aims to provide financial assistance to students belonging to the Scheduled Caste category pursuing vocational training courses. The scheme supports eligible students by reimbursing training fees in recognized institutions, helping them acquire skill-based education and enhance employability.",
+  "verifiedOn": "2026-12-24"
+}

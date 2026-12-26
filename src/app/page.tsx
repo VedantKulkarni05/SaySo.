@@ -21,10 +21,10 @@ export default function Home() {
         Skip to main content
       </a>
       {/* On desktop, the sticky header shares the content grid cell so it floats over the hero. */}
-      <Navbar availableSections={availableSections} className="lg:col-start-1 lg:row-start-1 lg:self-start" />
+      <Navbar askHref="/ask" availableSections={availableSections} className="lg:col-start-1 lg:row-start-1 lg:self-start" />
       <div className="min-w-0 lg:col-start-1 lg:row-start-1">
         <main id="main-content" data-scroll-target tabIndex={-1} className="min-w-0 lg:pt-6">
-          <HeroSection suggestionHref="/#product-preview" />
+          <HeroSection askHref="/ask" eligibilityHref="/eligibility" suggestionHref="/ask?starter=discovery" />
           <CoverageStrip />
           <CategoriesSection />
           <ProductPreview />
@@ -32,7 +32,7 @@ export default function Home() {
           <SourcesSection />
           <FaqSection />
         </main>
-        <Footer availableSections={availableSections} artworkSrc="/artwork/HalftoneTajmahal.png" />
+        <Footer askHref="/ask" availableSections={availableSections} artworkSrc="/artwork/HalftoneTajmahal.png" />
       </div>
     </div>
   );

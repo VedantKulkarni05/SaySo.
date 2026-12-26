@@ -1,0 +1,55 @@
+{
+  "schemeId": "college-a98f7c6a6e52ca15",
+  "status": "draft",
+  "source": {
+    "retrievedOn": "2026-12-24",
+    "title": "Open Merit Scholarships in Junior College",
+    "url": "https://mahadbt2.maharashtra.gov.in/college-student"
+  },
+  "sourceSha256": "36bd08fe2c0c3a4df3fd5d5f998a5f94cc23664acb72f89c0b5005c758783716",
+  "criteria": [
+    {
+      "section": "eligibility",
+      "evidence": "Applicant must be studying in Class 11 or 12.",
+      "checks": [
+        {
+          "field": "currentClass",
+          "operator": "in",
+          "value": [
+            11,
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "section": "eligibility",
+      "evidence": "Applicant must have secured a minimum of 60 percent marks in the SSC examination in First Attempt.",
+      "checks": [
+        {
+          "field": "firstAttemptSscPercent",
+          "operator": "gte",
+          "value": 60
+        }
+      ]
+    },
+    {
+      "section": "eligibility",
+      "evidence": "The continuance of scholarships is subject to satisfactory progress and securing at least 50 % marks at the end of the first year of Junior College Beneficary Category - All Categories",
+      "when": "renewal",
+      "checks": [
+        {
+          "field": "class11Percent",
+          "operator": "gte",
+          "value": 50
+        }
+      ],
+      "manual": "Satisfactory progress needs confirmation beyond the marks check."
+    },
+    {
+      "section": "summary",
+      "evidence": "The Open Merit Scholarships in Junior College scheme provides financial assistance to academically meritorious students to support their continuation of education in Class 11 and 12. The scheme is awarded to students who have secured at least 60% marks in the SSC examination and are enrolled in recognized junior colleges within the state.",
+      "manual": "Confirm the recognised college and location criteria with MahaDBT."
+    }
+  ]
+}

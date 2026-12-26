@@ -1,0 +1,22 @@
+{
+  "application": "The application for this scheme should be submitted through the MahaDBT portal using the registered MahaID.",
+  "benefits": [
+    "Quota\nSr.No. | Type | District (Quota)\n1 | Student whose Parents are Small Land Holder Farmer / Registered Labour | All Eligible Students\n2 | Economically Backward Class Student (Annual Family Income - upto 1 Lakh) | All Eligible Students\n3 | Economically Backward Class Student (Annual Family Income - More than 1 Lakh to 8 Lakhs) | 500 Students for Each District (33% Seats are reserved for Female Students, Professional Course-wise Merit)\nSr. No | Allowance | Students pursuing higher education in cities including Mumbai city, Mumbai suburbs, Navi Mumbai, Thane, Pune, Pimpri Chinchwad and Nagpur | Students pursuing higher education in other revenue divisional cities and remaining C class municipal areas | Students pursuing higher education in other districts | Students pursuing higher education in Talukas\n1 | Food Allowance | 32,000 | 28,000 | 25,000 | 23,000\n2 | Residence Allowance | 20,000 | 15,000 | 12,000 | 10,000\n3 | Subsistence Allowance | 8,000 | 8,000 | 6,000 | 5,000\nTotal Amount | 60,000 | 51,000 | 43,000 | 38,000"
+  ],
+  "department": "Department of Agriculture (MCAER)",
+  "documents": [
+    "a) Mark sheet of 10th (S.S.C) & Onwards.\nb) Domicile Certificate of Maharashtra State.\nc) Register Labor Certificate / Alpabhudharak (Marginal Land Holder) Certificate ( In case of not a child of Alpabudharak or Registered Labour then family Annual Income Certificate ).\nd) Undertaking “In current year, not more than 2 beneficiary from family”.\ne) CAP Related document.\nf) Hosteller documents ( In case of private hostel or Paying Guest, Agreement with owner will be required."
+  ],
+  "eligibility": [
+    "Applicant must be an Indian National.\nApplicant must be a domicile/resident of Maharashtra.\nApplicants who are eligible for the Rajarshi Chhatrapati Shahu Maharaj Education Fee Scholarship Scheme are also eligible to apply for this scheme.\nApplicant must be “Bonafide Student of Institute” and the Institutes must be affiliated to Maharashtra Council of Agriculture and Research (MCAER) with Professional and Technical courses as mentioned in GR dated 07-10-2017 (MCAER courses).\nApplicant must have taken admission under the non-reserved category (General) / Socially and educationally backward (SEBC) category).\nApplicant must belong to the Economically Backward Class (EBC).\n\"Annual family income (both parents together) must be ₹8,00,000 or less.\nor Applicant should be a child of registered labor , child of Marginal Land Holder or both.\"\nOnly first two children in a family are eligible for the scheme.\nApplicant must have taken admission through the prescribed admission process (Centralized Admission Process / Government-approved procedure).\nThe applicant must be admitted to Government, Government-aided., Partially aided (stage-grant), Permanently unaided institutions under the jurisdiction of the Maharashtra Council of Agriculture and Research (MCAER).\nBenefits are not applicable to private self-financed / private / deemed universities.\nApplicant must be admitted to a full-time course only.\nMinimum 50% attendance is required in previous semester (Exception for first semester freshly admitted Student).\nApplicants who received the scholarship in the previous year can apply for renewal.\nThe applicant must not be receiving similar hostel/maintenance benefits under any other scheme.\nThe applicant must have an Aadhaar-linked bank account for DBT."
+  ],
+  "id": "college-e537c102b32885d5",
+  "source": {
+    "retrievedOn": "2026-12-24",
+    "title": "Dr Panjabrao Deshmukh Hostel Maintenance Allowance",
+    "url": "https://mahadbt2.maharashtra.gov.in/college-student"
+  },
+  "status": "verified",
+  "summary": "The Panjabrao Deshmukh Vastigruh Nirvah Bhatta Yojana is designed to provide financial assistance to eligible students towards their accommodation and daily living expenses during the course of their education. Under this scheme, students who are unable to access hostel facilities or who reside away from their native place for pursuing higher education are granted a maintenance allowance to support their lodging and related expenses.",
+  "verifiedOn": "2026-12-24"
+}

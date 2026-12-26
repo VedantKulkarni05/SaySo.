@@ -1,0 +1,22 @@
+{
+  "application": "The application for this scheme should be submitted through the MahaDBT portal using the registered MahaID.",
+  "benefits": [
+    "Project Cost\nRack Frame – Rs. 10,000/-\nPlastic Trays (25 Nos.) – Rs. 4,500/-\nWater Tank + Piping – Rs. 5,000/-\nPump & Misting/Irrigation System – Rs. 5,500/-\nGreenhouse/Shade Net – Rs. 10,000/-\nOther Equipment, Tools & Storage – Rs. 5,000/-\nTotal Project Cost: Rs. 40,000/-\nSubsidy\nGeneral Category (50%) – Rs. 20,000/-\nSC/ST Category (75%) – Rs. 30,000/-"
+  ],
+  "department": "Department of Animal Husbandry and Dairying",
+  "documents": [
+    "1. Farmer ID (AgriStack) - land details are fetched automatically, no need to upload 7/12 or 8A (land-holder applicants)\n2. 7/12 extract with \"other rights\" entry or Annexure \"J\" certificate issued by Collector - forest-right holders\n3. UDID certificate (min. 40% disability) - physically disabled applicants, if not fetched automatically\n4. Ration Card (first page and page with family members’ names) - if not fetched automatically\n5. Caste certificate - SC/ST applicants, if not fetched automatically\n6. Marriage certificate / Grampanchayat Adhikari certificate - women applicants whose name has changed\n7. NDLM certificate of min. 5 large animals / 10 goats-sheep\n8. Certificate of membership of Mahila Bachat Gat (Women SHG) - women applicants who select 'Yes' for SHG member"
+  ],
+  "eligibility": [
+    "Eligibility Criteria\nMarginal Landholders\nSmall Landholders\nForest Rights Holders\nWomen SHG Beneficiaries (from the above categories)\nReservation\n5% reservation for Persons with Disabilities (PwD).\n30% reservation for Women.\nEligibility Conditions\nOwnership of at least 5 large livestock or 10 goats/sheep is mandatory."
+  ],
+  "id": "others-2fad8181e0ddb477",
+  "source": {
+    "retrievedOn": "2026-12-24",
+    "title": "Fodder production through hydroponic technology",
+    "url": "https://mahadbt2.maharashtra.gov.in/others"
+  },
+  "status": "verified",
+  "summary": "To ensure round-the-year, water-efficient green fodder availability for small livestock holders by providing subsidy on hydroponic fodder-production units, since the technique uses 80-90% less water and yields fodder in 6-8 days in a small space.",
+  "verifiedOn": "2026-12-24"
+}

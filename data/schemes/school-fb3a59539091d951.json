@@ -1,0 +1,23 @@
+{
+  "application": "The application for this scheme is submitted through the MahaDBT portal by the concerned institution.",
+  "benefits": [
+    "1) 1st to 4th 100/PM for 10 months.\n2) 5th to 7th 150/PM for 10 months\n3) 8th to 10th Rs. 200/PM for 10 months\n4) Disbursement in two instalments.\nNote: No extra benefit for more than 10 months. For less than 10 months, the beneficiary will be paid for only the no. of months he attended school from the date of admission."
+  ],
+  "department": "Social Justice and Special Assistance",
+  "documents": [
+    "Domicile Certificate.\nIncome Certificate\nCaste Certificate."
+  ],
+  "eligibility": [
+    "Students must belong to the SC caste .\nStudents must be studying govt, govt aided or private non aided schools.\nNo Income limit\nStudents must be a resident of Maharashtra.\nFor second instalment 60% attendance is mandatory of current academic year.\nStudent must be of BPL category.\nAll board student except Self Finance student school are eligible for the scheme.\nIf student gets fail for the year he/she is not eligible till he/she pass the class."
+  ],
+  "id": "school-fb3a59539091d951",
+  "renewal": "Renewal applications same eligibility criteria of new application need to follow.",
+  "source": {
+    "retrievedOn": "2026-12-24",
+    "title": "Maharshi Vithhal Ramaji Shinde Pre matric Tuition fees and Examination fees to Backward Class students",
+    "url": "https://mahadbt2.maharashtra.gov.in/school-student"
+  },
+  "status": "verified",
+  "summary": "The scheme aims to provide financial assistance to students belonging to backward classes pursuing secondary education. The scheme supports eligible students by reimbursing tuition and examination fees, helping reduce financial burden and encouraging continuation of schooling. Benefits are granted as per prescribed eligibility criteria and are disbursed directly to beneficiaries through the Direct Benefit Transfer (DBT) system.",
+  "verifiedOn": "2026-12-24"
+}

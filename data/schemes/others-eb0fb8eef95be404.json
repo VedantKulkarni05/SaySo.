@@ -1,0 +1,23 @@
+{
+  "application": "The application for this scheme should be submitted through the MahaDBT portal using the registered MahaID.",
+  "benefits": [
+    "This scheme provides the financial assistance of Rs 2250/- per month per child."
+  ],
+  "department": "Women and Child Development Department",
+  "documents": [
+    "Child Photograph\nDomicile Certificate\nIncome Certificate\nBirth Certificate\nSchool Leaving Certificate\nPolice Report\nMedical Certificate\nCertificate from Gram Sevak\nUndertaking from Guardian / Relative / Foster Caregiver\nDeath Certificate of Parent(s) (if applicable)"
+  ],
+  "eligibility": [
+    "Child must be an Indian National.\nApplicant must be a domicile/resident of Maharashtra.\nChild's age must be less than 18 years.\nAnnual family income must be maximum up to 2,50,000\nChild must belong to at least one eligible category: Orphan\nSingle Parent\nFamily Crisis\nChild of Prisoner\nChild of Seriously Ill Parent\nDisabled (40%+)\nHIV/Cancer affected\nCOVID/Disaster affected\nBeggar home case\nStreet child / child labour\nOther vulnerable category\nMaximum 2 children per family allowed; exception flag for COVID and Disaster cases.\nAadhaar mandatory for Child and Parent/Guardian.\nIf Child's age is greater than 3 years, then it must be enrolled in school.\nAt the time of application, child must have minimum 6 months remaining before attaining 18 years of age.\nPriority is given to Below Poverty Line (BPL) families."
+  ],
+  "id": "others-eb0fb8eef95be404",
+  "renewal": "No Renewal Policy available.",
+  "source": {
+    "retrievedOn": "2026-12-24",
+    "title": "Krantijyoti Savitribai Phule Balsangopan Scheme",
+    "url": "https://mahadbt2.maharashtra.gov.in/others"
+  },
+  "status": "verified",
+  "summary": "The objective of this scheme is to provide family-based care and protection to children (18 years) who are Orphaned, Destitute, Homeless or in need of care and protection.\nInstead of placing them in institutions, the scheme aims to:\nProvide alternative family support (foster/kinship care)\nEnsure children grow in a family environment\nPromote their overall development (physical, emotional, educational)",
+  "verifiedOn": "2026-12-24"
+}

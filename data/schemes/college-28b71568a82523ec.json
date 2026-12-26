@@ -1,0 +1,23 @@
+{
+  "application": "The application for this scheme should be submitted through the MahaDBT portal using the registered MahaID.",
+  "benefits": [
+    "SSC Pass and Family income Less than or equal to 2,50,000 then As Per GOI scholarship.\nSSC Pass and Family income above 2,50,000 to Less than or up to 8,00,000 Lakh then 100 % reimbursement of Course Fee.\nSSc Fail and Family income up to 8,00,000 Lakh then 100 % reimbursement of Course Fee."
+  ],
+  "department": "Tribal Development Department",
+  "documents": [
+    "Required Documents As per GR\n1. Aadhaar Card\n2. Ration Card\n3. Mark sheet SSC / HSC\n4. Previous year mark sheet for renewal\n5. Domicile certificate\n6. Income certificate by competent authority\n7. Caste certificate and Caste validity certificate"
+  ],
+  "eligibility": [
+    "Student should belong to ST Category and also provide Caste Validity Certificate.\nOriginal Leaving Certificate / Transfer Certificate is Mandatory.\nScheme applicable for SSC Pass and SSC Fail.\nAdmission taken through PPP scheme in Government Skill Development Institute or Private Institute and admitted through central Online Admission Process.\nNo Fee reimbursement for Management Quota Admission.\nOverall Family Income will be considered (Father + Mother Income)\nCandidate should not have taken any benefit for course previously from Government or Private ITI.\nCandidate should not have taken any benefit for training program sponsored by State / Central Government / Department / Local Body / Company or Corporation.\nDomicile of Maharashtra\nAdmission taken for DGT, New Delhi or MSCVT approved courses\nBenefit applicable to only 2 children.\nAttendance criteria is mandatory.\nCandidate need to attend each semester /annual exam. If not after recommendation by Student and Institute, Project Officer integrated Tribal Development Project should certify or recommend.\nNon Satisfactory educational progress due to misconduct- Failure in academic year, not fulfilling attendance criteria if found then candidate will not be eligible for reimbursement."
+  ],
+  "id": "college-28b71568a82523ec",
+  "renewal": "i) The student have to be on roll in next year.\nii) Attendance is As per DGT criteria.",
+  "source": {
+    "retrievedOn": "2026-12-24",
+    "title": "Vocational Training Fee reimbursement for the students belonging to Scheduled Tribe Category",
+    "url": "https://mahadbt2.maharashtra.gov.in/college-student"
+  },
+  "status": "verified",
+  "summary": "The scheme aims to provide financial assistance to students belonging to the Scheduled Tribe (ST) category pursuing vocational training courses. The scheme supports eligible students by reimbursing training fees in recognized institutions, helping them acquire skill-based education and improve employability.",
+  "verifiedOn": "2026-12-24"
+}

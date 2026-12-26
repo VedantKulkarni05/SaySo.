@@ -1,0 +1,23 @@
+{
+  "application": "The application for this scheme should be submitted through the MahaDBT portal using the registered MahaID.",
+  "benefits": [
+    "As per the Government Resolution (GR) dated 8th July 2024, 100% Tuition and Examination Fees will be reimbursed to girl applicants studying in government/aided/non-government/unaided institutions offering professional courses.\nApplicants admitted to Deemed Universities for professional courses are also eligible for freeship benefits.\nThe application start date depends on the applicant’s date of admission to the institution, while the end date depends on the final examination date. (The application window typically remains open for around 10 months and varies every academic year.)"
+  ],
+  "department": "OBC, VJNT & SBC Welfare Department",
+  "documents": [
+    "Caste Certificate – Issued by a competent authority.\nIncome Certificate / Non-Creamy Layer Certificate.\nHSC or SSC Marksheet or the last examination marksheet.\nGap Certificate – Not mandatory, but required in case of an education gap.\nDeclaration by Parents/Guardians regarding the number of beneficiary children.\nCAP Allotment Letter – For professional course admissions.\nCaste Validity Certificate – As per GR dated 31st July 2008 (applicable only to specific professional courses; exempted courses to be identified).\nLeaving Certificate.\nRation Card – To identify the number of children in the family."
+  ],
+  "eligibility": [
+    "The scheme is applicable only to girl students from the OBC, EWS, and SEBC categories.\nThe total annual family income must be ₹8.00 lakh or less.\nAdmission must be obtained through the Centralized Admission Process (CAP).\nStudents admitted through management quota or institutional-level admissions are not eligible.\n\"Applicable only for recognized professional courses under Higher & Technical Education,\nMedical Education & Drugs, Agriculture/Animal Husbandry/Dairy/Fisheries, and Other Backward Bahujan Welfare Department.\"\n\"Eligible institutions include government colleges, aided institutions, partially aided colleges,\npermanent unaided colleges/polytechnics, public universities, their sub-centers, and government deemed universities.\"\nThe benefit applies to newly admitted students as well as students already enrolled (renewal cases).\nOrphan students (institutional and non-institutional) are also eligible.\nMust be a domicile of Maharashtra state.\n\"If the applicant fails in a particular academic year, she will receive the benefit for that year,\nbut will not be eligible again until she is promoted to the next academic year.\"\nIf the applicant changes the course from professional to non-professional, she will become ineligible for the scheme."
+  ],
+  "id": "college-13e66be733584c0f",
+  "renewal": "The applicant must provide the marksheet of the previous academic year.\nThe scheme is applicable to only one educational course at a time and is valid until completion of that course within the specified duration.\nThe applicant must pass every academic year. In case of failure, Tuition and Exam Fees will not be reimbursed for that year.\nIf the applicant is unable to appear for exams due to medical or unforeseen circumstances, the Head of the Institution can recommend fee reimbursement, provided sufficient medical or valid documentation is submitted and accepted.",
+  "source": {
+    "retrievedOn": "2026-12-24",
+    "title": "Payment of Tuition Fees and Examination Fees to OBC Girls Pursuing Professional Courses",
+    "url": "https://mahadbt2.maharashtra.gov.in/college-student"
+  },
+  "status": "verified",
+  "summary": "A scholarship scheme providing financial assistance to OBC girls pursuing professional courses by covering tuition and examination fees, enabling affordable access to higher education and supporting their continued education.",
+  "verifiedOn": "2026-12-24"
+}

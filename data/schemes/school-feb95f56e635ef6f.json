@@ -1,0 +1,23 @@
+{
+  "application": "The application for this scheme is submitted through the MahaDBT portal by the concerned institution.",
+  "benefits": [
+    "As per the norms of the Namankit School Scheme, the prescribed amount is paid to the reputed residential schools towards expenses such as school uniforms, notebooks, textbooks, shoes, socks, raincoats, undergarments, food, accommodation, tuition fees, admission fees, security deposits, educational fees, and other related expenses for the students."
+  ],
+  "department": "Tribal Development Department",
+  "documents": [
+    "1) Adhar card\n2) Parents Adhar card\n3) Cast Certificate\n4) Photo\n5) Income Certificate"
+  ],
+  "eligibility": [
+    "1. The student seeking to avail the benefits of the said scheme must belong to a Scheduled Tribe.\n2. The student must possess a valid Scheduled Tribe certificate.\n3. The maximum annual income of the student's family shall be ₹1,00,000 (Rupees One Lakh only)."
+  ],
+  "id": "school-feb95f56e635ef6f",
+  "renewal": "The renewal of each student's enrollment is carried out annually at the school level,PO level and ATC level.",
+  "source": {
+    "retrievedOn": "2026-12-24",
+    "title": "Namankit",
+    "url": "https://mahadbt2.maharashtra.gov.in/school-student"
+  },
+  "status": "verified",
+  "summary": "Since English is predominantly used in higher education, Scheduled Tribe students are facing difficulties in pursuing higher education and are finding it challenging to adapt to the changing educational environment. In the present era of globalization, the importance of English has increased significantly. Although the inclination of Scheduled Tribe students towards English-medium education is gradually increasing, obtaining education in reputed English-medium schools in urban areas is beyond their financial capacity.\nTherefore, it has become necessary to provide greater opportunities for Scheduled Tribe students to pursue education through the English medium. In view of this background, the scheme has been formulated to provide education to Scheduled Tribe students in reputed English-medium residential schools located in urban areas.",
+  "verifiedOn": "2026-12-24"
+}

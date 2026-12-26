@@ -1,0 +1,23 @@
+{
+  "application": "The application for this scheme is submitted through the MahaDBT portal by the concerned institution.",
+  "benefits": [
+    "Student studying in 1st to 4th class will Rs.100 per month for 10 months i.e. total Rs.1000 for an academic year.\nStudent studying in 5th to 7th class will get Rs.150 per month for 10 months i.e. total Rs.1500 for an academic year.\nStudent studying in 8th to 10th class will get Rs.200 per month for 10 months i.e. total Rs.2000 for an academic year."
+  ],
+  "department": "OBC, VJNT & SBC Welfare Department",
+  "documents": [
+    "No Document Required."
+  ],
+  "eligibility": [
+    "The student should be a resident of Maharashtra.\nThe student should belong to SBC or VJNT category.\nThe student should belong to below poverty line.\nThe student should be studying in 1st to 10th Grade\nThe student should be studying in a private unaided or permanently unaided school.\nDisbursement will be in two instalments for the second instalment 60% attendance of current academic year is mandatory.\nIf a student fails for the year, the student is not eligible till she passes the class.\nRenewal will have the same benefits and eligibility criteria"
+  ],
+  "id": "school-859cce1fa7596d31",
+  "renewal": "Renewal will have the same benefit and eligibility criteria",
+  "source": {
+    "retrievedOn": "2026-12-24",
+    "title": "Scheme for the reimbursement of tuition and examination fees for students belonging to VJNT and SBC categories from families below the poverty line studying in Standard 1 to 10th in private non-aided and permanently non-aided schools",
+    "url": "https://mahadbt2.maharashtra.gov.in/school-student"
+  },
+  "status": "verified",
+  "summary": "The scheme Payment of Tuition Fees and Examination Fees Scheme for VJNT and SBC students, implemented by the OBC, SEBC, VJNT & SBC Welfare Department of Maharashtra through the MahaDBT portal, aims to provide financial assistance to students belonging to Vimukta Jati and Nomadic Tribes (VJNT) and Special Backward Classes (SBC) pursuing education in recognized institutions. The scheme supports eligible students by reimbursing tuition and examination fees, helping reduce financial burden and ensuring continuity of education.",
+  "verifiedOn": "2026-12-24"
+}

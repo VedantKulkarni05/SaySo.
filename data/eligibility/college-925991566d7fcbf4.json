@@ -1,0 +1,63 @@
+{
+  "schemeId": "college-925991566d7fcbf4",
+  "status": "draft",
+  "source": {
+    "retrievedOn": "2026-12-24",
+    "title": "Rajarshri Chhatrapati Shahu Maharaj Merit Scholarship",
+    "url": "https://mahadbt2.maharashtra.gov.in/college-student"
+  },
+  "sourceSha256": "2114e92ccac3ae3b4aa454d7bc1b67e8b36c4fc8e8af9492c1ba30e3e71eebd1",
+  "criteria": [
+    {
+      "section": "eligibility",
+      "evidence": "Student should belong to SC",
+      "manual": "Show the SC requirement for private self-verification. Do not request caste."
+    },
+    {
+      "section": "eligibility",
+      "evidence": "There is no income limit for the Scholarship",
+      "note": "No income question."
+    },
+    {
+      "section": "eligibility",
+      "evidence": "Students must be Studying in 11th or 12th",
+      "checks": [
+        {
+          "field": "currentClass",
+          "operator": "in",
+          "value": [
+            11,
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "section": "eligibility",
+      "evidence": "Students should secure 75% and above in 10th",
+      "checks": [
+        {
+          "field": "class10Percent",
+          "operator": "gte",
+          "value": 75
+        }
+      ]
+    },
+    {
+      "section": "eligibility",
+      "evidence": "Student should be resident of Maharashtra",
+      "checks": [
+        {
+          "field": "maharashtraResident",
+          "operator": "eq",
+          "value": true
+        }
+      ]
+    },
+    {
+      "section": "benefits",
+      "evidence": "Under this scheme, the SC students who secured 75% or more than 75% marks in the SSC examination and takes admission in the 11th Std. will get scholarship @ Rs. 300 per month for 10 months for two years. I.e. in the 11th and 12th Std.",
+      "manual": "Confirm whether a new application in Class 12 is accepted."
+    }
+  ]
+}

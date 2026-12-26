@@ -1,0 +1,22 @@
+{
+  "application": "The application for this scheme should be submitted through the MahaDBT portal using the registered MahaID.",
+  "benefits": [
+    "Reimbursement of 50% of the approved MS-CIT fee for candidates scoring 60%+."
+  ],
+  "department": "Department of Labour",
+  "documents": [
+    "MKCL Admission Receipt, MS-CIT Certificate/Marksheet, Fees Receipt, Income Certificate/ITR Form 16,"
+  ],
+  "eligibility": [
+    "Registered labour or dependents scoring 60% or above in MS-CIT exam."
+  ],
+  "id": "others-2bad5daf366cc5ed",
+  "source": {
+    "retrievedOn": "2026-12-24",
+    "title": "MS-CIT Financial Assistance Scheme",
+    "url": "https://mahadbt2.maharashtra.gov.in/others"
+  },
+  "status": "verified",
+  "summary": "It is mandatory to secure a minimum of 60% or higher marks in the MS-CIT examination. A subsidy is available for such workers/dependents",
+  "verifiedOn": "2026-12-24"
+}

@@ -1,0 +1,22 @@
+{
+  "application": "The application for this scheme should be submitted through the MahaDBT portal using the registered MahaID.",
+  "benefits": [
+    "Admission Fee 100%\nSemester Fee 100%\nLibrary Fee 100%\nLaboratory Fee 100%"
+  ],
+  "department": "Directorate of Higher Education",
+  "documents": [
+    "Eligibility Certificate issued by collector and President of DSSA board.\nAdmission receipt\nDomicile certificate"
+  ],
+  "eligibility": [
+    "Students should be Son/Daughter/Wife/Widow of an EX-SERVICEMAN\nOnly government and aided college.\nMaharashtrian Students studying Out of Maharashtra cannot apply for this scheme."
+  ],
+  "id": "college-a2b6b93ea893cee5",
+  "source": {
+    "retrievedOn": "2026-12-24",
+    "title": "Education Concession to the Children of Ex-Servicemen",
+    "url": "https://mahadbt2.maharashtra.gov.in/college-student"
+  },
+  "status": "verified",
+  "summary": "This scheme aims to support the education of wards of ex-servicemen by providing financial assistance towards tuition and examination fees. The scheme is applicable to eligible students pursuing higher education in recognized institutions within the state, helping reduce the financial burden on families of ex-servicemen.",
+  "verifiedOn": "2026-12-24"
+}

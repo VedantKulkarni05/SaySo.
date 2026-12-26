@@ -1,0 +1,22 @@
+{
+  "application": "The application for this scheme should be submitted through the MahaDBT portal using the registered MahaID.",
+  "benefits": [
+    "A) Tuition Fees :-\nIncome Limit | Courses\n |  | Government | Non Government Aided | Partially Aided / UnAided | Permanent Unaided\nProfessional Courses\nUp to Rs. 2.50 Lakh | Girl with professional course | 100% | 100% | 100% | 100%\nBoy | 100% | 100% | 50% | 50%\n2.50 Up to Rs. 8 Lakh | Girl with professional course | 100% | 100% | 100% | 100%\nBoy | 50% | 50% | 50% | 50%\nB) Exam Fees :-\nIncome Up to Rs. 8 Lakh | Professional Course | Girl with professional course | 100%\nBoy | 50%"
+  ],
+  "department": "Department of Animal Husbandry",
+  "documents": [
+    "1. Mark sheet of 12th(H.S.C) & Onwards.\n2. Domicile Certificate of Maharashtra State.\n3. Family Annual Income certificate issued by authorized official.\n4. Undertaking “In current year, not more than 2 beneficiary from family”.\n5. CAP Related document.\n6. Attendance Certificate.\n7. Previous year Mark sheet.\n8. Gap Related Documents (if Gap is there)"
+  ],
+  "eligibility": [
+    "Applicant must be an Indian National.\nApplicant must be a domicile/resident of Maharashtra.\nApplicant must be “Bonafide Student of Institute” and the Institutes must be affiliated to Maharashtra Animal & Fishery Sciences University (MAFSU) and admitted for Professional and Technical course (Graduation / Post Graduation Degree - MAFSU Courses)\nApplicant must have taken admission under the non-reserved category (General) / Socially and educationally backward (SEBC) category).\nApplicant must belong to the Economically Backward Class (EBC).\nAnnual family income (both parents together) must be ₹8,00,000 or less.\nOnly first two children in a family are eligible for the scheme.\nApplicant must have taken admission through the prescribed admission process (Centralized Admission Process / Government-approved procedure).\nThe applicant must be admitted to Government, Government-aided., Partially aided (stage-grant), Permanently unaided institutions under the jurisdiction of the Maharashtra Animal & Fishery Sciences University .\nBenefits are not applicable to private self-financed / private / deemed universities.\nApplicant must be admitted to a full-time course only.\nOpen / Distance / Virtual / Part-time courses are not eligible.\nCourse and institution must be Approved by Government and Recognized by competent authorities such as AICTE, PCI, COA, MCI, NCTE, University, Education Board, etc."
+  ],
+  "id": "college-f5116b7bd1223874",
+  "source": {
+    "retrievedOn": "2026-12-24",
+    "title": "Rajarshi Chhatrapati Shahu Maharaj Shikshan Shulkh Shishyavrutti Scheme",
+    "url": "https://mahadbt2.maharashtra.gov.in/college-student"
+  },
+  "status": "verified",
+  "summary": "The Rajarshi Chhatrapati Shahu Maharaj Shikshan Shulkh Shishyavrutti Yojana aims to provide financial assistance to students belonging to the Economically Backward Class (EBC) and Economically Weaker Section (EWS). Under this scheme, eligible students who secure admission through the Centralized Admission Process (CAP) conducted by the Government of Maharashtra can receive support for pursuing Diploma, Degree, and Postgraduate courses in technical and professional fields",
+  "verifiedOn": "2026-12-24"
+}

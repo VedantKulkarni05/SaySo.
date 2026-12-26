@@ -1,0 +1,22 @@
+{
+  "application": "The application for this scheme should be submitted through the MahaDBT portal using the registered MahaID.",
+  "benefits": [
+    "90% grant (₹4,590) for a sewing machine priced at ₹5,100 for exam toppers."
+  ],
+  "department": "Department of Labour",
+  "documents": [
+    "Training Certificate, Machine Purchase Receipt"
+  ],
+  "eligibility": [
+    "Candidates ranking first in an MLWB-run or approved tailoring class examination."
+  ],
+  "id": "others-b9c952d5b6d5957a",
+  "source": {
+    "retrievedOn": "2026-12-24",
+    "title": "Sewing Machine Subsidy Scheme",
+    "url": "https://mahadbt2.maharashtra.gov.in/others"
+  },
+  "status": "verified",
+  "summary": "For workers or their dependents: It is mandatory to secure a first-class rank in the examination of a tailoring class conducted with the approval of the Board or the Government. The price of a 'Singer' sewing machine has been fixed at ₹5,100. This benefit is provided only once.",
+  "verifiedOn": "2026-12-24"
+}

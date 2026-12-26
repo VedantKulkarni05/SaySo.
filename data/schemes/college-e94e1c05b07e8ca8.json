@@ -1,0 +1,22 @@
+{
+  "application": "The application for this scheme should be submitted through the MahaDBT portal using the registered MahaID.",
+  "benefits": [
+    "As Per GR Dated 02.09.1986\n• Beneficiary Category: all category (only UG students)\n• 11-12th Rs. 100 per month.\n• After 12th Rs.100 per month.\n• Selection of Candidates is on Merit basis"
+  ],
+  "department": "Directorate of Higher Education",
+  "documents": [
+    "Previous Year Marksheet.\nEntitlement Card from Vidhyaniketan\nBonafied Certificate of admited College.\nDomicile Certificate."
+  ],
+  "eligibility": [
+    "Need to get 60% marks in 10th standard.\nNeed to passed 10th standard exam from The State Government Vidyanikethan only.\nMaharashtrian Students studying Out of Maharashtra cannot apply for this scheme.\nThe applicant must be a resident of the Maharashtra State."
+  ],
+  "id": "college-e94e1c05b07e8ca8",
+  "source": {
+    "retrievedOn": "2026-12-24",
+    "title": "Government Vidyaniketan Scholarship",
+    "url": "https://mahadbt2.maharashtra.gov.in/college-student"
+  },
+  "status": "verified",
+  "summary": "The aims to support meritorious students who have completed their education from Government Vidyaniketan institutions. The scheme provides financial assistance to eligible students pursuing higher education in recognized institutions, helping them continue their studies without financial constraints. Scholarships are awarded based on academic performance and prescribed eligibility criteria.",
+  "verifiedOn": "2026-12-24"
+}

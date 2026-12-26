@@ -1,0 +1,22 @@
+{
+  "application": "The application for this scheme should be submitted through the MahaDBT portal using the registered MahaID.",
+  "benefits": [
+    "For students in class 11th and 12th: INR 50 per month for ten months (Rs. 500 per Year)."
+  ],
+  "department": "School Education and Sports Department",
+  "documents": [
+    "SSC Mark sheet\nFor Renewal Standard 11th mark sheet"
+  ],
+  "eligibility": [
+    "Applicant must be studying in Class 11 or 12.\nApplicant must have secured a minimum of 60 percent marks in the SSC examination in First Attempt.\nThe continuance of scholarships is subject to satisfactory progress and securing at least 50 % marks at the end of the first year of Junior College Beneficary Category - All Categories"
+  ],
+  "id": "college-a98f7c6a6e52ca15",
+  "source": {
+    "retrievedOn": "2026-12-24",
+    "title": "Open Merit Scholarships in Junior College",
+    "url": "https://mahadbt2.maharashtra.gov.in/college-student"
+  },
+  "status": "verified",
+  "summary": "The Open Merit Scholarships in Junior College scheme provides financial assistance to academically meritorious students to support their continuation of education in Class 11 and 12. The scheme is awarded to students who have secured at least 60% marks in the SSC examination and are enrolled in recognized junior colleges within the state.",
+  "verifiedOn": "2026-12-24"
+}

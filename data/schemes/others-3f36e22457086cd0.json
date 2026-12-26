@@ -1,0 +1,22 @@
+{
+  "application": "The application for this scheme should be submitted through the MahaDBT portal using the registered MahaID.",
+  "benefits": [
+    "Subsidy: Interest subvention rate — 4% Cap per beneficiary — Rs.4,00,000/- Disbursed as Back-Ended Subsidy via DBT after full loan repayment — —"
+  ],
+  "department": "Department of Animal Husbandry and Dairying",
+  "documents": [
+    "1. Detailed Project Report (DPR) of animal husbandry / fodder development project\n2. Bank loan sanction letter\n3. Caste certificate - SC/ST applicants, if not fetched automatically\n4. Ration Card (first page and page with family members’ names) - if not fetched automatically"
+  ],
+  "eligibility": [
+    "Eligibility criteria Eligibility conditions: Have taken a bank loan and set up a goat/sheep/cow/buffalo/poultry rearing project or a fodder-processing/feed-manufacturing unit Should not have availed any other Central/State Government subsidy scheme for the same"
+  ],
+  "id": "others-3f36e22457086cd0",
+  "source": {
+    "retrievedOn": "2026-12-24",
+    "title": "Interest subsidy on loans taken for goat/sheep/cow/buffalo/poultry/ pig rearing, feed/fodder entrepreneurship",
+    "url": "https://mahadbt2.maharashtra.gov.in/others"
+  },
+  "status": "verified",
+  "summary": "To ease the loan-interest burden on entrepreneurs undertaking goat/sheep/cow/buffalo/pig/poultry rearing or feed-fodder projects, encouraging institutional credit uptake by offering a 4% interest subvention on timely loan repayment.",
+  "verifiedOn": "2026-12-24"
+}

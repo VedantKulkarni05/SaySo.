@@ -4,6 +4,7 @@ type SourceCardProps = {
   description?: string;
   href: string;
   label?: string;
+  newTabLabel?: string;
   linkLabel?: string;
   variant?: "default" | "compact";
 };
@@ -14,6 +15,7 @@ export function SourceCard({
   description,
   href,
   label = "Official source",
+  newTabLabel = "opens in a new tab",
   linkLabel = "Visit portal",
   variant = "default",
 }: SourceCardProps) {
@@ -21,7 +23,7 @@ export function SourceCard({
   const linkText = (
     <span className="text-label font-semibold text-success">
       {linkLabel} <Icon name="externalLink" size={16} className="inline-block align-middle" />
-      <span className="sr-only"> (opens in a new tab)</span>
+      <span className="sr-only"> ({newTabLabel})</span>
     </span>
   );
   return (

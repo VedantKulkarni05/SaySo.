@@ -5,9 +5,9 @@ import { Button, ButtonLink } from "@/components/ui/button";
 import { heroContent } from "../content";
 
 type HeroSectionProps = {
-  /** Supply destinations only once their respective pages exist. */
+  /** Enable Ask once its route exists. */
   askHref?: string;
-  eligibilityHref?: string;
+  eligibilityHref: string;
   /** Link to the product preview, or the future Ask flow with a prefilled question. */
   suggestionHref?: string;
 };
@@ -104,15 +104,9 @@ export function HeroSection({
               {heroContent.askLabel} <Icon name="arrowRight" size={16} />
             </Button>
           )}
-          {eligibilityHref ? (
-            <ButtonLink href={eligibilityHref} variant="secondary" className="whitespace-nowrap">
-              {heroContent.eligibilityLabel}
-            </ButtonLink>
-          ) : (
-            <Button disabled variant="secondary" title="Eligibility checking is not available yet" className="whitespace-nowrap">
-              {heroContent.eligibilityLabel}
-            </Button>
-          )}
+          <ButtonLink href={eligibilityHref} variant="secondary" className="whitespace-nowrap">
+            {heroContent.eligibilityLabel}
+          </ButtonLink>
         </div>
       </div>
 

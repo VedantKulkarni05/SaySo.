@@ -1,0 +1,23 @@
+{
+  "application": "The application for this scheme should be submitted through the MahaDBT portal using the registered MahaID.",
+  "benefits": [
+    "1. [Hostellers/Day Scholors] per Month-\nGroup 1 : 1200/550Rs,\nGroup 2 :820/530Rs,\nGroup 3 :570/300 Rs,\nGroup 4 :380/230 Rs\n2. In addition to above, Reader Allowance, for Blind Person, per Month:\nGroup1-2: 240 Rs,\nGroup 3 :200 Rs,\nGroup 4:160Rs\n3. Escort Allowance: 160 Rs/month\n4. Special Pay :160 Rs/Month. For Mentally retired, extra coaching: 240 Rs/Month\n5. Study Tours :1600 Rs/Anum\n6. Thesis Typing/Printing :1600/Anum\n7. Book Grant 1200 Rs/Annum"
+  ],
+  "department": "Tribal Development Department",
+  "documents": [
+    "• Caste Certificate\n• Income Certificate\n• Previous year's marksheet\n• Professional Course selected than caste validity certificate mandatory"
+  ],
+  "eligibility": [
+    "• Applicable for ST only\n• If Family Income <= 2,50,000, he will get the scholarship\n• Minimum 10th Pass\n• Back to back drop for 2 years he/she will not be allowed to fill form"
+  ],
+  "id": "college-217b9d6bfb783550",
+  "renewal": "• The student have to pass the previous year examination\n• If student fails in any year then he is not paid the scholarship for that particular year\n• The student has to apply for renewal of the scholarship",
+  "source": {
+    "retrievedOn": "2026-12-24",
+    "title": "Post Matric Scholarship Scheme (Government Of India )",
+    "url": "https://mahadbt2.maharashtra.gov.in/college-student"
+  },
+  "status": "verified",
+  "summary": "The scheme aims to provide financial assistance to students belonging to Scheduled Tribes (ST) pursuing post-matric education in recognized institutions. The scheme supports eligible students by covering tuition fees, examination fees, and maintenance allowances, helping them continue their education without financial constraints.",
+  "verifiedOn": "2026-12-24"
+}

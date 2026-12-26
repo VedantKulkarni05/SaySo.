@@ -1,0 +1,22 @@
+{
+  "application": "The application for this scheme should be submitted through the MahaDBT portal using the registered MahaID.",
+  "benefits": [
+    "Project Cost\nTMR Machine (300 kg/batch capacity) – Rs. 4,40,000/-\nTotal Project Cost: Rs. 4,40,000/-\nSubsidy\nGeneral Category (50%) – Rs. 2,20,000/-\nSC/ST Category (75%) – Rs. 3,30,000/-"
+  ],
+  "department": "Department of Animal Husbandry and Dairying",
+  "documents": [
+    "Required Documents\nUDID Certificate: Minimum 40% disability certificate (for physically disabled applicants, if not fetched automatically).\nRation Card: First page and the page containing family members' names (if not fetched automatically).\nCaste Certificate: Required for SC/ST applicants (if not fetched automatically).\nMarriage Certificate / Grampanchayat Adhikari Certificate: Required for women applicants whose names have changed.\nNDLM Certificate: Certificate confirming a minimum of 10 large animals or 50 goats/sheep.\nMahila Bachat Gat Membership Certificate: Required for women applicants who select \"Yes\" for Women SHG membership."
+  ],
+  "eligibility": [
+    "Eligibility Criteria\nLandless Beneficiaries\nMarginal Landholders\nSmall Landholders\nWomen SHG Beneficiaries (from the above categories). If sufficient women beneficiaries are not available, the benefit may be extended to male-category beneficiaries.\nReservation\n5% reservation for Persons with Disabilities (PwD).\n50% reservation for Women.\nEligibility Conditions\nOwnership of at least 10 large livestock or 50 goats/sheep is mandatory."
+  ],
+  "id": "others-40f12d5bb88c8083",
+  "source": {
+    "retrievedOn": "2026-12-24",
+    "title": "Subsidy for purchase of Mini TMR (Total Mixed Ration) equipment",
+    "url": "https://mahadbt2.maharashtra.gov.in/others"
+  },
+  "status": "verified",
+  "summary": "To improve feed-use efficiency, digestion and milk yield of dairy animals by subsidising purchase of a 300 kg/batch capacity Mini TMR unit, which mixes green fodder, dry roughage and balanced feed uniformly, reducing wastage and selective feeding.",
+  "verifiedOn": "2026-12-24"
+}
