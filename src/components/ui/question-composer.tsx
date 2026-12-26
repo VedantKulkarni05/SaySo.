@@ -57,19 +57,21 @@ export function QuestionComposer({
       className={
         preview
           ? "flex min-h-13 w-full items-center gap-2 rounded-accordion border border-border bg-background p-2 lg:min-h-16 lg:p-3"
-          : "flex min-h-15 w-full flex-wrap items-center gap-2 rounded-panel border border-composer-border bg-composer p-1.75 sm:flex-nowrap"
+          : "flex min-h-15 w-full items-center gap-2 rounded-panel border border-composer-border bg-composer p-1.75 sm:flex-nowrap"
       }
     >
-      <button
+      {(preview || onSpeak) && <button
         type="button"
         disabled={disabled || !onSpeak}
         onClick={onSpeak}
-        className={`${actionClasses} ${focusClasses} inline-flex items-center justify-center gap-1.5 ${preview ? "order-2 border border-border bg-surface text-foreground" : "order-2 bg-composer-action sm:order-1"}`}
+        className={`${actionClasses} ${focusClasses} inline-flex items-center justify-center gap-1.5 ${preview ? "order-2 border border-border bg-surface text-foreground" : "order-1 shrink-0 bg-composer-action"}`}
       >
         {!preview && <Icon name="microphone" size={18} />}
-        {speakLabel}
-      </button>
+        <span className={preview ? undefined : "max-sm:sr-only"}>{speakLabel}</span>
+      </button>}
       <input
+        maxLength={500}
+        autoComplete="off"
         type="text"
         aria-label={inputLabel}
         placeholder={placeholder}
@@ -79,13 +81,13 @@ export function QuestionComposer({
         className={
           preview
             ? "order-1 min-w-0 flex-1 rounded-control bg-transparent text-label outline-none placeholder:text-muted focus-visible:outline-2 focus-visible:outline-accent lg:text-nav"
-            : "order-1 min-h-11 w-full min-w-0 flex-1 basis-full rounded-control bg-transparent px-2 text-control outline-none placeholder:text-muted focus-visible:outline-2 focus-visible:outline-accent sm:order-2 sm:basis-auto"
+            : "order-1 min-h-11 w-full min-w-0 flex-1 rounded-control bg-transparent px-2 text-control outline-none placeholder:text-muted focus-visible:outline-2 focus-visible:outline-accent sm:order-2 sm:basis-auto"
         }
       />
       <button
         type="submit"
         disabled={disabled || !value.trim()}
-        className={`${actionClasses} ${focusClasses} inline-flex items-center justify-center gap-1.5 order-3 ml-auto bg-dark-surface text-primary-foreground`}
+        className={`${actionClasses} ${focusClasses} inline-flex items-center justify-center gap-1.5 order-3 ml-auto shrink-0 whitespace-nowrap bg-dark-surface text-primary-foreground`}
       >
         {sendLabel}
         {!preview && <Icon name="send" size={18} />}

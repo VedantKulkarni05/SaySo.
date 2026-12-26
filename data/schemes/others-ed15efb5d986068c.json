@@ -1,0 +1,22 @@
+{
+  "application": "The application for this scheme should be submitted through the MahaDBT portal using the registered MahaID.",
+  "benefits": [
+    "Project cost: 75% of land cost or 30-year lease amount — capped at — Rs.50,000/-\nSubsidy: Beneficiary share — 25% (self-financed)"
+  ],
+  "department": "Department of Animal Husbandry and Dairying",
+  "documents": [
+    "1. Caste certificate - if not fetched automatically\n2. Ration Card (first page and page with family members’ names) - if not fetched automatically\n3. Marriage certificate - women applicants whose name has changed\n4. UDID certificate (min. 40% disability) - physically disabled applicants, if not fetched automatically"
+  ],
+  "eligibility": [
+    "Eligibility criteria Family belonging to the Dhangar or allied community notified under NT-C Landless family (no agricultural land of any kind, anywhere in Maharashtra, in the name of any family member) Resident of any district except Mumbai City and Mumbai Suburban Eligibility conditions: Benefit given to one member (male or female) of the landless family, Age between 18-60 years"
+  ],
+  "id": "others-ed15efb5d986068c",
+  "source": {
+    "retrievedOn": "2026-12-24",
+    "title": "Providing one-time financial assistance in the form of grant for the purchase of land for semi-intensive and intensive sheep farming for landless shepherd families belonging to backward category of nomadic tribes-C in the state",
+    "url": "https://mahadbt2.maharashtra.gov.in/others"
+  },
+  "status": "verified",
+  "summary": "A one-time, lump-sum financial assistance for landless shepherd families of the Dhangar/allied Nomadic Tribes-C (NT-C) community to purchase at least 1 guntha of land, or to take land on a minimum 30-year lease, for setting up semi-intensive/intensive (stall-fed) sheep or goat rearing - moving them from a constantly migratory lifestyle towards a settled livelihood, on the pattern of similar schemes run for Scheduled Tribes. Implemented in all districts except Mumbai City and Mumbai Suburban, targeting 2000 beneficiaries in the first phase.",
+  "verifiedOn": "2026-12-24"
+}

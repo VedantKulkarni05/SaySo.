@@ -1,0 +1,22 @@
+{
+  "application": "The application for this scheme should be submitted through the MahaDBT portal using the registered MahaID.",
+  "benefits": [
+    "One-time financial assistance of ₹50,000 for postgraduate/PhD abroad (60%+ score)."
+  ],
+  "department": "Department of Labour",
+  "documents": [
+    "Degree Marksheet, Bonafide, Admission Letter, Air Ticket, Passport & Visa."
+  ],
+  "eligibility": [
+    "Eligible students pursuing higher education abroad with 60% or more marks."
+  ],
+  "id": "others-29bcfcd28fa398d8",
+  "source": {
+    "retrievedOn": "2026-12-24",
+    "title": "Overseas Educational Financial Assistance Scheme",
+    "url": "https://mahadbt2.maharashtra.gov.in/others"
+  },
+  "status": "verified",
+  "summary": "Financial aid for workers' children pursuing Master's / Ph.D. abroad. Requires minimum 60% marks in previous exam. Valid for recognized courses/universities. Benefit given once only.",
+  "verifiedOn": "2026-12-24"
+}

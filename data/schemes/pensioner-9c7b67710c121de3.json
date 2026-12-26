@@ -1,0 +1,22 @@
+{
+  "application": "The application for this scheme is submitted through the MahaDBT portal by the concerned institution/department.",
+  "benefits": [
+    "One time ₹3,000 financial assistance to senior citizens to support assistive devices, improve mobility, and enhance their quality of life."
+  ],
+  "department": "Social Justice and Special Assistance",
+  "documents": [
+    "Proof of completing 65 years of age as of 31-12-2023\nAadhaar Card\nXerox copy of Bank Passbook of the Aadhaar-linked Nationalized Bank Savings Account"
+  ],
+  "eligibility": [
+    "Applicant must be a senior citizen (65 years or above) of Maharashtra (as on 31 December 2023).\nAnnual family income should not exceed ₹2 lakh.\nThe applicant must not have availed benefits earlier under the same scheme"
+  ],
+  "id": "pensioner-9c7b67710c121de3",
+  "source": {
+    "retrievedOn": "2026-12-24",
+    "title": "Mukhyamantri Vayoshree Yojana",
+    "url": "https://mahadbt2.maharashtra.gov.in/pensioner"
+  },
+  "status": "verified",
+  "summary": "This scheme is a welfare scheme of the Government of Maharashtra aimed at supporting senior citizens aged 65 years and above from economically weaker sections. Under this scheme, eligible beneficiaries with an annual family income of up to ₹2 lakh are provided one-time financial assistance of ₹3,000 through the Direct Benefit Transfer (DBT) system to help them purchase essential assistive devices such as hearing aids, walkers, wheelchairs, and spectacles. The scheme focuses on enhancing mobility, independence, and overall quality of life of elderly citizens, enabling them to lead a dignified and self-reliant life.",
+  "verifiedOn": "2026-12-24"
+}

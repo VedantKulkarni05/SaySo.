@@ -1,0 +1,23 @@
+{
+  "application": "The application for this scheme should be submitted through the MahaDBT portal using the registered MahaID.",
+  "benefits": [
+    "1. Tuition Fees\nIncome Limit | Courses\n | Government | Non Government Aided | Partially Aided / UnAided | Permanent Unaided\nProfessional Courses\nUp to Rs. 2.50 Lakh | Girl with professional course | 100% | 100% | 100% | 100%\nBoy | 100% | 100% | 50% | 50%\n2.50 Up to Rs. 8 Lakh | Girl with professional course | 100% | 100% | 100% | 100%\nBoy | 50% | 50% | 50% | 50%\nNon Professional Course\nUp to Rs. 8 Lakh | Girl with non-professional course | 100% | 100% | 100% | 100%\nBoy | 100% | 100% | 100% | 100%\n2. Exam Fees\nProfessional Course | Girl with professional course | 100%\nBoy | 50%\nNon Professional Course | Girl with non-professional course | 100%\nBoy | 100%"
+  ],
+  "department": "Directorate of Art",
+  "documents": [
+    "Students should submit domicile certificate issued by Authorized official.\nStudents should submit previous year Annual income certificate issued by Authorized official.\nCAP Related document.\nGap Related Document(if Gap is there)\nFamily Declaration Certificate about two children’s.\nAttendance Certificate.\nPrevious year Mark sheet."
+  ],
+  "eligibility": [
+    "Applicant should be Domicile of Maharashtra and applicant belongs to Maharashtra State and Karnataka state border can apply for scheme.\nFamily annual income limit is upto Rs. 8.00 lakh.\nAs per Government Resolution first two children are eligible for scheme.\nCandidate those who take admission under general category is eligible.\nApplicant should not avail any other scholarship or stipend.\nStudents are not eligible who has taken an admission in Distance Education, virtual learning and part time courses.\nDuring course, candidate should not have a gap of 2 years.\nApplicant should attempt every semester or annual exam."
+  ],
+  "id": "college-191c26a712f1d6b6",
+  "renewal": "Last year, students availed of scholarship can apply for the Renewal scholarship.\nTo Renew the application, student should use an application ID from the list published on website of Department- Directorate of Art.",
+  "source": {
+    "retrievedOn": "2026-12-24",
+    "title": "Rajarshi Chhatrapati Shahu Maharaj Shikshan Shulkh Shishyavrutti Scheme",
+    "url": "https://mahadbt2.maharashtra.gov.in/college-student"
+  },
+  "status": "verified",
+  "summary": "The Rajarshi Chhatrapati Shahu Maharaj Shikshan Shulkh Shishyavrutti Yojana aims to provide financial assistance to students belonging to the Economically Backward Class (EBC) and Economically Weaker Section (EWS). Under this scheme, eligible students who secure admission through the Centralized Admission Process (CAP) conducted by the Government of Maharashtra can receive support for pursuing Diploma, Degree, and Postgraduate courses in technical and professional fields",
+  "verifiedOn": "2026-12-24"
+}

@@ -1,0 +1,22 @@
+{
+  "application": "The application for this scheme should be submitted through the MahaDBT portal using the registered MahaID.",
+  "benefits": [
+    "Project cost:\nSilage harvester (4-row) + baler unit — capped at — Rs.26,00,000/-\nSubsidy:\nGeneral category (50%) — Rs.13,00,000/-\nSC/ST category (75%) — Rs.19,50,000/-"
+  ],
+  "department": "Department of Animal Husbandry and Dairying",
+  "documents": [
+    "1. Farmer ID (AgriStack) - land details are fetched automatically, no need to upload 7/12 or 8A (land-holder applicants)\n2. 7/12 extract with \"\"other rights\"\" entry or Annexure \"\"J\"\" certificate issued by Collector - forest-right holders\n3. Registration Certificate (RC) of tractor of min. 50 HP in the name of applicant / family member\n4. Certificate of Veterinary Officer of min. 10 large animals / 100 goats-sheep registered on NDLM portal\n5. Caste certificate - SC/ST applicants, if not fetched automatically\n6. Ration Card (first page and page with family members’ names) - if not fetched automatically\n7. Marriage certificate / Grampanchayat Adhikari certificate - women applicants whose name has changed\n8. UDID certificate (min. 40% disability) - physically disabled applicants, if not fetched automatically\n9. In-principle loan sanction from bank (loan cases) or one-month bank statement showing own contribution (self-finance)\n10. If applying as FPO/FPC/ATMA group/CMRC/Prabhag Sangh: registration certificate, min. 50 members, min. Rs. 5 lakh share/working capital and audited accounts of last 3 years showing profit (no separate organisation login - a member applies on behalf of the FPO through own login; no priority over individual applicants)\n11. Certificate of membership of Mahila Bachat Gat (Women SHG) - women applicants who select 'Yes' for SHG member"
+  ],
+  "eligibility": [
+    "Eligibility criteria\nMarginal landholders\nSmall landholders\nForest-right holders\nWomen SHG beneficiaries (from above)\nFarmer Producer Organisation (FPO)/cooperative society registered under the Co-operative Societies Act or with the Charity Commissioner\nFarmer Producer Company (FPC) registered under the Companies Act, 2013\nRegistered Farmers' Group under ATMA\nCommunity Managed Resource Centre (CMRC) registered with MAVIM\nPrabhag Sangh registered under UMED\nReservation: 5% for persons with disability; 30% for women (benefit extended to other categories if sufficient eligible applicants are not available)\nEligibility conditions:\nEligibility conditions (farmer group): At least 50 farmer members; minimum Rs.5 lakh share/working capital; audited accounts for the preceding 3 years and the entity must be in profit; such groups are given priority among applications received, having Minimum 10 large animals / 100 Goat or sheep Registerd on NDLM portal"
+  ],
+  "id": "others-4a7683a4bd4fdc31",
+  "source": {
+    "retrievedOn": "2026-12-24",
+    "title": "Entrepreneurship development through silage plant distribution scheme",
+    "url": "https://mahadbt2.maharashtra.gov.in/others"
+  },
+  "status": "verified",
+  "summary": "To ensure year-round availability of nutritious silage fodder — reducing the impact of drought/monsoon/seasonal fodder shortage — by subsidising a silage harvester and baler unit for progressive farmers and, per the 13 April 2026 amendment, for registered farmer producer organisations/cooperatives and community groups as well, thereby generating rural employment and strengthening the local fodder value chain.",
+  "verifiedOn": "2026-12-24"
+}

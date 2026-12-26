@@ -1,0 +1,23 @@
+{
+  "application": "The application for this scheme is submitted through the MahaDBT portal by the concerned institution.",
+  "benefits": [
+    "Student studying in 5th to 7th class will get Rs.50 for 10 months i.e. total Rs.500 for an academic year.\nStudent studying in 8th to 10th class will get Rs.100 for 10 months i.e. total Rs.1000 for an academic year."
+  ],
+  "department": "OBC, VJNT & SBC Welfare Department",
+  "documents": [
+    "No Document Required."
+  ],
+  "eligibility": [
+    "The student should be a resident of Maharashtra.\nThe student should belong to SBC or VJNT category.\nThere is no Income limit for this scheme.\nThe student should be studying in 5th to 10th Grade.\nThis benefit is only given to students who receive 1st and 2nd ranks and their grades are more than 50% point to be added\nThe student should be studying in a government school or government aided school.\nDisbursement will be in two instalments for the second instalment 60% attendance of current academic year is mandatory.\nIf a student fails for the year, student is not eligible till he/she passes the class.\nRenewal will have the same benefit and eligibility criteria."
+  ],
+  "id": "school-e74a97bb56bd7356",
+  "renewal": "Renewal applications same eligibility criteria of new application need to follow.",
+  "source": {
+    "retrievedOn": "2026-12-24",
+    "title": "Meritorious Scholarships to VJNT SBC students Studying in Secondary Schools(Only Mumbai)",
+    "url": "https://mahadbt2.maharashtra.gov.in/school-student"
+  },
+  "status": "verified",
+  "summary": "The scheme aims to encourage academically meritorious students belonging to Vimukta Jati and Nomadic Tribes (VJNT) and Special Backward Classes (SBC) to continue their secondary education in Mumbai. The scheme provides financial assistance to eligible students based on their academic performance, helping reduce financial constraints and promote higher educational achievement",
+  "verifiedOn": "2026-12-24"
+}

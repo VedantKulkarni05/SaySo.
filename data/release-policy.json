@@ -1,0 +1,17 @@
+{
+  "excluded": {
+    "others-31f7766e29954bb6": "Fish Waste Recycling Project excluded from the initial release by project decision.",
+    "college-b4a608bd9345a495": "Hold the SEBC Higher Education hostel allowance until applicable rates are confirmed."
+  },
+  "sourcePreferences": {
+    "school-96494298776be843": {
+      "url": "https://mahadbt2.maharashtra.gov.in/school-student",
+      "section": "Details",
+      "note": "For the VJNT/SBC ZP scholarship use MahaDBT 2.0 Details. UMANG lists different rates. Keep this discrepancy visible during review."
+    }
+  },
+  "holds": {
+    "college-4ed6272fc7d37762": "Medical Education hostel allowance: reconcile the income bands and the two different metro/other rate pairs in Benefits and Eligibility.",
+    "others-c0a1ca50e826c62e": "Gaushala subsidy: confirm whether the April 2025 receipt and 2024–25 audit report still apply to the current application cycle."
+  }
+}

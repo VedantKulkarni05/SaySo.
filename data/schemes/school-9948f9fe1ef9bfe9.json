@@ -1,0 +1,23 @@
+{
+  "application": "The application for this scheme is submitted through the MahaDBT portal by the concerned institution.",
+  "benefits": [
+    "1)For Satara,Nashik and Pune govt Sainik schools with respect to fees structure shared from school education department.\n2) For private sainik school Rs.15000.00 will be disbursed per annum.\n3) Disbursement will happen in two instalment.\nNote: No extra benefit for more than 10 months. For less than 10 months, the beneficiary will be paid for only the no. of months he attended school from the date of admission."
+  ],
+  "department": "Social Justice and Special Assistance",
+  "documents": [
+    "Domicile Certificate.\nIncome Certificate\nCaste Certificate."
+  ],
+  "eligibility": [
+    "Students must belong to the SC caste.\nStudents must be studying in a govt or private Sainik School.\nParents/Guardian Income should be less than or equal to 2,50,000\nStudent must be a resident of Maharashtra.\nFor second instalment 60% attendance is mandatory of current academic year.\nAll board student except Self Finance student school are eligible for the scheme.\nIf student gets fail for the year he/she is not eligible till he/she passes the class."
+  ],
+  "id": "school-9948f9fe1ef9bfe9",
+  "renewal": "Renewal applications same eligibility criteria of new application need to follow.",
+  "source": {
+    "retrievedOn": "2026-12-24",
+    "title": "Maintenance allowance for students studying in Sainiki School in Maharashtra",
+    "url": "https://mahadbt2.maharashtra.gov.in/school-student"
+  },
+  "status": "verified",
+  "summary": "The scheme aims to provide financial support to eligible students to meet their day-to-day expenses during schooling. The scheme assists students pursuing education in Sainiki Schools by offering maintenance allowance to reduce financial burden and encourage disciplined academic and residential training.",
+  "verifiedOn": "2026-12-24"
+}

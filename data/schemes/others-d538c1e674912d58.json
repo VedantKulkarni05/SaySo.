@@ -1,0 +1,22 @@
+{
+  "application": "The application for this scheme should be submitted through the MahaDBT portal using the registered MahaID.",
+  "benefits": [
+    "Option 1 — 1 cow/buffalo\nProject cost:\nCow/buffalo (1 animal) — Rs.1,00,000/-\nInsurance (3 years) — Rs.12,036/-\nTotal cost: Rs.1,12,036/-.\nSubsidy:\nGeneral category (50%) — Rs.56,018/-\nSC/ST category (75%) — Rs.84,027/-\nOption 2 — 2 cows/buffaloes\nProject cost:\nCows/buffaloes (2 animals) — Rs.2,00,000/-\nInsurance (3 years) — Rs.24,072/-\nTotal cost: Rs.2,24,072/-.\nSubsidy:\nGeneral category (50%) — Rs.1,12,036/-\nSC/ST category (75%) — Rs.1,68,054/-"
+  ],
+  "department": "Department of Animal Husbandry and Dairying",
+  "documents": [
+    "1. Farmer ID (AgriStack) - land details are fetched automatically, no need to upload 7/12 or 8A (2 cow/buffalo unit - land-holder applicants)\n2. 5-year registered lease agreement - 2 cow/buffalo unit, land less than 1 acre (not for forest-right holders)\n3. 7/12 extract with \"other rights\" entry or Annexure \"J\" certificate issued by Collector - forest-right holders\n4. UDID certificate (min. 40% disability) - physically disabled applicants, if not fetched automatically\n5. Ration Card (first page and page with family members’ names) - if not fetched automatically\n6. Caste certificate - SC/ST applicants, if not fetched automatically\n7. Marriage certificate / Grampanchayat Adhikari certificate - women applicants whose name has changed\n8. Certificate of membership of Mahila Bachat Gat (Women SHG) - women applicants who select 'Yes' for SHG member"
+  ],
+  "eligibility": [
+    "Landless (only for 1 cow/buffalo unit)\nMarginal landholder (up to 1 ha)\nSmall landholder (1 to 2 ha)\nForest-right holders\nWomen SHG beneficiaries (from above)\nReservation: 5 % for persons with Physical disability 50 % for womwn (for 1 cow/buffallo) 30 % for women (2 cow/buffalo units)\nEligibility conditions: 1) No land-holding requirement for a 1 cow/buffalo unit 2) Minimum 1 acre of land required for a 2 cow/buffalo unit (not applicable to forest-right holders) ३) At least 2 years' experience in Animal Husbandry and Dairyi farming"
+  ],
+  "id": "others-d538c1e674912d58",
+  "source": {
+    "retrievedOn": "2026-12-24",
+    "title": "Distribution scheme for dairy animals(1/2 cow/buffallo)",
+    "url": "https://mahadbt2.maharashtra.gov.in/others"
+  },
+  "status": "verified",
+  "summary": "To raise milk production and household income of rural livestock keepers by distributing units of 1 milch cow/buffalo (with 3-year insurance) to landless,or 2 milch cows/buffaloes (with 3-year insurance) to marginal and small-holder farmers and women SHGs",
+  "verifiedOn": "2026-12-24"
+}

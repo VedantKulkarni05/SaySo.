@@ -6,7 +6,7 @@
     "node": ">=22"
   },
   "scripts": {
-    "data:build": "node scripts/build-schemes.mjs",
+    "data:build": "node scripts/build-schemes.mjs && node scripts/check-eligibility.mjs --build",
     "predev": "npm run data:build",
     "dev": "next dev",
     "prebuild": "npm run data:build",
@@ -14,7 +14,16 @@
     "start": "next start",
     "lint": "eslint",
     "typecheck": "next typegen && tsc --noEmit",
-    "test:data": "node --test tests/unit/build-schemes.test.mjs"
+    "test:data": "node --test tests/unit/build-schemes.test.mjs",
+    "eligibility:check": "node scripts/check-eligibility.mjs",
+    "pretest:eligibility": "node scripts/check-eligibility.mjs --build",
+    "test:eligibility": "node --experimental-strip-types --test tests/unit/eligibility.test.mjs tests/unit/eligibility-engine.test.mjs && python3 -m unittest discover -s tests/unit -p test_eligibility.py",
+    "test:voice": "node --experimental-strip-types --test tests/unit/voice.test.mjs",
+    "pretest:ask": "npm run data:build",
+    "test:ask": "node --experimental-strip-types --test tests/unit/ask-retrieval.test.mjs tests/unit/ask-api.test.mjs",
+    "pretest:schemes": "npm run data:build",
+    "test:schemes": "node --experimental-strip-types --test tests/unit/schemes.test.mjs",
+    "pretypecheck": "npm run data:build"
   },
   "dependencies": {
     "@hugeicons/core-free-icons": "^4.5.0",
@@ -22,7 +31,8 @@
     "lenis": "^1.3.32",
     "next": "16.5.3",
     "react": "19.3.1",
-    "react-dom": "19.3.1"
+    "react-dom": "19.3.1",
+    "zod": "4.6.7"
   },
   "devDependencies": {
     "@tailwindcss/turbopack": "4.3.3",

@@ -1,0 +1,23 @@
+{
+  "application": "The application for this scheme is submitted through the MahaDBT portal by the concerned institution.",
+  "benefits": [
+    "1) For Hosteller\nRs 800 p.m. for 10 months and If the student is disabled, an additional disability amount of RS 800 will be added.\n2)For Day-Scholar\nRs 350 p.m. for 10 months and If the student is disabled, an additional disability amount of RS 350 will be added\n3) 60% share is of Central and 40% is of state.\n4) Disbursement will happen in one instalment.\n5) Note: No extra benefit for more than 10 months. For less than 10 months, the beneficiary will be paid for only the no. of months he attended school from the date of admission."
+  ],
+  "department": "Social Justice and Special Assistance",
+  "documents": [
+    "Domicile Ceriticate\nEngaged in unclean occupation require certificate of Competant Authority such as Gram sevak and sarpanch, Head of Municipal Corporation, Commissioner of Corporation/ Dy. Commissioner / ward Officer.\nSelf-declaration about engaged in unclean occupation on Rs. 20 stamp paper."
+  ],
+  "eligibility": [
+    "• Any category student can apply for the scheme.\n• No Income limit\n• Parents must be engaged in unclean occupation.\n• Students must be studying in any govt. or govt. aided school.\n• Student must be a resident of Maharashtra.\n• Central details would be shared through API and central will disburse at their end.\n• All board student except Self Finance student schools are eligible for the scheme.\n• If student gets fail for the year he/she is not eligible till he/she passes the class."
+  ],
+  "id": "school-4fbdce3889c58e68",
+  "renewal": "Renewal applications same eligibility criteria of new application need to follow.",
+  "source": {
+    "retrievedOn": "2026-12-24",
+    "title": "Government of India Pre-Matric scholarship Scheme for the children of parents/Guardians engaged in Unclean and Hazardous Occupation",
+    "url": "https://mahadbt2.maharashtra.gov.in/school-student"
+  },
+  "status": "verified",
+  "summary": "The scheme aims to support children from families involved in hazardous or sanitation-related occupations by providing financial assistance for their education up to the pre-matric level. The scheme helps eligible students continue schooling by reducing financial barriers and promoting education among disadvantaged groups.",
+  "verifiedOn": "2026-12-24"
+}

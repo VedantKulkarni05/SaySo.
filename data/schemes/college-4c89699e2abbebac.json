@@ -1,0 +1,23 @@
+{
+  "application": "The application for this scheme should be submitted through the MahaDBT portal using the registered MahaID.",
+  "benefits": [
+    "Benefits - Free Professional Education Scheme for Girls - Technical Education - (Female - General Category)\nSr. No. | Type | Income Limit | Course | Student | Tuition Fee | Exam Fee | Other Fee | Development Fee\n1 | Scholarship | Upto 8 Lakhs | Professional | Female | 100% | 100% | 0% | 0%"
+  ],
+  "department": "Directorate of Technical Education",
+  "documents": [
+    "For Fresh Application:\nMark sheet of 10th (S.S.C) & onwards.\nDomicile Certificate of Maharashtra State.\nPrevious Year Family Annual Income Certificate.\nUndertaking: \"In current year, not more than 2 beneficiaries from family.\"\nCAP Related Document.\nFor Renewal Application:\nPrevious Year Family Annual Income Certificate.\nPrevious Year Marksheet."
+  ],
+  "eligibility": [
+    "As per the GR dated 07th Oct 2017, 01st March 2018, 31st March 2018, 11th July 2019, and 08th July 2024:\nApplicant should be female and belong to the General Category.\nApplicant should have Indian nationality.\nApplicant should be a domicile of Maharashtra State.\nApplicant should be a bonafide student of the institute and admitted to a Professional and Technical course (Diploma / Graduation / Post Graduation Degree) as mentioned in the GR.\nDeemed Universities and Private Universities are not applicable.\nApplicant should be admitted through the Centralized Admission Process (CAP).\nApplicant should not avail of any other scholarship/stipend.\nOnly two children from a family are allowed to avail the benefits of the scheme.\nThe total annual income of the family/guardian should not exceed ₹8 Lakhs.\nMinimum 50% attendance in the previous semester (exception for first-semester freshly admitted students).\nDuring the course duration, the applicant should not have a gap of 2 or more years.\nFor renewal of the scholarship, the applicant should be admitted to the next year (on the roll of the institute) of the course of study."
+  ],
+  "id": "college-4c89699e2abbebac",
+  "renewal": "The scholarship will be renewed for the next year of study on receipt of renewal through DBT Portal by submitting previous year marksheet.",
+  "source": {
+    "retrievedOn": "2026-12-24",
+    "title": "Free Professional Education Scheme for Girls -Technical Education - (Female - General Category)",
+    "url": "https://mahadbt2.maharashtra.gov.in/college-student"
+  },
+  "status": "verified",
+  "summary": "Free Professional Education Scheme for Girls - Technical Education aims to provide financial assistance to the Female students belongs to General Category. Under this scheme, eligible Female students who secure admission through the Centralized Admission Process (CAP) conducted by the Government of Maharashtra can receive financial support for pursuing Diploma, Degree, and Postgraduate courses in technical and professional fields",
+  "verifiedOn": "2026-12-24"
+}

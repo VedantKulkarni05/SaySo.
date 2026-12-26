@@ -1,0 +1,23 @@
+{
+  "application": "The application for this scheme should be submitted through the MahaDBT portal using the registered MahaID.",
+  "benefits": [
+    "₹5,000 – at birth\n₹6,000 – on admission to Class 1\n₹7,000 – on admission to Class 6\n₹8,000 – on admission to Class 11\n₹75,000 – after completing 18 years"
+  ],
+  "department": "Women and Child Development Department",
+  "documents": [
+    "Income certificate (less than ₹1 lakh)\nDeath Certificate of the deceased parent (if the mother or father is no longer alive)\nProof of Domicile (Domicile Certificate)\nBeneficiary's ration card\nBeneficiary's birth certificate\nSchool Bonafide Certificate (for stages 2 to 4)\nFamily planning certificate (For the stage-2 benefit regarding the second child)\nSelf declaration stating that the beneficiary is unmarried (for the final stage benefit)"
+  ],
+  "eligibility": [
+    "Girl must be born in Maharashtra (after 1 April 2023)\nFamily should have ration card\nAnnual income ≤ ₹1 lakh\nApplicable for first / second / twin daughters in a family"
+  ],
+  "id": "others-1f6ff3dbe0811bfb",
+  "renewal": "N/A",
+  "source": {
+    "retrievedOn": "2026-12-24",
+    "title": "Lek Ladki Yojana",
+    "url": "https://mahadbt2.maharashtra.gov.in/others"
+  },
+  "status": "verified",
+  "summary": "The Maharashtra Government launched the Lek Ladki Yojana for girls born on or after 1 April 2023. The objective of this scheme is to encourage the birth of girls and promote their education.\nThe scheme applies to eligible families with an annual income of ₹1 lakh or less and is intended to benefit the first two girl children in the family.\nUnder this scheme, financial assistance is provided at different stages:\nAt birth: ₹5,000\nAt subsequent stages: Financial assistance is provided as the girl progresses through education.\nAt 18 years of age: The girl receives the final installment, bringing the total benefit to ₹1,01,000.\nThe financial assistance is transferred directly to the beneficiary through Direct Benefit Transfer (DBT).",
+  "verifiedOn": "2026-12-24"
+}

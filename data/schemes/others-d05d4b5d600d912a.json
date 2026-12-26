@@ -1,0 +1,22 @@
+{
+  "application": "The application for this scheme should be submitted through the MahaDBT portal using the registered MahaID.",
+  "benefits": [
+    "Project Cost: ₹3 per Fingerling\nSubsidy:\nसंस्था - 50% (₹1.50 per Fingerling)\nPrivate Contractor - 25% (₹0.75 per Fingerling)"
+  ],
+  "department": "Department of Fisheries",
+  "documents": [
+    "1. Ration Card\n2. Caste Certificate\n3. Registration Certificate of Society\n4. Society Resolution\n5. Audit Report\n6.Tank Lease Order"
+  ],
+  "eligibility": [
+    "All Categories Age 18 to 60 years"
+  ],
+  "id": "others-d05d4b5d600d912a",
+  "source": {
+    "retrievedOn": "2026-12-24",
+    "title": "Optimum Fish Fingerling Stocking Scheme",
+    "url": "https://mahadbt2.maharashtra.gov.in/others"
+  },
+  "status": "verified",
+  "summary": "This scheme has been introduced to ensure the stocking of fish seed at optimum levels in ponds and reservoirs transferred to the Department, thereby enhancing fish production and resource utilization.",
+  "verifiedOn": "2026-12-24"
+}

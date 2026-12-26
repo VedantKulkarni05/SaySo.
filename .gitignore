@@ -40,6 +40,11 @@ htmlcov/
 /data/generated/
 /pipeline/work/
 
+# Local planning and review notes
+/docs/phase-3-explore-schemes.md
+/docs/phase-4-check-eligibility.md
+/docs/phase-5-ask-sayso.md
+
 # Python environments and caches
 .venv/
 venv/

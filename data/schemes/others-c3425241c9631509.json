@@ -1,0 +1,22 @@
+{
+  "application": "The application for this scheme should be submitted through the MahaDBT portal using the registered MahaID.",
+  "benefits": [
+    "One-time assistance of up to ₹10,000 for publishing self-written literature."
+  ],
+  "department": "Department of Labour",
+  "documents": [
+    "Publication Bills, Bank Passbook/Cancelled Cheque, Self-Declaration, Book PDF, Aadhaar."
+  ],
+  "eligibility": [
+    "Labour or family members publishing self-written literature (novel, poetry, etc.)."
+  ],
+  "id": "others-c3425241c9631509",
+  "source": {
+    "retrievedOn": "2026-12-24",
+    "title": "Literature Publication Grant Scheme",
+    "url": "https://mahadbt2.maharashtra.gov.in/others"
+  },
+  "status": "verified",
+  "summary": "Financial aid for worker-authors to publish self-written literature (story, novel, drama, poetry collection, etc.). Benefit given once only.",
+  "verifiedOn": "2026-12-24"
+}

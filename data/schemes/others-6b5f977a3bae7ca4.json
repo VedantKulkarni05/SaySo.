@@ -1,0 +1,22 @@
+{
+  "application": "The application for this scheme should be submitted through the MahaDBT portal using the registered MahaID.",
+  "benefits": [
+    "Project cost:\n50 goats/sheep @ Rs.12,000 — Rs.6,00,000/-\n5 bucks/rams @ Rs.15,000 — Rs.75,000/-\nInsurance 12.75% + GST 18% — Rs.1,01,554/-\nShed construction — Rs.2,00,000/-\nChaff-cutter machine — Rs.30,000/-\nSolar unit (3kW) — Rs.1,32,000/-\nTotal cost: Rs.11,38,554/-.\nSubsidy:\nGeneral category (50%) — Rs.5,69,277/-\nSC/ST category (75%) — Rs.8,53,915/-"
+  ],
+  "department": "Department of Animal Husbandry and Dairying",
+  "documents": [
+    "1. Farmer ID (AgriStack) - land details are fetched automatically, no need to upload 7/12 or 8A (land-holder applicants)\n2. 5-year registered lease agreement - land less than 1 acre (not for forest-right holders)\n3. 7/12 extract with \"\"other rights\"\" entry or Annexure \"\"J\"\" certificate issued by Collector - forest-right holders\n4. UDID certificate (min. 40% disability) - physically disabled applicants, if not fetched automatically\n5. Ration Card (first page and page with family members’ names) - if not fetched automatically\n6. Caste certificate - SC/ST applicants, if not fetched automatically\n7. Marriage certificate / Grampanchayat Adhikari certificate - women applicants whose name has changed\n8. Certificate of membership of Mahila Bachat Gat (Women SHG) - women applicants who select 'Yes' for SHG member"
+  ],
+  "eligibility": [
+    "Eligibility criteria\nMarginal landholders\nSmall landholders\nForest-right holders\nWomen SHG beneficiaries (from above)\nReservation: 5% for persons with disability; 30% for women\nEligibility conditions:\n1 acre owned, or at least 5-year registered lease land if land available is less than 1 acre(not applicable to forest-right holders)\nAt least 2 years' experience in goat/sheep rearing"
+  ],
+  "id": "others-6b5f977a3bae7ca4",
+  "source": {
+    "retrievedOn": "2026-12-24",
+    "title": "Entrepreneurship development through goat and sheep(50+5 sheep/ goat) rearing projects",
+    "url": "https://mahadbt2.maharashtra.gov.in/others"
+  },
+  "status": "verified",
+  "summary": "To develop entrepreneurship in small-ruminant rearing among marginal/small farmers and women SHGs by supporting a larger 50+5 goat/sheep unit with shed, chaff-cutter and solar power, and 3-year insurance.",
+  "verifiedOn": "2026-12-24"
+}

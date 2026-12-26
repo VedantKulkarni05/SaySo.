@@ -30,62 +30,46 @@ export const categories = [
     id: "college-student",
     title: "College students",
     description: "Higher education support",
-    question: "What support is available for my college education?",
     officialHref: "https://mahadbt2.maharashtra.gov.in/college-student",
   },
   {
     id: "school-student",
     title: "School students",
     description: "School education support",
-    question: "Which schemes could help with school education?",
     officialHref: "https://mahadbt2.maharashtra.gov.in/school-student",
   },
   {
     id: "farmer",
     title: "Farmers",
     description: "Agriculture and farm support",
-    question: "What agriculture support can I explore?",
     officialHref: "https://mahadbt2.maharashtra.gov.in/farmer",
   },
   {
     id: "pensioner",
     title: "Pensioners & special assistance",
     description: "Pensions and financial assistance",
-    question: "Which pension or special assistance schemes are available?",
     officialHref: "https://mahadbt2.maharashtra.gov.in/pensioner",
   },
   {
     id: "divyang",
     title: "Persons with disabilities",
     description: "Disability-related welfare",
-    question: "What schemes support persons with disabilities?",
     officialHref: "https://mahadbt2.maharashtra.gov.in/divyang",
   },
   {
     id: "others",
     title: "Women, workers & other welfare",
     description: "Empowerment and welfare schemes",
-    question: "What welfare support is available for women and workers?",
     officialHref: "https://mahadbt2.maharashtra.gov.in/others",
   },
 ] as const;
 
-export type LandingCategory = (typeof categories)[number];
-export type LandingCategoryId = LandingCategory["id"];
-
 export const categoriesContent = {
   heading: "Find schemes for your needs",
   compactHeading: "Explore schemes",
-  description: "Choose a category to see how SaySo can guide you.",
+  description: "Choose a category to browse schemes, benefits and eligibility requirements.",
   compactDescription: "Choose a category to explore schemes.",
   actionLabel: "Explore category",
-  preview: {
-    questionLabel: "Example question",
-    description:
-      "Explore the official schemes in this category, or use the eligibility guide to understand what to check before applying.",
-    officialLabel: "Browse official schemes",
-    eligibilityLabel: "Check eligibility",
-  },
 } as const;
 
 export const productPreviewContent = {

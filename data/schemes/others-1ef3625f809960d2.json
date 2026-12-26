@@ -1,0 +1,22 @@
+{
+  "application": "The application for this scheme should be submitted through the MahaDBT portal using the registered MahaID.",
+  "benefits": [
+    "Project cost:\nIncubator/Hatcher unit (1000 eggs/week capacity) — Rs.2,08,000/-\nSolar unit (3kW) — Rs.1,32,000/-\nTotal cost: Rs.3,40,000/-.\nSubsidy:\nGeneral category (50%) — Rs.1,70,000/-\nSC/ST category (75%) — Rs.2,55,000/-"
+  ],
+  "department": "Department of Animal Husbandry and Dairying",
+  "documents": [
+    "1. Ration Card (first page and page with family members’ names) - if not fetched automatically\n2. UDID certificate (min. 40% disability) - physically disabled applicants, if not fetched automatically\n3. Marriage certificate / Grampanchayat Adhikari certificate - women applicants whose name has changed\n4. Caste certificate - SC/ST applicants, if not fetched automatically\n5. Grampanchayat NOC\n6. Certificate of membership of Mahila Bachat Gat (Women SHG) - women applicants who select 'Yes' for SHG member"
+  ],
+  "eligibility": [
+    "Landless\nMarginal landholders\nSmall landholders\nEducated unemployed\nWomen SHG beneficiaries (from above)\nReservation: 5% for persons with disability; 50% for women (benefit extended to other categories if sufficient eligible applicants are not available)\nEligibility conditions: At least 2 years' experience in poultry farming"
+  ],
+  "id": "others-1ef3625f809960d2",
+  "source": {
+    "retrievedOn": "2026-12-24",
+    "title": "Supply of incubator/hatcher with capacity of 1000 eggs per week",
+    "url": "https://mahadbt2.maharashtra.gov.in/others"
+  },
+  "status": "verified",
+  "summary": "To strengthen local hatching capacity and support poultry entrepreneurship by subsidising an incubator/hatcher unit of 1000-eggs-per-week capacity along with solar power backup.",
+  "verifiedOn": "2026-12-24"
+}

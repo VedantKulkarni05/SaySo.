@@ -1,38 +1,8 @@
-"use client";
-
-import dynamic from "next/dynamic";
-import { useState, useTransition } from "react";
 import { CategoryCard } from "@/components/ui/category-card";
-import {
-  categories,
-  categoriesContent,
-  type LandingCategory,
-  type LandingCategoryId,
-} from "../content";
+import { schemesHref } from "@/features/schemes/navigation";
+import { categories, categoriesContent } from "../content";
 
-const CategoryPreviewDialog = dynamic(() =>
-  import("./category-preview-dialog").then((module) => module.CategoryPreviewDialog),
-);
-
-type CategoriesSectionProps = {
-  /** Future eligibility pages may supply a destination for each category. */
-  eligibilityHrefs?: Partial<Record<LandingCategoryId, string>>;
-};
-
-export function CategoriesSection({ eligibilityHrefs }: CategoriesSectionProps) {
-  const [selected, setSelected] = useState<LandingCategory | null>(null);
-  const [open, setOpen] = useState(false);
-  const [isPending, startTransition] = useTransition();
-  const [requestedId, setRequestedId] = useState<LandingCategoryId | null>(null);
-
-  function openCategory(category: LandingCategory) {
-    setRequestedId(category.id);
-    startTransition(() => {
-      setSelected(category);
-      setOpen(true);
-    });
-  }
-
+export function CategoriesSection() {
   return (
     <section
       id="explore-schemes"
@@ -61,23 +31,12 @@ export function CategoriesSection({ eligibilityHrefs }: CategoriesSectionProps) 
               title={category.title}
               description={category.description}
               actionLabel={categoriesContent.actionLabel}
-              onSelect={() => openCategory(category)}
-              pending={isPending && requestedId === category.id}
+              href={schemesHref({ category: category.id })}
               className={`md:h-full md:min-h-35.25 ${index === 0 ? "max-md:rounded-t-card" : ""} ${index === categories.length - 1 ? "max-md:rounded-b-card" : ""}`}
             />
           </li>
         ))}
       </ul>
-
-      <p role="status" className="sr-only">{isPending ? "Opening category…" : ""}</p>
-      {selected && (
-        <CategoryPreviewDialog
-          selected={selected}
-          open={open}
-          onOpenChange={setOpen}
-          eligibilityHref={eligibilityHrefs?.[selected.id]}
-        />
-      )}
     </section>
   );
 }

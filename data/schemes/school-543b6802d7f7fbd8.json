@@ -1,0 +1,23 @@
+{
+  "application": "The application for this scheme is submitted through the MahaDBT portal by the concerned institution.",
+  "benefits": [
+    "1) For Hosteller\nRs 700 p.m. for 10 months and If the student is disabled, an additional disability amount of RS 700 will be added.\n2) For Non Hostellers\nRs 350 p.m. for 10 months and If the student is disabled, an additional disability amount of RS 350 will be added.\n3) 60% share is of Central govt. and 40% is of state govt.\n4) Disbursement will happen only for the state share i.e. 40% of the total benefit allotted in a single instalment\nNote: No extra benefit for more than 10 months. For less than 10 months, the beneficiary will be paid for only the no. of months he attended school from the date of admission."
+  ],
+  "department": "Social Justice and Special Assistance",
+  "documents": [
+    "Domicile Certificate.\nIncome Certificate.\nCaste Certificate."
+  ],
+  "eligibility": [
+    "All board students except Self-Financed student school are eligible for the scheme.\nIf a student fails for the year, the student is not eligible till she passes the class.\nRenewal will have the same benefits and eligibility criteria.\nThe Student must have an Aadhaar-linked bank account for DBT."
+  ],
+  "id": "school-543b6802d7f7fbd8",
+  "renewal": "Renewal applications same eligibility criteria of new application need to follow.",
+  "source": {
+    "retrievedOn": "2026-12-24",
+    "title": "Government of India Scholarship for Scheduled Class student studying in class 9th and 10th",
+    "url": "https://mahadbt2.maharashtra.gov.in/school-student"
+  },
+  "status": "verified",
+  "summary": "The scheme aims to provide financial assistance to eligible students belonging to Scheduled Castes (SC) pursuing secondary education. The scheme supports students by reducing the financial burden of schooling and encouraging them to continue their studies.",
+  "verifiedOn": "2026-12-24"
+}

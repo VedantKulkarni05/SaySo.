@@ -1,0 +1,22 @@
+{
+  "application": "The application for this scheme should be submitted through the MahaDBT portal using the registered MahaID.",
+  "benefits": [
+    "Tuition Fees, Exam Fees & other fees which are mandatory or compulsorily payable by the student to the institution are covered under the scheme"
+  ],
+  "department": "Social Justice and Special Assistance",
+  "documents": [
+    "• Income Certificate (Provided by Tahesildar)\n• Cast Certificate\n• Cast Validity Certificate\n• Mark sheet for last appeared examination\n• Mark sheet for SSC or HSC\n• Father date Certificate (if required)\n• Hostel Certificate (if required)\n• CAP round allotment letter"
+  ],
+  "eligibility": [
+    "• The parents / Guardian annual income above Rs. 2,50,000\n• Student category should be Scheduled caste or Neo bouddhist\n• Student should be resident of Maharashtra\n• Student should be passes SSC/equivalent Matric.\n• Institute should be located in Maharashtra & shall be government recognized.\n• For Professional Courses student should admit through CAP round only\n• Only 1 Failure is allowed in whole curriculum."
+  ],
+  "id": "college-f6ddf79e40304bb3",
+  "source": {
+    "retrievedOn": "2026-12-24",
+    "title": "Post-Matric Tuition Fee and Examination Fee (Freeship)",
+    "url": "https://mahadbt2.maharashtra.gov.in/college-student"
+  },
+  "status": "verified",
+  "summary": "The Post-Matric Tuition Fee and Examination Fee (Freeship) Scheme provides financial assistance to students belonging to Scheduled Castes (SC) and Neo-Buddhist categories for pursuing education beyond Class 10. The scheme covers 100% reimbursement of tuition and examination fees charged by recognized institutions, ensuring that financial constraints do not hinder access to higher education",
+  "verifiedOn": "2026-12-24"
+}

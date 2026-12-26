@@ -60,7 +60,7 @@ export function Footer({
       title: "Explore",
       items: [
         { label: "Ask SaySo", href: askHref },
-        { label: "Explore schemes", href: sectionHref("explore-schemes") },
+        { label: "Explore schemes", href: "/schemes" },
         { label: "How it works", href: sectionHref("how-it-works") },
       ],
     },

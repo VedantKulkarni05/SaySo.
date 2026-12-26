@@ -1,0 +1,66 @@
+{
+  "schemeId": "college-a67f7636bfb59ee6",
+  "status": "draft",
+  "source": {
+    "retrievedOn": "2026-12-24",
+    "title": "Eklavya Scholarship",
+    "url": "https://mahadbt2.maharashtra.gov.in/college-student"
+  },
+  "sourceSha256": "0594f859bd7e4a53efd2c9be1e9aa370b13676897daecf4e66a5d75bda76b465",
+  "criteria": [
+    {
+      "section": "eligibility",
+      "evidence": "Students must have graduate from Law, Commerce & Arts having 60% marks and for Science student must have scored 70%.",
+      "blocked": "Confirm whether marks are inclusive minimums and how other streams are treated."
+    },
+    {
+      "section": "eligibility",
+      "evidence": "Annual income of the applicant's parents should be less than/equal to Rs. 75,000/- limit.",
+      "checks": [
+        {
+          "field": "annualParentsIncomeInr",
+          "operator": "lte",
+          "value": 75000
+        }
+      ]
+    },
+    {
+      "section": "eligibility",
+      "evidence": "The applicant must be a resident of Maharashtra State.",
+      "checks": [
+        {
+          "field": "maharashtraResident",
+          "operator": "eq",
+          "value": true
+        }
+      ]
+    },
+    {
+      "section": "eligibility",
+      "evidence": "The beneficiary should not do a part-time or full-time job anywhere.",
+      "checks": [
+        {
+          "field": "hasPartOrFullTimeJob",
+          "operator": "eq",
+          "value": false
+        }
+      ]
+    },
+    {
+      "section": "eligibility",
+      "evidence": "Maharashtrian Students studying Out of Maharashtra cannot apply for this scheme.",
+      "checks": [
+        {
+          "field": "studiesInMaharashtra",
+          "operator": "eq",
+          "value": true
+        }
+      ]
+    },
+    {
+      "section": "summary",
+      "evidence": "This scheme is designed to support meritorious students from economically weaker sections pursuing postgraduate education. The scheme provides financial assistance to eligible students who have secured qualifying marks in their graduation and are admitted to recognized institutions, helping them continue higher studies without financial constraints.",
+      "manual": "Confirm postgraduate admission requirements with MahaDBT."
+    }
+  ]
+}

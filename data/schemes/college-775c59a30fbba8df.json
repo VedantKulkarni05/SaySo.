@@ -1,0 +1,23 @@
+{
+  "application": "The application for this scheme should be submitted through the MahaDBT portal using the registered MahaID.",
+  "benefits": [
+    "From Maintenance allowance user can get fund for Professional course books, Stationary, Residence & Food.\nAs bellow (from hostel date of joining to date of Exam or Max 10 month)\n1. For students who are residing in Government Hostels.\nCourse duration between 4 to 5 years: 700/- Rs per month (Rs 7000 PA.)\nCourse duration between 2 to 3 years: 500/- Rs per month (Rs 5000 PA.)\nCourse duration bellow 2 years : 500/- Rs per month (Rs 5000 PA.)\n2. For students who are eligible for Government hostels but not admitted in Government Hostels.\nCourse duration between 4 to 5 years: 1000/- Rs per month (Rs 10000 PA.)\nCourse duration between 2 to 3 years: 700/- Rs per month (Rs 7000 PA.)\nCourse duration bellow 2 years: 500/- Rs per month (Rs 5000 PA.)"
+  ],
+  "department": "Social Justice and Special Assistance",
+  "documents": [
+    "• Caste Certificate\n• Parents Income Cert.\n• College Admission Receipt\n• Warden Letter(If student not getting admission in hostel)\n• His/hers Registration/Application ID with GOI post matric scholarship scheme"
+  ],
+  "eligibility": [
+    "Student should be admitted in professional Course.\nStudents should be the scholarship holder of Government of India\nThe limit of income will be applicable as per the Government of India scholarship scheme i.e. annual income limit less than or equal to 2.5 lac\nStudents who are studying in the professional curriculum and residing in Hostel (Government. or Institutes Hostel or outside)."
+  ],
+  "id": "college-775c59a30fbba8df",
+  "renewal": "No Renewal Policy available.",
+  "source": {
+    "retrievedOn": "2026-12-24",
+    "title": "Maintenance Allowance for student Studying in professional courses",
+    "url": "https://mahadbt2.maharashtra.gov.in/college-student"
+  },
+  "status": "verified",
+  "summary": "The Maintenance Allowance for Students Studying in Professional Courses provides monthly financial assistance to students belonging to Scheduled Castes (SC) and Neo-Buddhist categories who are pursuing professional courses. The allowance is intended to support day-to-day living expenses such as food, accommodation, and study materials, helping students continue their education without financial hardship",
+  "verifiedOn": "2026-12-24"
+}

@@ -1,0 +1,22 @@
+{
+  "application": "The application for this scheme should be submitted through the MahaDBT portal using the registered MahaID.",
+  "benefits": [
+    "1. Family income above 2,50,000 to Less than or up to 8,00,000 Lakh then 80 % of (Private Institute Course Fee - Government Institute Course fee).\n2. Family income Less than or equal to 2,50,000 then 100 % of (Private Institute Course Fee - Government Institute Course fee)."
+  ],
+  "department": "Skill Development, Employment And Entrepreneurship",
+  "documents": [
+    "1)Aadhaar Card.\n2)Ration Card.\n3)Mark sheet SSC /HSC.\n4)Previous year mark sheet for renewal.\n5)Domicile certificate.\n6)Income certificate competent authority."
+  ],
+  "eligibility": [
+    "1. Admission taken through PPP scheme in Government Industrial Training Institute or Private Industrial Training Institute and admitted through central Online Admission Process.\n2.No scholarship for Management Quota Admission.\n3.Student should belong to OPEN Category and Economical Weaker Section (EWS).\n4.Overall Family Income will be considered (Father + Mother Income)\n5.Orphan candidate requires Recommendation Letter.\n6.Candidate should not have taken any benefit for course previously from Government or Private ITI.\n7.Candidate should not have taken any benefit for training program sponsored by State / Central Government / Department / Local Body / Company or Corporation.\n8.Domicile of Maharashtra.\n9.Admission taken for DGT, New Delhi or MSCVT approved courses.\n10.Benefit applicable to only 2 children.\n11.Attendance criteria is mandatory.\n12.Candidate need to attend each semester /annual exam. If any medical emergency then after recommendation by institute Regional Joint Director should certify or recommend.\n13.Non Satisfactory educational progress due to misconduct- Failure in academic year, not fulfilling attendance criteria if found then candidate will not be eligible for scholarship."
+  ],
+  "id": "college-f2ea86f971b6f3d2",
+  "source": {
+    "retrievedOn": "2026-12-24",
+    "title": "Vocational Training Fee reimbursement for the students belonging to socially and educationally backward class and Open Category (Economically weaker section) students",
+    "url": "https://mahadbt2.maharashtra.gov.in/college-student"
+  },
+  "status": "verified",
+  "summary": "The scheme aims to provide financial assistance to eligible students pursuing vocational training courses. The scheme supports students by reimbursing training fees in recognized institutions, helping them acquire industry-relevant skills and improve employability.",
+  "verifiedOn": "2026-12-24"
+}

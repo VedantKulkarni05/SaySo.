@@ -1,0 +1,22 @@
+{
+  "application": "The application for this scheme should be submitted through the MahaDBT portal using the registered MahaID.",
+  "benefits": [
+    "1. 10th to 12th standard Rs. 2,000/-\n2.Graduation – excluding Government / University recognized professional courses Rs. 2,500/-\n3.Post-Graduation – excluding Government / University recognized professional courses Rs. 3,000/-\n4.Vocational Diploma – Government / University recognized professional courses Rs. 2,500/-\n5.Vocational Degree – Government / University recognized professional courses Rs. 5,000/-\n6.Passing MPSC Preliminary Examination Rs. 5,000/-\n7.Passing UPSC Preliminary Examination Rs. 8,000/-\n8.Students registered for Ph.D. course (benefit will be admissible only once for a single research) Rs. 5,000/-"
+  ],
+  "department": "Department of Labour",
+  "documents": [
+    "Marksheet/Certificate, Bonafide Certificate, , Fee Receipt, ,Gap Certificate Income Certificate/ITR Form 16"
+  ],
+  "eligibility": [
+    "Registered members and dependents pursuing general education, MPSC/UPSC, or PhD."
+  ],
+  "id": "others-8feb7848f4b99178",
+  "source": {
+    "retrievedOn": "2026-12-24",
+    "title": "General Educational Financial Assistance Scheme",
+    "url": "https://mahadbt2.maharashtra.gov.in/others"
+  },
+  "status": "verified",
+  "summary": "Financial aid for workers' children education. Requires minimum 60% marks in previous exam. Covers 10th to Post-Graduation, MPSC/UPSC main exam after passing prelims, PhD registration at recognized universities.",
+  "verifiedOn": "2026-12-24"
+}

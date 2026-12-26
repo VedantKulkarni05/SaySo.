@@ -1,0 +1,23 @@
+{
+  "application": "The application for this scheme should be submitted through the MahaDBT portal using the registered MahaID.",
+  "benefits": [
+    "A. Professional Courses\nQuota\nSr.No. | Type | District Wise Quota\n1 | Student whose parents are Registered Labor/Alpabhudharak (Marginal Land Holder). | All Eligible Students\n2 | Student whose parent's Annual Family income up to 1 Lakhs. | All Eligible Students\n3 | Student whose parent's Annual Family income in between 1 Lakh to 8 Lakhs. | Set of 500 per district (33% reserved for Girls and as per course wise merit decided)\nSr. No | Allowance | Students pursuing higher education in cities including Mumbai city, Mumbai suburbs, Navi Mumbai, Thane, Pune, Pimpri Chinchwad and Nagpur | Students pursuing higher education in other revenue divisional cities and remaining C class municipal areas | Students pursuing higher education in other districts | Students pursuing higher education in Talukas\n1 | Food Allowance | 32,000 | 28,000 | 25,000 | 23,000\n2 | Residence Allowance | 20,000 | 15,000 | 12,000 | 10,000\n3 | Subsistence Allowance | 8,000 | 8,000 | 6,000 | 5,000\nTotal Amount | 60,000 | 51,000 | 43,000 | 38,000"
+  ],
+  "department": "Directorate of Art",
+  "documents": [
+    "Students should submit domicile certificate issued by Authorized official.\nRegistered labour certificate / Alpabudharak Certificate/ Family Annual Income Certificate.\nHosteller Document.\nStudents should submit previous year Annual income certificate issued by Authorized official.\nCAP Related document.\nGap Related Document(if Gap is there)\nFamily Declaration Certificate about two children’s.\nAttendance Certificate.\nPrevious year Mark sheet."
+  ],
+  "eligibility": [
+    "Applicant should be Domicile of Maharashtra.\nFor professional courses, Applicant should be a child of registered labor , child of Alpabhudarak or both as total annual income of family/ Guardian should not be more than 8 lakh.\nApplicant should submit Family Annual Income Certificate.\nAs per Government Resolution first two children eligible for scheme.\nCandidates are eligible those who have taken an admission under general category.\nApplicant should be hosteller.(Govt/Private hostel/ Paying Guest/ Tenant.)\nApplicant should not avail any other Nirvah Bhatta benefit.\nDuring course, candidate should not have a gap of 2 years.\nApplicant should attempt every semester or annual exam."
+  ],
+  "id": "college-157ea2993091d12d",
+  "renewal": "Last year, students availed scholarship, He/She can apply for the renewal Scholarship.\nTo Renew the application, the students should use an application ID, The list published on website of Department- Directorate of Art.",
+  "source": {
+    "retrievedOn": "2026-12-24",
+    "title": "Dr Panjabrao Deshmukh Hostel Maintenance Allowance",
+    "url": "https://mahadbt2.maharashtra.gov.in/college-student"
+  },
+  "status": "verified",
+  "summary": "The Panjabrao Deshmukh Vastigruh Nirvah Bhatta Yojana is designed to provide financial assistance to eligible students towards their accommodation and daily living expenses during the course of their education. Under this scheme, students who are unable to access hostel facilities or who reside away from their native place for pursuing higher education are granted a maintenance allowance to support their lodging and related expenses.",
+  "verifiedOn": "2026-12-24"
+}

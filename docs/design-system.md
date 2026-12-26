@@ -141,21 +141,11 @@ The landing-specific composition lives in `src/features/landing/`. Static approv
 - `CoverageStrip`: matches the desktop (4:62), tablet (24:431) and mobile (6:58) layouts. It presents the Phase 1 geographic/source scope and target languages; it does not indicate that Marathi and Hindi routing are already implemented.
 - Hero accents use the existing display/editorial typography and shared CTA buttons. `text-hero-description` and `text-question` define the remaining recurring text roles.
 
-Once the respective routes exist, pass their destinations to the hero:
-
-```tsx
-<HeroSection
-  askHref="/ask"
-  eligibilityHref="/eligibility"
-  suggestionHref={prefilledQuestionHref}
-/>
-```
-
-The Ask feature will define the prefilled-question URL contract. Until those routes exist, both CTA buttons remain disabled. The desktop suggested-question link now scrolls to the landing product preview; there are no links to unimplemented routes.
+The hero links to the scholarship chooser at `/eligibility`. Ask remains disabled until its route exists. The suggested question links to the product preview.
 
 ## Landing page — scheme discovery and product preview (Phase 2)
 
-- `CategoriesSection` (desktop 10:79, tablet 24:435, mobile 10:137) composes the six approved category cards in a three-column desktop grid, two-column tablet grid and bordered mobile list. The native dialog loads on first selection and then stays mounted for browser focus restoration and receives the selected category's title, example question and official URL (preview nodes 20:371, 20:385, 20:399, 20:413, 20:427, 20:441). Each official portal link opens a new tab. The eligibility action is disabled until its real destination exists; a future route can supply `eligibilityHrefs` by category ID.
+- `CategoriesSection` links each category to the filtered scheme directory. Reviewed scheme details link directly to their guided check. All details show published criteria and the official source.
 - `ProductPreview` (desktop 4:97, tablet 24:453, mobile 6:88) uses the approved farmer conversation by default. The three example buttons select local illustrative conversations, with an accessible selected state and live region. This is an intentional local interaction in place of the prototype's example-button navigation: no personal questions, Gemini, Sarvam, API calls or eligibility results are involved. The compact composer is visibly disabled. The Marathi example demonstrates the target language, not active locale routing.
 - `Button` and `ButtonLink` support the compact size and soft variant for the modal. `QuestionComposer` supports a preview presentation and a disabled-only state; `SourceCard` supports a compact presentation. Their existing defaults are unchanged.
 - `content.ts` owns the category labels, approved portal links and example copy. Actual scheme records and eligibility logic remain in the future data/domain features.

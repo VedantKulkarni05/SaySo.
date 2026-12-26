@@ -1,0 +1,22 @@
+{
+  "application": "The application for this scheme should be submitted through the MahaDBT portal using the registered MahaID.",
+  "benefits": [
+    "Project cost:\n500 birds @ Rs.350/bird — Rs.1,75,000/-\n2 months feed (7.2kg/bird x Rs.27/kg x 500 birds) — Rs.97,200/-\nHousing @ Rs.100/bird — Rs.50,000/-\nEquipment (feed/water/egg-nest) @ Rs.20/bird — Rs.10,000/-\nTotal cost: Rs.3,32,200/-.\nSubsidy:\nGeneral category (50%) — Rs.1,66,100/-\nSC/ST category (75%) — Rs.2,49,150/-"
+  ],
+  "department": "Department of Animal Husbandry and Dairying",
+  "documents": [
+    "1. Ration Card (first page and page with family members’ names) - if not fetched automatically\n2. UDID certificate (min. 40% disability) - physically disabled applicants, if not fetched automatically\n3. Marriage certificate / Grampanchayat Adhikari certificate - women applicants whose name has changed\n4. Caste certificate - SC/ST applicants, if not fetched automatically\n5. Grampanchayat NOC\n6. Certificate of membership of Mahila Bachat Gat (Women SHG) - women applicants who select 'Yes' for SHG member"
+  ],
+  "eligibility": [
+    "Landless\nMarginal landholders\nSmall landholders\nWomen SHG beneficiaries (from above)\nReservation: 5% for persons with disability; 50% for women\nEligibility conditions: 2 years' experience in the poultry farming is required"
+  ],
+  "id": "others-eef716a857883de3",
+  "source": {
+    "retrievedOn": "2026-12-24",
+    "title": "Distribution of 500 improved/native poultry birds for egg production",
+    "url": "https://mahadbt2.maharashtra.gov.in/others"
+  },
+  "status": "verified",
+  "summary": "To give landless, marginal/small farmers and women SHGs a supplementary income source through backyard layer poultry, by supplying 500 improved/native egg-laying birds (16-18 weeks) together with shed, feed and equipment.",
+  "verifiedOn": "2026-12-24"
+}

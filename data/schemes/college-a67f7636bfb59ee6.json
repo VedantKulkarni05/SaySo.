@@ -1,0 +1,22 @@
+{
+  "application": "The application for this scheme should be submitted through the MahaDBT portal using the registered MahaID.",
+  "benefits": [
+    "Rs.5000/- for all sanction students.\nSelection of Candidates Is on Merit basis"
+  ],
+  "department": "Directorate of Higher Education",
+  "documents": [
+    "Annual Income Certificate issued by Tahsildar.\nPrevious Year Mark sheet.\nDomicile certificate."
+  ],
+  "eligibility": [
+    "Students must have graduate from Law, Commerce & Arts having 60% marks and for Science student must have scored 70%.\nAnnual income of the applicant's parents should be less than/equal to Rs. 75,000/- limit.\nThe applicant must be a resident of Maharashtra State.\nThe beneficiary should not do a part-time or full-time job anywhere.\nMaharashtrian Students studying Out of Maharashtra cannot apply for this scheme."
+  ],
+  "id": "college-a67f7636bfb59ee6",
+  "source": {
+    "retrievedOn": "2026-12-24",
+    "title": "Eklavya Scholarship",
+    "url": "https://mahadbt2.maharashtra.gov.in/college-student"
+  },
+  "status": "verified",
+  "summary": "This scheme is designed to support meritorious students from economically weaker sections pursuing postgraduate education. The scheme provides financial assistance to eligible students who have secured qualifying marks in their graduation and are admitted to recognized institutions, helping them continue higher studies without financial constraints.",
+  "verifiedOn": "2026-12-24"
+}

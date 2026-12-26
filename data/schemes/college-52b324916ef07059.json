@@ -1,0 +1,23 @@
+{
+  "application": "The application for this scheme should be submitted through the MahaDBT portal using the registered MahaID.",
+  "benefits": [
+    "Stipend 500/- Rs per month"
+  ],
+  "department": "Skill Development, Employment And Entrepreneurship",
+  "documents": [
+    "1) Income Certificate.\n2) Mark sheet (as per course criteria).\n3) Aadhaar Card.\n4) Domicile Certificate.\n5) Non Creamy Certificate.\n6) Caste certificate."
+  ],
+  "eligibility": [
+    "1. The trainee should be domicile in Maharashtra.\n2. The annual income should not exceed Rs. 8 lac. Future amendments made by the Government of Maharashtra (GoM) for non-creamy layer criteria will be applicable.\n3. Only two siblings within a family are eligible for this benefit.\n4. The benefit will be provided in two instalments.\n5. Maintaining an average of 80% attendance is mandatory.\n6. For trainees enrolled in a 2-year duration trade, passing the first year is necessary.\n7. SC trainees with an annual income of less than Rs. 2.5 lac are also eligible for the Post Matric Scholarship.\n8. Trainees suspended or found non-eligible for the All India Trade Test (AITT) will not qualify.\n9. Trainees who have left the GITI are not eligible from their date of departure.\n10. Having an Aadhar-seeded savings bank account in a nationalized bank is mandatory.\n11. Trainee registration on the MAHA-DBT portal is compulsory.\n12. The scheme will be implemented exclusively through the MAHA-DBT portal.\n13. Trainees in PITI are ineligible for this scheme."
+  ],
+  "id": "college-52b324916ef07059",
+  "renewal": "i) The student have to be on roll in next year.\nii) Attendance is As per DGT criteria.",
+  "source": {
+    "retrievedOn": "2026-12-24",
+    "title": "Stipend of Rs. 500 per month for trainees in Craftsman Training Scheme in Govt ITI",
+    "url": "https://mahadbt2.maharashtra.gov.in/college-student"
+  },
+  "status": "verified",
+  "summary": "The scheme aims to provide financial support to students undergoing technical and vocational training. The scheme offers a monthly stipend to eligible trainees enrolled in Government Industrial Training Institutes (ITIs), helping them meet basic expenses during the training period and encouraging skill development.",
+  "verifiedOn": "2026-12-24"
+}

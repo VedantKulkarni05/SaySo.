@@ -2,13 +2,10 @@ import { mkdir, readFile, readdir, rename, rm, writeFile } from "node:fs/promise
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
+import { verifiedScheme } from "../src/features/schemes/schema.mjs";
+
 const projectRoot = fileURLToPath(new URL("../", import.meta.url));
 
-/**
- * Combine verified, version-controlled scheme records into one deterministic
- * JSON array. Eligibility and scheme-field validation will be added once the
- * official source data has been reviewed and the schema has been agreed.
- */
 export async function buildSchemes({ root = projectRoot } = {}) {
   const sourceDir = path.join(root, "data", "schemes");
   const outputDir = path.join(root, "data", "generated");
@@ -37,7 +34,14 @@ export async function buildSchemes({ root = projectRoot } = {}) {
       throw new Error(`Scheme ${file} must contain a JSON object.`);
     }
 
-    schemes.push(record);
+    const parsed = verifiedScheme.safeParse(record);
+    if (!parsed.success) {
+      throw new Error(`Invalid scheme ${file}: ${parsed.error.message}`);
+    }
+    if (file !== `${parsed.data.id}.json`) {
+      throw new Error(`Scheme filename must match its ID: ${file}`);
+    }
+    schemes.push(parsed.data);
   }
 
   await mkdir(outputDir, { recursive: true });

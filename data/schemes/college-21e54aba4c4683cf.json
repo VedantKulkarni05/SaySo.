@@ -1,0 +1,22 @@
+{
+  "application": "The application for this scheme should be submitted through the MahaDBT portal using the registered MahaID.",
+  "benefits": [
+    "50% fee reimbursement (tuition fee + exam fee) will be provided."
+  ],
+  "department": "Directorate of Medical Education and Research",
+  "documents": [
+    "Domicile Certificate\nNew applicants need to submit HSC and SSC marksheet\nIncome certificate of Parents.\nPrevious year's marksheet.\nAffidavit\nAadhar card\nStudent's PAN card (optional)\nFather's PAN card\nMother's PAN card (optional)"
+  ],
+  "eligibility": [
+    "1. For MBBS/BDS and other courses candidates who's Family's annual income < Rs.8,00,000.\n2. Candidates are eligible those who have taken an admission under General category and SEBC Category"
+  ],
+  "id": "college-21e54aba4c4683cf",
+  "source": {
+    "retrievedOn": "2026-12-24",
+    "title": "Rajarshri Chhatrapati Shahu Maharaj Fee Reimbursement Scheme",
+    "url": "https://mahadbt2.maharashtra.gov.in/college-student"
+  },
+  "status": "verified",
+  "summary": "The scheme aims to provide financial assistance to eligible students pursuing medical and allied health science courses in recognized institutions. The scheme supports students from economically weaker sections by reimbursing tuition and examination fees, helping reduce their financial burden and enabling them to continue their professional education",
+  "verifiedOn": "2026-12-24"
+}

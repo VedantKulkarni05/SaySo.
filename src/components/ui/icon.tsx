@@ -8,6 +8,9 @@ import {
   MinusSignIcon,
   PlusSignIcon,
   SentIcon,
+  Plant01Icon,
+  Search01Icon,
+  ArrowDown01Icon,
 } from "@hugeicons/core-free-icons";
 import { HugeiconsIcon } from "@hugeicons/react";
 
@@ -21,6 +24,9 @@ const icons = {
   minus: MinusSignIcon,
   plus: PlusSignIcon,
   send: SentIcon,
+  plant: Plant01Icon,
+  search: Search01Icon,
+  down: ArrowDown01Icon,
 } as const;
 
 type IconProps = {

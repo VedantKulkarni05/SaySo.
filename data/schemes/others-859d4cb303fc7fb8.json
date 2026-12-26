@@ -1,0 +1,22 @@
+{
+  "application": "The application for this scheme should be submitted through the MahaDBT portal using the registered MahaID.",
+  "benefits": [
+    "State: ₹5k/3k/2k;\nNational: ₹7k/5k/3k;\nInternational: flat ₹15,000 for 1st/2nd/3rd ranks."
+  ],
+  "department": "Department of Labour",
+  "documents": [
+    "Sports Rank Certificate (DSO certified),"
+  ],
+  "eligibility": [
+    "Students excelling in sports at State, National, or International levels."
+  ],
+  "id": "others-859d4cb303fc7fb8",
+  "source": {
+    "retrievedOn": "2026-12-24",
+    "title": "Sports Financial Assistance Scheme",
+    "url": "https://mahadbt2.maharashtra.gov.in/others"
+  },
+  "status": "verified",
+  "summary": "Financial assistance for workers/children excelling in sports at State, National, or International levels.",
+  "verifiedOn": "2026-12-24"
+}

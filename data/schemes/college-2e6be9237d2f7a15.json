@@ -1,0 +1,22 @@
+{
+  "application": "The application for this scheme should be submitted through the MahaDBT portal using the registered MahaID.",
+  "benefits": [
+    "100% fee reimbursement (Tuition fee + Exam fee) will be provided."
+  ],
+  "department": "Directorate of Medical Education and Research",
+  "documents": [
+    "Domicile Certificate\nNew applicants need to submit HSC and SSC marksheet\nIncome certificate of Parents.\nPrevious year's marksheet.\nAffidavit\nAadhar card\nStudent's PAN card (optional)\nFather's PAN card\nMother's PAN card (optional)"
+  ],
+  "eligibility": [
+    "1. For MBBS/BDS and other courses candidates who's Family\\s annual income < Rs.8,00,000.\n2. Candidates are eligible those who have taken an admission under General category and SEBC Category"
+  ],
+  "id": "college-2e6be9237d2f7a15",
+  "source": {
+    "retrievedOn": "2026-12-24",
+    "title": "Reimbursement of tuition fee and examination fee for girls under Rajarshri Chhatrapati Shahu Maharaj Tuition Fee Scholarship Scheme (100% Tuition Fee + Exam Fee)",
+    "url": "https://mahadbt2.maharashtra.gov.in/college-student"
+  },
+  "status": "verified",
+  "summary": "This scheme is to provide 100% reimbursement of tuition and examination fees to eligible girl students pursuing technical, medical, and professional courses such as MBBS, BDS, BAMS, and others in the institutions. The scheme aims to support students from economically weaker sections (EWS/EBC/SEBC), reduce financial burden, and promote greater access and participation of girls in higher education.",
+  "verifiedOn": "2026-12-24"
+}

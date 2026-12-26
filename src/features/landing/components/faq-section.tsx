@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { FaqItem } from "@/components/ui/faq-item";
 import { faqContent } from "../content";
 
@@ -13,7 +14,7 @@ export function FaqSection() {
       <h2 data-reveal="blur" id="faq-heading" className="w-full text-heading-compact font-bold lg:text-center lg:text-heading">
         {faqContent.heading}
       </h2>
-      <p className="w-full text-body text-muted lg:text-center lg:text-body-lg">{faqContent.description}</p>
+      <Link href="/ask" className="w-full text-body text-muted hover:underline lg:text-center lg:text-body-lg">{faqContent.description}</Link>
       <div className="flex w-full max-w-210 flex-col gap-2.5">
         {faqContent.items.map(({ question, answer }) => (
           <FaqItem key={question} question={question}>{answer}</FaqItem>

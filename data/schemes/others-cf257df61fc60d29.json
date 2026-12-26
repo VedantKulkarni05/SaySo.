@@ -1,0 +1,22 @@
+{
+  "application": "The application for this scheme should be submitted through the MahaDBT portal using the registered MahaID.",
+  "benefits": [
+    "Project cost: Bullock pair (livestock purchase) — Rs.1,50,000/-\nInsurance (3 years) — Rs.18,054/-\nTotal cost: Rs.1,68,054/-.\nSubsidy:\nGeneral category (50%) — Rs.84,027/-\nSC/ST category (75%) — Rs.1,26,041/-"
+  ],
+  "department": "Department of Animal Husbandry and Dairying",
+  "documents": [
+    "1. Farmer ID (AgriStack) - land details are fetched automatically, no need to upload 7/12 or 8A (land-holder applicants)\n2. 7/12 extract with \"other rights\" entry or Annexure \"J\" certificate issued by Collector - forest-right holders\n3. Certificate of sugarcane worker issued by Sugarcane Workers Welfare Corporation - landless applicants\n4. UDID certificate (min. 40% disability) - physically disabled applicants, if not fetched automatically\n5. Ration Card (first page and page with family members’ names) - if not fetched automatically\n6. Caste certificate - SC/ST applicants, if not fetched automatically\n7. Marriage certificate / Grampanchayat Adhikari certificate - women applicants whose name has changed\n8. Certificate of membership of Mahila Bachat Gat (Women SHG) - women applicants who select 'Yes' for SHG member"
+  ],
+  "eligibility": [
+    "Eligibility criteria\nLandless (registered sugarcane-harvest labourers)\nMarginal landholders\nSmall landholders\nForest-right holders\nWomen SHG beneficiaries (from above)\nReservation: 5% for persons with disability; 50% for women\nEligibility conditions:\nA marginal/small landholder farmer with a 7/12 extract in own name ,Annexure J for forest-right holders\nIf landless, a sugarcane-harvest labourer registered with the Sugarcane Harvest Labour Corporation (excluding forest-right holders)"
+  ],
+  "id": "others-cf257df61fc60d29",
+  "source": {
+    "retrievedOn": "2026-12-24",
+    "title": "Subsidy for farmers/livestock owners to purchase native bullock pairs",
+    "url": "https://mahadbt2.maharashtra.gov.in/others"
+  },
+  "status": "verified",
+  "summary": "To support landless,marginal/small farmers,forest-right holders,women of SHG and registered sugarcane-harvest labourers in adopting native bullock pairs for farm operations, promoting conservation of indigenous breeds and reducing dependence on farm machinery.",
+  "verifiedOn": "2026-12-24"
+}

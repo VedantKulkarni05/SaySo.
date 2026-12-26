@@ -1,0 +1,22 @@
+{
+  "application": "The application for this scheme should be submitted through the MahaDBT portal using the registered MahaID.",
+  "benefits": [
+    "Project cost: shed construction (1.2 sq.ft per bird, rate Rs.250/sq.ft) + feed & water containers @ Rs.50/bird + solar unit approx. Rs.1,50,000/- (not admissible if solar subsidy already availed under another scheme). Total cost: 3000 birds Rs.12,00,000/-;4000 birds rs.15,50,000; 5000 birds Rs.19,00,000/-.\nSubsidy: 50% for General category (3000 birds Rs.6,00,000/-, 4000 birds Rs.7,75,000; 5000 birds 9,50,000/-); 75% for SC/ST category (3000 birds Rs.9,00,000/-,4000 birds Rs.11,62,500, 5000 birds Rs.14,25,000/-). Subsidy released in 2 instalments: first after shed construction, second after equipment and bird purchase."
+  ],
+  "department": "Department of Animal Husbandry and Dairying",
+  "documents": [
+    "1. Farmer ID (AgriStack) - land details are fetched automatically, no need to upload 7/12 or 8A (land-holder applicants)\n2. 7/12 extract with \"other rights\" entry or Annexure \"J\" certificate issued by Collector - forest-right holders\n3. 5-year registered lease agreement - land less than 20 gunthas, or landless educated unemployed (not for forest-right holders)\n4. Ration Card (first page and page with family members’ names) - if not fetched automatically\n5. UDID certificate (min. 40% disability) - physically disabled applicants, if not fetched automatically\n6. Marriage certificate / Grampanchayat Adhikari certificate - women applicants whose name has changed\n7. Caste certificate - SC/ST applicants, if not fetched automatically\n8. In-principle loan sanction from bank (loan cases) or one-month bank statement showing own contribution (self-finance)\n9. Grampanchayat NOC\n10. Certificate of membership of Mahila Bachat Gat (Women SHG) - women applicants who select 'Yes' for SHG member"
+  ],
+  "eligibility": [
+    "- Marginal landholders\n- Small landholders\n- Forest-right holders\n- Educated unemployed\n- Women SHG beneficiaries (from above)\n- Reservation: 5% for persons with disability; 50% for women (benefit extended to other categories if sufficient eligible applicants are not available)\n- Eligibility conditions: 1) At least 20 gunthas owned, or at least 5-year registered lease land if land available is less than 20 gunthas(not applicable to forest-right holders) 2) At least 2 years' experience in poultry farming, or a government-recognised institution's training certificate, is required"
+  ],
+  "id": "others-46021666762cf708",
+  "source": {
+    "retrievedOn": "2026-12-24",
+    "title": "Entrepreneurship development through rearing of broiler poultry (3000-5000 birds)",
+    "url": "https://mahadbt2.maharashtra.gov.in/others"
+  },
+  "status": "verified",
+  "summary": "To promote broiler-poultry entrepreneurship by subsidising shed construction, solar power and feed/water equipment for rearing 3000 to 5000 broiler birds, generating self-employment for marginal/small farmers, educated unemployed and women SHGs.",
+  "verifiedOn": "2026-12-24"
+}

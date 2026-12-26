@@ -1,0 +1,23 @@
+{
+  "application": "The application for this scheme is submitted through the MahaDBT portal by the concerned institution.",
+  "benefits": [
+    "1) 5th to 7th 50/PM for 10 months.\n2) 8th to 10th Rs. 100/PM for 10 months.\n3) Disbursement will happen in two instalments.\nNote: No extra benefit for more than 10 months. For less than 10 months, the beneficiary will be paid for only the no. of months he attended school from the date of admission."
+  ],
+  "department": "Social Justice and Special Assistance",
+  "documents": [
+    "1)Domicile Certificate.\n2) Caste Certificate."
+  ],
+  "eligibility": [
+    "• Students must belong to the SC caste.\n• Students must be studying govt, govt aided or private non aided schools.\n• No Income limit.\n• Students must be a resident of Maharashtra.\n• For second instalment 60% attendance is mandatory of current academic year.\n• Student must be of BPL category.\n• All board student except Self Finance student school are eligible for the scheme.\n• If student gets fail for the year he/she is not eligible till he/she passes the class."
+  ],
+  "id": "school-248d9df220accb25",
+  "renewal": "Renewal applications same eligibility criteria of new application need to follow.",
+  "source": {
+    "retrievedOn": "2026-12-24",
+    "title": "Prematric Merit Scholarship for Students studying in Secondary Class (Std. Vth to Xth)",
+    "url": "https://mahadbt2.maharashtra.gov.in/school-student"
+  },
+  "status": "verified",
+  "summary": "The scheme aims to encourage meritorious students from socially and economically disadvantaged backgrounds to continue their education. The scheme provides financial assistance to eligible students based on academic performance, helping reduce dropout rates and promote completion of secondary education.",
+  "verifiedOn": "2026-12-24"
+}

@@ -1,0 +1,22 @@
+{
+  "application": "The application for this scheme should be submitted through the MahaDBT portal using the registered MahaID.",
+  "benefits": [
+    "Reimbursement of 50% course fee for passing GCC-TBC (30/40 wpm) with 50%+ marks."
+  ],
+  "department": "Department of Labour",
+  "documents": [
+    "Typing Certificate, Fees Receipt, Income Certificate/ITR Form 16,"
+  ],
+  "eligibility": [
+    "Beneficiaries passing the GCC-TBC exam with at least 50% marks."
+  ],
+  "id": "others-aaf3397424b9f8ac",
+  "source": {
+    "retrievedOn": "2026-12-24",
+    "title": "Government Computer Typing Basic Course Assistance Scheme",
+    "url": "https://mahadbt2.maharashtra.gov.in/others"
+  },
+  "status": "verified",
+  "summary": "Launched in 2023-24. A subsidy for workers (or their family members) who have passed the GCC-TBC examination with a minimum of 50% marks.",
+  "verifiedOn": "2026-12-24"
+}
