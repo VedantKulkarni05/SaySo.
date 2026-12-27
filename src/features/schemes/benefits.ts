@@ -1,5 +1,5 @@
 type Table = { headers: string[]; rows: string[][] };
-export type BenefitBlock = string | Table;
+type BenefitBlock = string | Table;
 
 const cells = (line: string) => line.split("|").map(cell => cell.trim());
 

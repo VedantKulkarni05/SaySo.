@@ -3,10 +3,11 @@
 import { useEffect, useRef, useState } from "react";
 import type { Locale } from "@/components/ui/language-switcher";
 import type { Speech } from "@/lib/server/voice";
+import { playOnDevice } from "./device";
 import { record } from "./recording";
 
 type Phase = "idle" | "permission" | "recording" | "ready" | "transcribing" | "loading" | "playing";
-type Feedback = "denied" | "failed" | "unsupported" | "limit" | "unclear" | "review" | "expired" | "disabled";
+type Feedback = "silent" | "noVoice" | "denied" | "failed" | "unsupported" | "limit" | "unclear" | "review" | "expired" | "disabled";
 
 async function post(path: string, headers: Record<string, string>, body: BodyInit, signal: AbortSignal) {
   const response = await fetch(path, {
@@ -23,7 +24,7 @@ function feedback(error: unknown): Feedback {
   if (error instanceof DOMException && error.name === "NotAllowedError") return "denied";
   if (error instanceof Error) {
     switch (error.message) {
-      case "disabled": case "expired": case "limit": case "unclear": return error.message;
+      case "silent": case "disabled": case "expired": case "limit": case "unclear": return error.message;
       case "invalid": return "unclear";
     }
   }
@@ -33,6 +34,7 @@ function feedback(error: unknown): Feedback {
 export function useVoice() {
   const [phase, setPhase] = useState<Phase>("idle");
   const [notice, setNotice] = useState<Feedback>();
+  const [fallback, setFallback] = useState<Speech>();
   const [active, setActive] = useState<Speech>();
   const current = useRef<AbortController | null>(null);
   const stopRecording = useRef<() => void>(undefined);
@@ -48,6 +50,7 @@ export function useVoice() {
     clip.current = null;
     setPhase("idle");
     setActive(undefined);
+    setFallback(undefined);
     setNotice(message);
   }
 
@@ -90,7 +93,7 @@ export function useVoice() {
     }
   }
 
-  async function play(speech: Speech) {
+  async function play(speech: Speech, device = false) {
     cancel();
     if (active === speech) return;
     const controller = new AbortController();
@@ -98,6 +101,17 @@ export function useVoice() {
     const { signal } = controller;
     setActive(speech);
     setPhase("loading");
+    if (device) {
+      playOnDevice(speech, signal, () => setPhase("playing"), cancel);
+      return;
+    }
+
+    function offerDevice(error: unknown) {
+      if (signal.aborted) return;
+      cache.current.delete(speech);
+      cancel(feedback(error));
+      if (window.speechSynthesis && window.SpeechSynthesisUtterance) setFallback(speech);
+    }
     try {
       let audio = cache.current.get(speech);
       if (!audio) {
@@ -115,14 +129,14 @@ export function useVoice() {
         URL.revokeObjectURL(url);
       }, { once: true });
       player.onended = () => cancel();
-      player.onerror = () => cancel("failed");
+      player.onerror = offerDevice;
       await player.play();
       if (!signal.aborted) setPhase("playing");
     } catch (error) {
-      if (!signal.aborted) cancel(feedback(error));
+      offerDevice(error);
     }
   }
 
-  return { phase, notice, active, listen, transcribe, play, cancel, finish: () => stopRecording.current?.(),
+  return { phase, notice, active, fallback, listen, transcribe, play, cancel, finish: () => stopRecording.current?.(),
     listening: phase === "permission" || phase === "recording" || phase === "ready" || phase === "transcribing" };
 }

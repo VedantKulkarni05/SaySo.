@@ -1,11 +1,14 @@
 import type { z } from "zod";
 import type { eligibilityDraft, proposedCheck } from "./schema.mjs";
+import type { Locale } from "@/components/ui/language-switcher";
+import { eligibilityMessages } from "./messages.mjs";
 import records from "../../../data/generated/eligibility.json" with { type: "json" };
 
 type Check = z.infer<typeof proposedCheck>;
-type Pilot = Pick<z.infer<typeof eligibilityDraft>, "schemeId" | "source" | "criteria">;
+type Pilot = Pick<z.infer<typeof eligibilityDraft>, "schemeId" | "source" | "criteria"> & { captureFields: string[] };
+type Passage = Pick<Pilot["criteria"][number], "section" | "evidence">;
 type Field = Check["field"];
-export type QuestionId = Field | "renewal";
+type QuestionId = Field | "renewal";
 export type Answer = "yes" | "no" | "unsure";
 type Values = Partial<Record<QuestionId, Answer>>;
 export type Answers = { readonly schemeId: string; readonly values: Readonly<Values> };
@@ -18,74 +21,44 @@ function answersFor(schemeId: string, state?: Answers): Readonly<Values> {
   return state?.schemeId === schemeId ? state.values ?? {} : {};
 }
 
-export type Question = { id: QuestionId; prompt: string };
-export type CheckResult = {
+export type Question = Passage & { id: QuestionId; prompt: string };
+type CheckResult = Passage & {
   id: Field;
   reason: string;
-  evidence: string;
   outcome: "met" | "not-met" | "unanswered" | "unsure";
 };
-type Notice = { message: string; evidence: string };
-
-export const answerOptions = [
-  { value: "yes", label: "Yes" },
-  { value: "no", label: "No" },
-  { value: "unsure", label: "Not sure" },
-] as const;
+type Notice = Passage & { message: string };
 
 // check-eligibility.mjs validates these records before bundling. Keep Node and Zod out of the browser.
 const pilots = new Map((records as Pilot[]).map(record => [record.schemeId, record]));
-const comparators = {
-  lt: "less than", lte: "at most", eq: "exactly", gte: "at least", gt: "more than",
-};
 
-function wording(check: Check): { prompt: string; requirement: string } {
+function wording(check: Check, copy: ReturnType<typeof eligibilityMessages>): { prompt: string; requirement: string } {
   switch (check.field) {
     case "currentClass": {
-      const classes = "Class " + check.value.join(" or ");
-      return {
-        prompt: `Are you studying in ${classes}?`,
-        requirement: `You must be studying in ${classes}.`,
-      };
+      const classes = copy.classes(check.value);
+      return { prompt: copy.classPrompt(classes), requirement: copy.classRule(classes) };
     }
     case "class10Percent":
     case "firstAttemptSscPercent":
     case "class11Percent": {
-      const context = {
-        class10Percent: "in Class 10",
-        firstAttemptSscPercent: "on your first SSC attempt",
-        class11Percent: "at the end of Class 11",
-      }[check.field];
-      const threshold = `${comparators[check.operator]} ${check.value}% ${context}`;
-      return {
-        prompt: `Did you score ${threshold}?`,
-        requirement: `${check.field === "class11Percent" ? "Renewal" : "This scholarship"} requires ${threshold}.`,
-      };
+      const context = copy.scoreContexts[check.field];
+      const threshold = copy.compare(check.value + "%", check.operator);
+      return { prompt: copy.scorePrompt(threshold, context),
+        requirement: copy.scoreRule(threshold, context, check.field === "class11Percent") };
     }
     case "annualParentsIncomeInr": {
-      const threshold = `${comparators[check.operator]} ₹${check.value.toLocaleString("en-IN")}`;
-      return {
-        prompt: `Is your parents’ combined annual income ${threshold}?`,
-        requirement: `Your parents’ combined annual income must be ${threshold}.`,
-      };
+      const threshold = copy.compare("₹" + check.value.toLocaleString("en-IN"), check.operator);
+      return { prompt: copy.incomePrompt(threshold), requirement: copy.incomeRule(threshold) };
     }
+    case "physicsOrMathsUndergraduate":
+    case "stateVidyaniketanClass10":
+      return copy[check.field];
     case "maharashtraResident":
-      return {
-        prompt: "Are you a Maharashtra resident?",
-        requirement: check.value ? "You must be a Maharashtra resident." : "Maharashtra residents are excluded.",
-      };
+      return { prompt: copy.residentPrompt, requirement: copy.residentRule(check.value) };
     case "hasPartOrFullTimeJob":
-      return {
-        prompt: "Do you have a part-time or full-time job?",
-        requirement: check.value
-          ? "You must have a part-time or full-time job."
-          : "You must not have a part-time or full-time job.",
-      };
+      return { prompt: copy.jobPrompt, requirement: copy.jobRule(check.value) };
     case "studiesInMaharashtra":
-      return {
-        prompt: "Are you studying in Maharashtra?",
-        requirement: check.value ? "You must study in Maharashtra." : "You must study outside Maharashtra.",
-      };
+      return { prompt: copy.studyPrompt, requirement: copy.studyRule(check.value) };
   }
 }
 
@@ -98,23 +71,12 @@ function outcome(check: Check, answer?: Answer): CheckResult["outcome"] {
   return answer === expected ? "met" : "not-met";
 }
 
-const explanations = {
-  met: "Your answer meets this requirement.",
-  "not-met": "Your answer does not meet this requirement.",
-  unanswered: "This question has not been answered.",
-  unsure: "You chose Not sure. Confirm this requirement on MahaDBT.",
-};
-
-const summaries = {
-  "criteria-not-met": "At least one checked requirement is not met.",
-  "needs-verification": "More information needed. Review the skipped or uncertain answers.",
-  "official-verification-required": "Official verification required. Check the unresolved rules on MahaDBT before applying.",
-  "checked-criteria-met": "You may be eligible. Confirm the remaining requirements on MahaDBT.",
-};
-
-export function getEligibilityGuide(schemeId: string, state?: Answers) {
+export function getEligibilityGuide(schemeId: string, state?: Answers, locale: Locale = "en") {
   const pilot = pilots.get(schemeId);
   if (!pilot) return { status: "unsupported", schemeId } as const;
+  const copy = eligibilityMessages(locale);
+  const notices: Record<string, string> = copy.notices;
+  const translatedNotice = (message: string) => notices[message] ?? message;
 
   const answers = answersFor(schemeId, state);
   const questions: Question[] = [];
@@ -123,43 +85,44 @@ export function getEligibilityGuide(schemeId: string, state?: Answers) {
   const blocked: Notice[] = [];
   const notes: Notice[] = [];
   let renewalPending = false;
-  const hasRenewal = pilot.criteria.some(c => "when" in c && c.when === "renewal");
-  if (hasRenewal) {
-    questions.push({ id: "renewal", prompt: "Are you renewing this scholarship?" });
+  const renewalRule = pilot.criteria.find(c => "when" in c && c.when === "renewal");
+  if (renewalRule) {
+    questions.push({ id: "renewal", prompt: copy.renewalQuestion,
+      evidence: renewalRule.evidence, section: renewalRule.section });
     renewalPending = answers.renewal !== "yes" && answers.renewal !== "no";
   }
 
   for (const item of pilot.criteria) {
     if ("when" in item && item.when === "renewal" && answers.renewal !== "yes") continue;
-    const { evidence } = item;
+    const { evidence, section } = item;
     if ("manual" in item && item.manual) {
       const message = evidence === "Student should belong to SC"
         ? "This scholarship is for Scheduled Caste (SC) students. Check this requirement privately."
         : item.manual;
-      manual.push({ message, evidence });
+      manual.push({ message: translatedNotice(message), evidence, section });
     }
-    if ("blocked" in item) blocked.push({ message: item.blocked, evidence });
-    if ("note" in item) notes.push({ message: evidence, evidence });
+    if ("blocked" in item) blocked.push({ message: translatedNotice(item.blocked), evidence, section });
+    if ("note" in item) notes.push({ message: translatedNotice(evidence), evidence, section });
     if (!("checks" in item)) continue;
     for (const check of item.checks) {
       const id = check.field;
-      const { prompt, requirement } = wording(check);
-      questions.push({ id, prompt });
+      const { prompt, requirement } = wording(check, copy);
+      questions.push({ id, prompt, evidence, section });
       const result = outcome(check, answers[id]);
-      checks.push({ id, reason: requirement + " " + explanations[result], evidence, outcome: result });
+      checks.push({ id, reason: requirement + " " + copy.explanations[result], evidence, section, outcome: result });
     }
   }
 
   // Lead with a known mismatch, then missing answers. Never hide a blocked
   // rule or let it produce a positive summary after the visitor finishes.
   const incomplete = renewalPending || checks.some(c => c.outcome === "unsure" || c.outcome === "unanswered");
-  let status: keyof typeof summaries = "checked-criteria-met";
+  let status: keyof typeof copy.summaries = "checked-criteria-met";
   if (checks.some(c => c.outcome === "not-met")) status = "criteria-not-met";
   else if (incomplete) status = "needs-verification";
   else if (blocked.length) status = "official-verification-required";
 
   return {
-    status, summary: summaries[status], schemeId, source: { ...pilot.source }, questions, checks, manual, blocked,
+    status, locale, summary: copy.summaries[status], schemeId, source: { ...pilot.source }, questions, checks, manual, blocked,
     notes, renewalPending,
     needsConfirmation: incomplete || manual.length > 0 || blocked.length > 0,
   };
@@ -180,12 +143,18 @@ export function updateAnswer(schemeId: string, state: Answers, id: QuestionId, v
 }
 
 /** Only reviewed IDs get a guided check. Keep search terms and answers out of the link. */
+export function hasCaptureEvidence(schemeId: string, source: Pilot["source"], field: string) {
+  const pilot = pilots.get(schemeId);
+  return !!pilot && pilot.source.title === source.title && pilot.source.url === source.url &&
+    pilot.source.retrievedOn === source.retrievedOn && pilot.captureFields.includes(field);
+}
+
 export function hasEligibilityGuide(schemeId: string) {
   return pilots.has(schemeId);
 }
 
-export function eligibilityHref(schemeId: string) {
-  return "/eligibility?scheme=" + encodeURIComponent(schemeId);
+export function eligibilityHref(schemeId: string, locale: Locale = "en") {
+  return "/eligibility?scheme=" + encodeURIComponent(schemeId) + (locale === "en" ? "" : "&lang=" + locale);
 }
 
 export function listEligibilityPilots() {
@@ -193,3 +162,36 @@ export function listEligibilityPilots() {
 }
 
 export type SupportedGuide = Exclude<ReturnType<typeof getEligibilityGuide>, { status: "unsupported" }>;
+
+// A skipped question is still unanswered for evaluation, but no longer pending
+// for the conversation. Only the engine decides which questions are visible.
+export type GuideSession = {
+  answers: Answers;
+  skipped: readonly QuestionId[];
+  editing?: QuestionId;
+};
+
+export function startGuide(id: string): GuideSession | undefined {
+  if (hasEligibilityGuide(id)) return { answers: createAnswers(id), skipped: [] };
+}
+
+export function guideStep(session: GuideSession, locale: Locale = "en") {
+  const { answers, skipped, editing } = session;
+  const guide = getEligibilityGuide(answers.schemeId, answers, locale);
+  if (guide.status === "unsupported") return;
+  const question = guide.questions.find(q => q.id === editing)
+    ?? guide.questions.find(q => !answers.values[q.id] && !skipped.includes(q.id));
+  return { guide, question };
+}
+
+export function advanceGuide(session: GuideSession, reply: Answer | "skip"): GuideSession {
+  const question = guideStep(session)?.question;
+  if (!question) return session;
+  const answers = updateAnswer(session.answers.schemeId, session.answers, question.id, reply === "skip" ? undefined : reply);
+  const next = getEligibilityGuide(answers.schemeId, answers);
+  if (next.status === "unsupported") return session;
+  const skipped = next.questions.filter(({ id }) =>
+    id === question.id ? reply === "skip" : session.skipped.includes(id)
+  ).map(q => q.id);
+  return { answers, skipped };
+}

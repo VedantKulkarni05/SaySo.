@@ -14,7 +14,7 @@ export function SearchBar({ filters }: { filters: SchemeQuery }) {
       className="my-6 flex items-center gap-2 rounded-card border border-border bg-surface p-2 pl-4 focus-within:ring-2 focus-within:ring-accent md:my-8 md:pl-6">
       {category && <input type="hidden" name="category" value={category} />}
       {department && <input type="hidden" name="department" value={department} />}
-      <input name="q" aria-label="Search schemes" placeholder="Search schemes, departments or keywords…"
+      <input name="q" aria-label="Search schemes" placeholder="Search schemes"
         className="min-w-0 flex-1 py-2 outline-none placeholder:text-muted md:text-body-emphasis"
         defaultValue={query} maxLength={150} />
       {query && <Link href={schemesHref({ category, department })} aria-label="Clear keyword"
@@ -43,7 +43,7 @@ export function Filters({ filters, facets }: {
     </Link>
   ));
   return (
-    <aside aria-label="Scheme filters" className="mb-6 grid grid-cols-2 gap-2 sm:flex lg:block">
+    <aside aria-label="Scheme filters" className="mb-6 grid grid-cols-1 gap-2 min-[420px]:grid-cols-2 sm:flex lg:block">
       <nav aria-label="Category" className="hidden space-y-2 border-b border-border pb-4 lg:block">
         <h2 className="text-body-lg font-bold">Category</h2>
         {links}

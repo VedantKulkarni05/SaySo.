@@ -1,6 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { encodeWav, record } from "../../src/features/voice/recording.ts";
+import { deviceVoice, playOnDevice } from "../../src/features/voice/device.ts";
+import { createSilenceDetector, encodeWav, record } from "../../src/features/voice/recording.ts";
 import { issueSpeech, voiceHandler } from "../../src/lib/server/voice.ts";
 
 const wav = encodeWav(new Float32Array(16000));
@@ -105,4 +106,124 @@ test("silent responses, quota and network errors return safe codes", async t => 
   assert.deepEqual(await (await listen(stt())).json(), { code: "limit" });
   respond = () => { throw new Error("fixture secret"); };
   assert.deepEqual(await (await listen(stt())).json(), { code: "failed" });
+});
+
+test("voice rejects foreign origins and cancelled uploads without using provider calls", async t => {
+  process.env.SARVAM_API_KEY = "fixture";
+  const mock = t.mock.method(globalThis, "fetch", async () => assert.fail("unexpected call"));
+  for (const [kind, req] of [["stt", stt()], ["tts", tts(issueSpeech("Example", "en"))]]) {
+    const handle = voiceHandler(kind);
+    req.headers.set("origin", "https://other.example");
+    assert.equal((await handle(req)).status, 403);
+    req.headers.set("origin", "http://localhost");
+    assert.equal((await handle(new Request(req, { signal: AbortSignal.abort() }))).status, 400);
+  }
+  assert.equal(mock.mock.callCount(), 0);
+});
+
+test("oversized transcripts and audio return private errors", async t => {
+  process.env.SARVAM_API_KEY = "fixture";
+  t.mock.method(globalThis, "fetch", async (_, init) => init.body instanceof FormData
+    ? Response.json({ transcript: "hello", padding: "x".repeat(65536) })
+    : Response.json({ audios: ["SUQzBA=="], padding: "x".repeat(4100000) }));
+  for (const res of [await voiceHandler("stt")(stt()), await voiceHandler("tts")(tts(issueSpeech("Test", "en")))]) {
+    assert.equal(res.status, 502);
+    assert.match(res.headers.get("cache-control"), /no-store/);
+    assert.deepEqual(await res.json(), { code: "failed" });
+  }
+});
+
+test("initial silence and a brief click do not create a transcription candidate", () => {
+  const detect = createSilenceDetector();
+  for (let frame = 1; frame < 120; frame++) assert.equal(detect(frame === 12 ? 0.15 : 0.002), undefined);
+  assert.equal(detect(0.002), "silent");
+});
+
+test("the detector tolerates ambient noise and brief pauses before stopping", () => {
+  const detect = createSilenceDetector();
+  for (const [frames, level] of [[30, 0.015], [12, 0.09], [29, 0.015], [10, 0.08], [29, 0.015]]) {
+    for (let i = 0; i < frames; i++) assert.equal(detect(level), undefined);
+  }
+  assert.equal(detect(0.015), "finished");
+  const noisy = createSilenceDetector();
+  for (let i = 0; i < 400; i++) assert.equal(noisy(0.1), undefined);
+});
+
+test("silent input releases the microphone and analyser without decoding or uploading", async t => {
+  t.mock.timers.enable({ apis: ["setInterval", "setTimeout"] });
+  let closed = 0;
+  const track = { readyState: "live", stop() { this.readyState = "ended"; } };
+  const stream = async () => ({ getTracks: () => [track] });
+  const recorder = globalThis.MediaRecorder;
+  const context = globalThis.AudioContext;
+  globalThis.MediaRecorder = class {
+    start() { this.state = "recording"; }
+    stop() { this.state = "inactive"; this.onstop(); }
+  };
+  globalThis.AudioContext = class {
+    state = "running";
+    createAnalyser() { return { getFloatTimeDomainData(samples) { samples.fill(0); } }; }
+    createMediaStreamSource() { return { connect() {} }; }
+    async close() { closed++; }
+  };
+  try {
+    await assert.rejects(record(new AbortController().signal, () => t.mock.timers.tick(6000), stream), /silent/);
+    assert.equal(closed, 1);
+    assert.equal(track.readyState, "ended");
+  } finally {
+    globalThis.MediaRecorder = recorder;
+    globalThis.AudioContext = context;
+  }
+});
+
+test("device playback selects a local voice for the original language only", () => {
+  const voices = [
+    { lang: "mr-IN", localService: false }, { lang: "en-US", localService: true },
+    { lang: "hi_IN", localService: true }, { lang: "en-IN", localService: true },
+  ];
+  assert.equal(deviceVoice(voices, "mr"), undefined);
+  assert.equal(deviceVoice(voices, "hi"), voices[2]);
+  assert.equal(deviceVoice(voices, "en"), voices[3]);
+  assert.equal(deviceVoice(voices.slice(0, 2), "en"), voices[1]);
+});
+
+test("device playback waits for voices, stops on abort and recovers when unavailable", t => {
+  t.mock.timers.enable({ apis: ["setTimeout"] });
+  const synth = new EventTarget();
+  let voices = [];
+  let spoken;
+  let cancelled = 0;
+  synth.getVoices = () => voices;
+  synth.speak = utterance => { spoken = utterance; utterance.onstart(); };
+  synth.cancel = () => cancelled++;
+  const originalWindow = globalThis.window;
+  const originalUtterance = globalThis.SpeechSynthesisUtterance;
+  globalThis.SpeechSynthesisUtterance = class { constructor(text) { this.text = text; } };
+  globalThis.window = { speechSynthesis: synth, SpeechSynthesisUtterance: globalThis.SpeechSynthesisUtterance };
+  const speech = { locale: "mr", text: "योजना" };
+  const results = [];
+  const start = controller => playOnDevice(speech, controller.signal, () => results.push("start"), error => results.push(error));
+  try {
+    start(new AbortController());
+    t.mock.timers.tick(1500);
+    assert.deepEqual(results, ["noVoice"]);
+    const controller = new AbortController();
+    start(controller);
+    voices = [{ lang: "mr-IN", localService: true }];
+    synth.dispatchEvent(new Event("voiceschanged"));
+    assert.equal(spoken.text, speech.text);
+    assert.equal(spoken.voice, voices[0]);
+    controller.abort();
+    assert.equal(cancelled, 1);
+    assert.equal(spoken.onend, null);
+    start(new AbortController());
+    spoken.onend();
+    assert.deepEqual(results, ["noVoice", "start", "start", undefined]);
+    start(new AbortController());
+    spoken.onerror();
+    assert.equal(results.at(-1), "failed");
+  } finally {
+    globalThis.window = originalWindow;
+    globalThis.SpeechSynthesisUtterance = originalUtterance;
+  }
 });

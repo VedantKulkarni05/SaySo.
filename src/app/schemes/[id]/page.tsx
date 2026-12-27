@@ -1,3 +1,4 @@
+import { schemeMetadata } from "@/lib/seo";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ButtonLink } from "@/components/ui/button";
@@ -11,7 +12,8 @@ type Props = PageProps<"/schemes/[id]">;
 
 export async function generateMetadata({ params }: Props) {
   const scheme = getSchemeById((await params).id);
-  return { title: scheme ? scheme.source.title + " | SaySo." : "Scheme not found | SaySo." };
+  if (!scheme) notFound();
+  return schemeMetadata(scheme);
 }
 
 function Requirements({ title, items }: { title: string; items: string[] }) {

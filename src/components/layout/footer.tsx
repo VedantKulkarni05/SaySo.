@@ -1,21 +1,13 @@
 import { Icon } from "@/components/ui/icon";
 import Image from "next/image";
 import Link from "next/link";
-import { Button, ButtonLink } from "@/components/ui/button";
-import type { LandingSection } from "@/components/layout/navbar";
+import { ButtonLink } from "@/components/ui/button";
 
 const officialPortal = "https://mahadbt2.maharashtra.gov.in/";
 
-type FooterProps = {
-  availableSections?: readonly LandingSection[];
-  askHref?: string;
-  /** Original decorative artwork. Omit to preserve the empty artwork slot. */
-  artworkSrc?: string;
-};
-
 type FooterItem = {
   label: string;
-  href?: string;
+  href: string;
   external?: boolean;
   backToTop?: boolean;
 };
@@ -24,14 +16,6 @@ const linkClasses =
   "block rounded-control py-2.5 text-body lg:py-0.75 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent";
 
 function FooterLink({ label, href, external, backToTop }: FooterItem) {
-  if (!href) {
-    return (
-      <span role="link" aria-disabled="true" className={`${linkClasses} cursor-not-allowed text-muted`}>
-        {label}
-      </span>
-    );
-  }
-
   const classes = `${linkClasses} text-foreground hover:text-accent`;
   return external ? (
     <a href={href} target="_blank" rel="noopener noreferrer" className={classes}>
@@ -47,28 +31,21 @@ function FooterLink({ label, href, external, backToTop }: FooterItem) {
   );
 }
 
-export function Footer({
-  availableSections = [],
-  askHref,
-  artworkSrc,
-}: FooterProps) {
-  const sectionHref = (id: LandingSection) =>
-    availableSections.includes(id) ? `/#${id}` : undefined;
-
+export function Footer() {
   const groups: { title: string; items: FooterItem[] }[] = [
     {
       title: "Explore",
       items: [
-        { label: "Ask SaySo", href: askHref },
+        { label: "Ask SaySo", href: "/ask" },
         { label: "Explore schemes", href: "/schemes" },
-        { label: "How it works", href: sectionHref("how-it-works") },
+        { label: "How it works", href: "/#how-it-works" },
       ],
     },
     {
       title: "Learn",
       items: [
-        { label: "Sources", href: sectionHref("sources") },
-        { label: "FAQ", href: sectionHref("faq") },
+        { label: "Sources", href: "/#sources" },
+        { label: "FAQ", href: "/#faq" },
         { label: "Back to top", href: "/#top", backToTop: true },
       ],
     },
@@ -91,11 +68,7 @@ export function Footer({
           Explore government schemes and benefits with SaySo.
         </p>
         <div className="mt-3">
-          {askHref ? (
-            <ButtonLink href={askHref}>Ask SaySo <Icon name="arrowRight" size={16} /></ButtonLink>
-          ) : (
-            <Button disabled>Ask SaySo <Icon name="arrowRight" size={16} /></Button>
-          )}
+          <ButtonLink href="/ask">Ask SaySo <Icon name="arrowRight" size={16} /></ButtonLink>
         </div>
       </div>
 
@@ -132,14 +105,10 @@ export function Footer({
       </div>
 
       <div className="relative h-47.5 overflow-hidden md:h-75 lg:h-97.5" aria-hidden="true">
-        {artworkSrc && (
-          <>
-            <div className="absolute bottom-0 w-full aspect-video lg:aspect-[1392/676]">
-              <Image src={artworkSrc} alt="" fill loading="lazy" sizes="(min-width: 768px) calc(100vw - 48px), calc(100vw - 24px)" className="object-cover" />
-            </div>
-            <div className="absolute inset-0 footer-artwork-fade" />
-          </>
-        )}
+        <div className="absolute bottom-0 w-full aspect-video lg:aspect-[1392/676]">
+          <Image src="/artwork/HalftoneTajmahal.png" alt="" fill quality={65} loading="lazy" sizes="(min-width: 768px) calc(100vw - 48px), calc(100vw - 24px)" className="object-cover" />
+        </div>
+        <div className="absolute inset-0 footer-artwork-fade" />
       </div>
     </footer>
   );

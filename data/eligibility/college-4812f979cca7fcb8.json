@@ -1,0 +1,55 @@
+{
+  "schemeId": "college-4812f979cca7fcb8",
+  "status": "draft",
+  "source": {
+    "retrievedOn": "2026-12-24",
+    "title": "Scholarship to Meritorious students possessing Mathematics / Physics",
+    "url": "https://mahadbt2.maharashtra.gov.in/college-student"
+  },
+  "sourceSha256": "6cca460ee6e5c3a32f2589272e568688dc4b45ace9716cc897f265d96b1f49a5",
+  "criteria": [
+    {
+      "section": "eligibility",
+      "evidence": "Need to get in 12th std with atleast 60% in science exam and more than 60% in Maths & Physics.",
+      "blocked": "Class 12 requires at least 60% in Science and more than 60% in Maths and Physics. Confirm how the subject marks are calculated."
+    },
+    {
+      "section": "eligibility",
+      "evidence": "Student must be pursuing Undergraduation in Physics/Maths",
+      "checks": [
+        {
+          "field": "physicsOrMathsUndergraduate",
+          "operator": "eq",
+          "value": true
+        }
+      ]
+    },
+    {
+      "section": "eligibility",
+      "evidence": "Maharashtrian Students studying Out of Maharashtra cannot apply for this scheme.",
+      "checks": [
+        {
+          "field": "studiesInMaharashtra",
+          "operator": "eq",
+          "value": true
+        }
+      ]
+    },
+    {
+      "section": "eligibility",
+      "evidence": "The applicant must be a resident of the Maharashtra State",
+      "checks": [
+        {
+          "field": "maharashtraResident",
+          "operator": "eq",
+          "value": true
+        }
+      ]
+    },
+    {
+      "section": "summary",
+      "evidence": "Thes scheme aims to encourage academically talented students with strong performance in Mathematics and Physics to pursue higher education. The scheme provides financial assistance to eligible students enrolled in recognized institutions, helping them continue their studies and excel in science disciplines. The scholarship is awarded based on merit and eligibility criteria as prescribed by the government.",
+      "manual": "Confirm institutional recognition and merit selection with the department."
+    }
+  ]
+}

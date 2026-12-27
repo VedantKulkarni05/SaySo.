@@ -10,7 +10,7 @@ export function GuideLayout({ children }: { children: ReactNode }) {
       <a href="#main-content" className="skip-link rounded-control bg-primary px-4 py-3 text-white">
         Skip to main content
       </a>
-      <Navbar askHref="/ask" schemePage availableSections={["explore-schemes", "how-it-works", "sources", "faq"]} />
+      <Navbar schemePage />
       <div className="px-5 md:px-6 lg:px-10 [&_:focus-visible]:scroll-mt-36 [&_:focus-visible]:outline-accent">
         <main data-scroll-target id="main-content" tabIndex={-1} className="mx-auto max-w-navbar py-7 wrap-anywhere md:py-10">
           {children}

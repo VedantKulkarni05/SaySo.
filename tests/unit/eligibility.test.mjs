@@ -10,8 +10,8 @@ const merit = drafts.find(d => d.schemeId === "college-925991566d7fcbf4");
 const eklavya = drafts.find(d => d.schemeId === "college-a67f7636bfb59ee6");
 const checks = draft => draft.criteria.flatMap(c => c.checks ?? []);
 
-test("only the three draft pilots are present with no caste input or inferred income", () => {
-  assert.equal(drafts.length, 3);
+test("only the five draft pilots are present with no caste input or inferred income", () => {
+  assert.equal(drafts.length, 5);
   assert.ok(drafts.every(d => d.status === "draft"));
   assert.deepEqual(checks(merit).map(c => c.field), ["currentClass", "class10Percent", "maharashtraResident"]);
   assert.ok(merit.criteria.some(c => c.manual && c.evidence.includes("SC")));

@@ -20,6 +20,11 @@ export const proposedCheck = z.union([
     value: z.array(z.int().min(1).max(12)).min(1).refine(list => new Set(list).size === list.length),
   }),
   z.strictObject({
+    field: z.enum(["physicsOrMathsUndergraduate", "stateVidyaniketanClass10"]),
+    operator: z.literal("eq"),
+    value: z.literal(true),
+  }),
+  z.strictObject({
     field: z.enum(["maharashtraResident", "studiesInMaharashtra", "hasPartOrFullTimeJob"]),
     operator: z.literal("eq"),
     value: z.boolean(),
@@ -52,6 +57,7 @@ export const eligibilityDraft = z.strictObject({
   criteria: z.array(criterion).min(1),
 }).superRefine(({ criteria }, ctx) => {
   const seen = new Set();
+  const fields = new Set();
   criteria.forEach((item, i) => {
     const key = JSON.stringify([item.section, item.evidence]);
     const issue = message => ctx.addIssue({ code: "custom", path: ["criteria", i], message });
@@ -60,6 +66,8 @@ export const eligibilityDraft = z.strictObject({
     if (!item.checks) return;
     if (item.section === "renewal" && !item.when) issue("Renewal condition needs a renewal scope");
     for (const check of item.checks) {
+      if (fields.has(check.field)) issue("Duplicate eligibility question");
+      fields.add(check.field);
       if (check.field === "class11Percent" && item.when !== "renewal") {
         issue("Class 11 marks apply only to renewal in this pilot");
       }

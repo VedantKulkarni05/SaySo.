@@ -1,7 +1,8 @@
 "use client";
 
 import { useState } from "react";
-import { QuestionComposer } from "@/components/ui/question-composer";
+import { ButtonLink } from "@/components/ui/button";
+import { Icon } from "@/components/ui/icon";
 import { QuestionSuggestion } from "@/components/ui/question-suggestion";
 import { SourceCard } from "@/components/ui/source-card";
 import { previewExamples, productPreviewContent, type PreviewExampleId } from "../content";
@@ -10,9 +11,10 @@ const exampleIds = Object.keys(previewExamples) as PreviewExampleId[];
 
 /** An interactive, local demonstration. No question is sent to an AI or stored. */
 export function ProductPreview() {
-  const [selected, setSelected] = useState<PreviewExampleId>("farmer");
+  const [selected, setSelected] = useState<PreviewExampleId>("postgraduate");
   const example = previewExamples[selected];
   const copy = productPreviewContent;
+  const continuation = "continuation" in example ? example.continuation : undefined;
 
   return (
     <section
@@ -60,23 +62,34 @@ export function ProductPreview() {
             <div lang={example.locale} className="w-full rounded-accordion bg-subtle p-3.5 text-nav leading-5.5 font-medium lg:max-w-112 lg:self-end lg:rounded-card lg:p-4 lg:text-body lg:leading-[23px]">
               <span className="sr-only">Example question: </span>{example.question}
             </div>
-            <p lang={example.locale} className="text-preview-answer-compact font-bold lg:text-preview-answer">
-              {example.heading}
-            </p>
-            <p lang={example.locale} className="text-nav leading-[23px] text-muted lg:text-body lg:leading-6">
-              {example.answer}
-            </p>
+            <div lang={example.locale} className="space-y-1.5">
+              <p className="text-preview-answer-compact font-bold lg:text-preview-answer">{example.heading}</p>
+              <p className="text-nav leading-[23px] text-muted lg:text-body lg:leading-6">{example.answer}</p>
+            </div>
+            {continuation && (
+              <>
+                <p className="ml-auto w-fit max-w-full rounded-card bg-subtle px-4 py-2.5 text-nav font-medium">
+                  <span className="sr-only">Example reply: </span>{continuation.reply}
+                </p>
+                <p className="text-nav font-medium leading-6 lg:text-body">{continuation.offer}</p>
+                <p className="ml-auto w-fit rounded-card bg-subtle px-4 py-2.5 text-nav font-medium">
+                  <span className="sr-only">Example reply: </span>{continuation.consent}
+                </p>
+                <div className="space-y-2 rounded-card border border-border bg-subtle p-3.5">
+                  <p className="text-label font-semibold text-accent">Private eligibility check</p>
+                  <p className="font-semibold">{continuation.question}</p>
+                  <p className="text-label text-muted">{continuation.note}</p>
+                </div>
+              </>
+            )}
           </div>
         </div>
 
-        <SourceCard variant="compact" title={copy.source.title} href={copy.source.href} />
+        <SourceCard variant="compact" title={copy.source.title} href={example.href} description="Retrieved 24 December 2026" />
 
-        <QuestionComposer
-          variant="preview"
-          placeholder={copy.followupPlaceholder}
-          inputLabel="Follow-up questions are not available in the example conversation"
-          disabled
-        />
+        <ButtonLink href={"/ask?starter=" + selected} size="compact" className="w-full">
+          Try this question in Ask SaySo <Icon name="arrowRight" size={16} />
+        </ButtonLink>
       </div>
     </section>
   );

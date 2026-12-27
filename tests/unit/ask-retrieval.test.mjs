@@ -1,7 +1,8 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
+import { previewExamples } from "../../src/features/landing/content.ts";
 import { listSchemes } from "../../src/features/schemes/index.ts";
-import { createRetriever } from "../../src/lib/server/ask/retrieval.ts";
+import { createRetriever, createRouter } from "../../src/lib/server/ask/retrieval.ts";
 
 const records = listSchemes();
 const farmer = "https://mahadbt2.maharashtra.gov.in/farmer";
@@ -129,14 +130,18 @@ test("an unknown name never silently inherits the selected scheme", () => {
 test("all localized examples, category buttons and follow-ups preserve English behavior", async () => {
   const { messages } = await import("../../src/features/ask/messages.ts");
   const english = messages("en");
+  // Study discovery runs in the router before catalogue keyword matching.
+  const route = createRouter(records, farmer, async () => null);
+  const signal = new AbortController().signal;
   for (const locale of ["mr", "hi"]) {
     const localized = messages(locale);
-    assert.deepEqual(retrieve(localized.starter), retrieve(english.starter));
+    assert.deepEqual(retrieve(localized.starterQuestions.discovery), retrieve(english.starterQuestions.discovery));
     for (const group of ["examples", "categories", "followUps"]) {
       const selection = group === "followUps" ? eklavya.id : undefined;
-      localized[group].forEach((q, i) => {
-        assert.deepEqual(retrieve(q, selection), retrieve(english[group][i], selection), q);
-      });
+      for (const [i, q] of localized[group].entries()) {
+        const expected = await route(english[group][i], selection, { locale: "en", signal });
+        assert.deepEqual(await route(q, selection, { locale, signal }), expected, q);
+      }
     }
   }
 });
@@ -149,4 +154,47 @@ test("localized benefit follow-ups preserve original tables and amounts across t
       assert.deepEqual(r.evidence.benefits, record.benefits);
     }
   }
+});
+
+test("both landing scholarship examples retrieve the cited document list", () => {
+  for (const example of [previewExamples.eklavya, previewExamples.eklavyaMarathi]) {
+    const result = retrieve(example.question);
+    assert.equal(result.scheme?.id, eklavya.id);
+    assert.equal(example.href, eklavya.source.url);
+    assert.deepEqual(result.evidence, { documents: eklavya.documents });
+  }
+});
+
+test("landing starter links prefill known questions in the correct language", async () => {
+  const { resolveLandingStarter, heroContent } = await import("../../src/features/landing/content.ts");
+  const { messages } = await import("../../src/features/ask/messages.ts");
+  for (const [id, example] of Object.entries(previewExamples)) {
+    const starter = resolveLandingStarter(id);
+    assert.equal(starter.question, example.question);
+    assert.equal(starter.locale, example.locale);
+    assert.equal(starter.question, messages(starter.locale).starterQuestions[starter.topic]);
+  }
+  assert.equal(resolveLandingStarter("discovery").question, heroContent.suggestion.question);
+  for (const invalid of [undefined, "", "constructor", "__proto__", ["postgraduate"], "my private question"]) {
+    assert.equal(resolveLandingStarter(invalid), undefined);
+  }
+});
+
+test("the landing postgraduate example follows the reviewed conversational journey", async () => {
+  const { afterResult, resolveReply } = await import("../../src/features/ask/conversation.ts");
+  const { hasEligibilityGuide, startGuide, guideStep } = await import("../../src/features/eligibility/engine.ts");
+  const example = previewExamples.postgraduate;
+  const route = createRouter(records, farmer, async () => null);
+  const r = await route(example.question, undefined, { locale: example.locale, signal: new AbortController().signal });
+  assert.equal(r.kind, "discover");
+  assert.equal(example.href, eklavya.source.url);
+  const state = afterResult({}, r, hasEligibilityGuide);
+  assert.equal(state.prompt.kind, "stream");
+  const offered = resolveReply(state, example.continuation.reply);
+  assert.equal(offered.kind, "local");
+  const confirmed = resolveReply(offered.state, example.continuation.consent);
+  assert.deepEqual(confirmed, { kind: "guide", id: eklavya.id });
+  const step = guideStep(startGuide(confirmed.id));
+  assert.equal(step.question.prompt, example.continuation.question);
+  assert.equal(step.guide.source.retrievedOn, "2026-12-24");
 });

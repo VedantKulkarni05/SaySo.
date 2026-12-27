@@ -2,7 +2,7 @@
 
 This independent Python pipeline prepares the official MahaDBT 2.0 data for SaySo.
 
-1. `collect/`: collect official source documents and source metadata.
+1. Save official pages locally in `work/raw/` and record their URLs and retrieval date.
 2. `extract/`: extract structured information.
 3. `clean/`: normalize records without changing the meaning of official rules.
 4. `validate/`: validate structure, completeness, and source references.
@@ -11,9 +11,22 @@ This independent Python pipeline prepares the official MahaDBT 2.0 data for SayS
 
 Use `work/` for raw and intermediate files (ignored by Git). Never publish raw or unverified records. Keep all scheme facts traceable to official sources.
 
+## Source coverage
+
+The December 2026 captures show how the six categories differ. Match each detail panel to its row by identifier and department. Verify document links separately and keep unresolved listings out of the release. Check the portal’s [copyright policy](https://mahadbt2.maharashtra.gov.in/copyright-policy) and access rules before collecting new pages.
+
+| Page | Observed content | Collection decision |
+| --- | --- | --- |
+| [College students](https://mahadbt2.maharashtra.gov.in/college-student) | Searchable table with department, application route and scheme name. Marathi rows can have English details. Some eligibility text describes documents. | Keep original wording. Check each detail against its row and review documents separately. |
+| [School students](https://mahadbt2.maharashtra.gov.in/school-student) | Institution-mediated applications, Marathi details, renewal information and durations in working days. | Preserve who applies and distinguish renewal from fresh applications. A duration alone gives no closing date. |
+| [Farmers](https://mahadbt2.maharashtra.gov.in/farmer) | List of names with outbound links. The sampled page lacks the other categories' detail panels. | Capture draft names only where details are absent. Keep external destinations out of the evidence set. |
+| [Pensioners](https://mahadbt2.maharashtra.gov.in/pensioner) | Department-mediated applications. One panel combines age, family income and previous receipt of benefits. Some renewal information is unavailable. | Preserve inclusive limits, Marathi numerals and prior-benefit conditions. Missing renewal information stays unknown. |
+| [Divyang](https://mahadbt2.maharashtra.gov.in/divyang) | Grade-dependent monthly amounts, exceptions and residence exclusions. Some application periods are unavailable. | Keep benefit tiers and exceptions together. Never infer a flat benefit or a deadline. |
+| [Others](https://mahadbt2.maharashtra.gov.in/others) | Department-grouped directory with outbound links plus a separate searchable table and detail panels. Application routes vary. | Inspect both sections. Flag matching names and departments for review before merging records. |
+
 ## Scheme contract
 
-See the [six-category audit](../docs/mahadbt-source-audit.md) and [JSON Schema](../data/scheme.schema.json). Use the final path segment of the source URL as the category. Keep a stable SaySo ID independent of the exact official title in `source.title`. Use the department and official ID when available to distinguish similar entries.
+See the [JSON Schema](../data/scheme.schema.json). Use the final path segment of the source URL as the category. Keep a stable SaySo ID independent of the exact official title in `source.title`. Use the department and official ID when available to distinguish similar entries.
 
 - A draft can start with ID, status and source. Omit unknown fields. Missing documents or conditions do not imply that none apply.
 - Keep complete eligibility wording, including exceptions. Optional numeric conditions capture only explicit comparisons with supporting text. For example, `lte` includes the threshold and `lt` excludes it. These partial conditions cannot determine eligibility on their own.
@@ -127,3 +140,13 @@ The queue is advisory. It never writes approvals or changes publication status.
 After preparation and triage, run `python -m pipeline.review.finalize`. The local `pipeline/work/release/batch-*/` directory contains a digest manifest and a consolidated Markdown review with source references, review notes and draft text. Re-run preparation, triage and finalization after changes. A batch records the review state without granting approval.
 
 Temporary holds in `data/release-policy.json` remain visible in the candidate batch. The publisher and runtime reject them until their specific source questions are resolved and the policy is updated. For the other records, use the human approval process above.
+
+## Fact evidence review
+
+Recheck the five published eligibility pilots against the saved December 2026 college captures.
+
+```sh
+python -m pipeline.review.fact_evidence pipeline/work/raw/college-page-*.html --retrieved-on 2026-12-24
+```
+
+This compares each field with the matching department and scheme detail panel using the same whitespace and table normalization as extraction. The command checks the existing public `data/evidence-review.json` manifest. Use `--write` after examining a changed audit. Missing or conflicting fields are listed as unmatched and never receive a capture-checked citation. The build drops capture labels when a release hash changes. Only hashes and matched field names are published; local raw captures stay ignored by Git.
