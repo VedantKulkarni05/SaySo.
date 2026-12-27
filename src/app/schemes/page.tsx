@@ -1,3 +1,4 @@
+import { pageMetadata } from "@/lib/seo";
 import { getSchemeFilters, searchSchemes } from "@/features/schemes";
 import { Filters, SearchBar } from "@/features/schemes/components/filters";
 import { Results } from "@/features/schemes/components/results";
@@ -5,7 +6,12 @@ import { redirect } from "next/navigation";
 import { ButtonLink } from "@/components/ui/button";
 import { readFilters, schemesHref, validateFilters } from "@/features/schemes/navigation";
 
-export const metadata = { title: "Explore schemes | SaySo." };
+export async function generateMetadata({ searchParams }: PageProps<"/schemes">) {
+  const params = await searchParams;
+  return pageMetadata("/schemes", "Explore Maharashtra Government Schemes | SaySo",
+    "Search MahaDBT schemes by category or department and review their benefits, eligibility criteria and required documents.",
+    Object.keys(params).length === 0);
+}
 
 export default async function SchemesPage({ searchParams }: PageProps<"/schemes">) {
   const params = await searchParams;

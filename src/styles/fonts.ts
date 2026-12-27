@@ -18,7 +18,7 @@ export const fraunces = Fraunces({
 });
 
 export const notoDevanagari = Noto_Sans_Devanagari({
-  subsets: ["devanagari", "latin"],
+  preload: false,
   weight: "variable",
   display: "swap",
   variable: "--font-noto-devanagari",

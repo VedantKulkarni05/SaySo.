@@ -2,9 +2,9 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 import { listSchemes } from "../../src/features/schemes/index.ts";
 import { hasEligibilityGuide } from "../../src/features/eligibility/engine.ts";
-import { createRetriever } from "../../src/lib/server/ask/retrieval.ts";
+import { createRetriever, createRouter } from "../../src/lib/server/ask/retrieval.ts";
 import { createAskHandler } from "../../src/lib/server/ask/handler.ts";
-import { explain } from "../../src/lib/server/ask/gemini.ts";
+import { explain, interpret } from "../../src/lib/server/ask/gemini.ts";
 
 const retrieve = createRetriever(listSchemes(), "https://mahadbt2.maharashtra.gov.in/farmer");
 const handler = createAskHandler(retrieve, explain, hasEligibilityGuide);
@@ -46,6 +46,7 @@ test("only requested fields go to the provider and links come from the released 
   const mock = t.mock.method(globalThis, "fetch", async () => provider(valid));
   const result = await (await handler(request({ question: "What documents?", schemeId: match.scheme.id }))).json();
   assert.equal(result.explanation.text, valid.text);
+  assert.equal(result.explanation.quote, valid.quote);
   assert.equal(result.guide, true);
   assert.deepEqual(result.scheme, match.scheme);
   const [url, init] = mock.mock.calls[0].arguments;
@@ -151,4 +152,58 @@ test("Gemini stops after twenty requests and preserves evidence on exhaustion", 
     assert.deepEqual(result.evidence, match.evidence);
   }
   assert.equal(mock.mock.callCount(), 20);
+});
+
+test("Ask checks browser origin and cancellation before retrieval", async () => {
+  const local = createAskHandler(() => assert.fail("unexpected retrieval"), explain, hasEligibilityGuide);
+  for (const headers of [{ origin: "https://other.example" }, { origin: "null" },
+    { "sec-fetch-site": "same-site" }, { "sec-fetch-site": "cross-site" }]) {
+    const req = request({ question });
+    for (const [key, value] of Object.entries(headers)) req.headers.set(key, value);
+    const res = await local(req);
+    assert.equal(res.status, 403);
+    assert.match(res.headers.get("cache-control"), /no-store/);
+  }
+  const cancelled = new Request(request({ question }), { signal: AbortSignal.abort() });
+  assert.equal((await local(cancelled)).status, 400);
+  const proxied = request({ question: "Farmers" });
+  proxied.headers.set("host", "sayso.example");
+  proxied.headers.set("origin", "https://sayso.example");
+  proxied.headers.set("sec-fetch-site", "same-origin");
+  assert.equal((await handler(proxied)).status, 200);
+});
+
+test("oversized Gemini responses leave official evidence intact", async t => {
+  process.env.GEMINI_API_KEY = "fixture";
+  const { explain } = await import("../../src/lib/server/ask/gemini.ts?size");
+  const local = createAskHandler(retrieve, explain, hasEligibilityGuide);
+  const mock = t.mock.method(globalThis, "fetch", async () =>
+    Response.json({ ...await provider(valid).json(), padding: "a".repeat(131072) }));
+  const result = await (await local(request({ question }))).json();
+  assert.equal(mock.mock.callCount(), 1);
+  assert.equal(result.explanation, null);
+  assert.deepEqual(result.evidence, match.evidence);
+});
+
+test("provider-free Ask keeps the scheme across follow-ups and rejects unrelated requests", async t => {
+  const originalKey = process.env.GEMINI_API_KEY;
+  delete process.env.GEMINI_API_KEY;
+  t.after(() => {
+    if (originalKey !== undefined) process.env.GEMINI_API_KEY = originalKey;
+  });
+  const network = t.mock.method(globalThis, "fetch", () => assert.fail("unexpected provider request"));
+  const router = createRouter(listSchemes(), "https://mahadbt2.maharashtra.gov.in/farmer", interpret);
+  const ask = createAskHandler(router, explain, hasEligibilityGuide);
+  const answer = await (await ask(request({ question }))).json();
+  assert.equal(answer.localOnly, true);
+  assert.equal(answer.scheme.id, match.scheme.id);
+  assert.deepEqual(answer.evidence, match.evidence);
+  const followup = await (await ask(request({
+    question: "Financial aid details", schemeId: answer.scheme.id,
+  }))).json();
+  assert.equal(followup.scheme.id, answer.scheme.id);
+  assert.deepEqual(followup.evidence, retrieve("Eklavya Scholarship benefits").evidence);
+  const unrelated = await (await ask(request({ question: "Who won the IPL?", schemeId: answer.scheme.id }))).json();
+  assert.equal(unrelated.reason, "offTopic");
+  assert.equal(network.mock.callCount(), 0);
 });

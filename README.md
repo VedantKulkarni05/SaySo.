@@ -11,17 +11,17 @@ SaySo helps people in Maharashtra find government schemes, understand the requir
 ## Features
 
 - **Explore schemes** — Search by name or keyword, filter by category and department, and review benefits, documents and application steps.
-- **Check eligibility** — Walk through selected requirements for three college scholarships. Your answers stay in your browser. The department makes the final decision.
-- **Ask SaySo** — Ask questions in English, Marathi or Hindi and see the original scheme information alongside the answer. You can also dictate a question or listen to a short response.
+- **Check eligibility** — Walk through selected requirements for five college scholarships in English, Marathi or Hindi. Your answers stay in your browser. The department makes the final decision.
+- **Ask SaySo** — Ask questions in English, Marathi or Hindi and see the original scheme information alongside the answer. For five scholarships, you can check one requirement at a time inside chat. Private checks run in your browser with voice disabled.
 
 ## How Ask SaySo works
 
-SaySo searches reviewed JSON records by scheme name, department and keywords. When several departments use the same title, it asks you to choose one.
+SaySo matches your question to reviewed records. It handles common follow-ups locally and asks for clarification when several schemes match.
 
-- **Google Gemini** explains the selected public scheme details in your chosen language. SaySo uses your question to find records and sends only public scheme details and the target language to Gemini. Eligibility questions and requests with missing details use the official record directly.
-- **Sarvam AI** powers optional voice input and playback. Choose **Transcribe** to send a recording to Sarvam, then review the text before sending your question. **Read aloud** sends the response text to Sarvam on request.
+- **Google Gemini** can receive your general question after basic screening, your language, a public scheme catalogue and any active scheme or pending choices. Avoid sharing personal details. SaySo checks the returned references before requesting an explanation. Eligibility and missing information use the official record directly.
+- **Sarvam AI** powers optional voice input and playback. Recording stops after a pause where supported, or after 20 seconds. Choose **Transcribe** to send a recording to Sarvam, then review the text before sending your question. **Read aloud** sends the response text to Sarvam on request. If playback fails, you can try an installed device voice in the same language.
 
-Keyword matching can miss unfamiliar phrasing or return unrelated results. For best results, include the scheme name and what you need.
+Answers include source passages and retrieval dates. If Gemini is unavailable, SaySo uses local keyword search. For best results, include the scheme name and what you need.
 
 ## Run locally
 
@@ -45,6 +45,10 @@ SARVAM_API_KEY=
 
 Keep keys server-side, leave `.env.local` out of Git and restart the dev server after changes. Set `GEMINI_MODEL` to override the default `gemini-3.1-flash-lite`.
 
+### Search indexing
+
+Set `SITE_URL` to the public HTTPS origin before building production. Leave it blank locally and on previews. Without a public origin, pages request no indexing and the sitemap contains no URLs. Rebuild after changing the domain. Check `/robots.txt` and `/sitemap.xml` on the deployed site.
+
 ## Tech stack
 
 | Area | Tools |
@@ -57,11 +61,14 @@ Keep keys server-side, leave `.env.local` out of Git and restart the dev server 
 
 ## Development
 
+Run `npm run lint` and `npm run typecheck` for static checks. The [architecture guide](docs/architecture.md#development-checks) lists the offline test suites. See the [pipeline guide](pipeline/README.md) for data extraction and review.
+
+Check [provider status](http://localhost:3000/api/health) without spending API credits. The endpoint reports recent activity on the current server instance. A configured service shows `unknown` until it receives traffic.
+
+### Production smoke test
+
 ```bash
-npm run lint
-npm run typecheck
-npm run test:ask
-npm run test:voice
+SITE_URL=https://sayso.example npm run test:production
 ```
 
-The Ask and voice tests run without live provider calls. See the [architecture guide](docs/architecture.md) for search, eligibility checks, provider limits and testing. The [data pipeline guide](pipeline/README.md) covers extraction and review.
+The script builds the app and tests a temporary local server with Gemini and Sarvam disabled. It needs access to Google Fonts. Rebuild with the real public origin before deploying.

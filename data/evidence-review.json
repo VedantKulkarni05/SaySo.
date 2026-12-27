@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "pilots": {
+    "college-925991566d7fcbf4": {
+      "sourceSha256": "2114e92ccac3ae3b4aa454d7bc1b67e8b36c4fc8e8af9492c1ba30e3e71eebd1",
+      "captureSha256": [
+        "a7b9fde0f4652b634a35cd6c42e9f76b4e169157697b9d0797810024c634e7ea"
+      ],
+      "fields": [
+        "summary",
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "unmatchedFields": []
+    },
+    "college-a67f7636bfb59ee6": {
+      "sourceSha256": "0594f859bd7e4a53efd2c9be1e9aa370b13676897daecf4e66a5d75bda76b465",
+      "captureSha256": [
+        "6f4ae51dbf54c2c80b9c144791c9c2d8834f5f3e47f8e1e1bba470fe4c20c82b"
+      ],
+      "fields": [
+        "summary",
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "unmatchedFields": []
+    },
+    "college-a98f7c6a6e52ca15": {
+      "sourceSha256": "36bd08fe2c0c3a4df3fd5d5f998a5f94cc23664acb72f89c0b5005c758783716",
+      "captureSha256": [
+        "a7b9fde0f4652b634a35cd6c42e9f76b4e169157697b9d0797810024c634e7ea"
+      ],
+      "fields": [
+        "summary",
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "unmatchedFields": []
+    },
+    "college-4812f979cca7fcb8": {
+      "sourceSha256": "6cca460ee6e5c3a32f2589272e568688dc4b45ace9716cc897f265d96b1f49a5",
+      "captureSha256": [
+        "67a4b396b21c49ff7ee46962d73d62aa3195c5dbf56953880a996a6e897df1c7"
+      ],
+      "fields": [
+        "summary",
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "unmatchedFields": []
+    },
+    "college-e94e1c05b07e8ca8": {
+      "sourceSha256": "70a58087ab504bd3e5bf5270655091ed0d5b2f02e45f1cc25c945a8a24a0182b",
+      "captureSha256": [
+        "6f4ae51dbf54c2c80b9c144791c9c2d8834f5f3e47f8e1e1bba470fe4c20c82b"
+      ],
+      "fields": [
+        "summary",
+        "eligibility",
+        "benefits",
+        "documents",
+        "application"
+      ],
+      "unmatchedFields": []
+    }
+  }
+}

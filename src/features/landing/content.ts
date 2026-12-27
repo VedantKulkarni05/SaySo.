@@ -4,7 +4,7 @@ export const heroContent = {
   heading: "Government schemes,",
   emphasis: "in your own words.",
   description:
-    "Discover MahaDBT schemes for students, farmers, pensioners and other citizens in Marathi, Hindi or English.",
+    "Explore Maharashtra schemes, ask follow-up questions in English, Marathi or Hindi, and check selected scholarship requirements.",
   askLabel: "Ask SaySo",
   eligibilityLabel: "Check eligibility",
   suggestion: {
@@ -15,8 +15,7 @@ export const heroContent = {
 } as const;
 
 export const coverageContent = {
-  summary: "Phase 1 · Maharashtra · Initial source: MahaDBT 2.0",
-  /** Target languages; the locale routing layer currently enables English only. */
+  summary: "Maharashtra · MahaDBT 2.0 · Retrieved 24 December 2026",
   languages: [
     { locale: "en", label: "English" },
     { locale: "mr", label: "मराठी" },
@@ -24,13 +23,15 @@ export const coverageContent = {
   ],
 } as const;
 
+const collegeSource = "https://mahadbt2.maharashtra.gov.in/college-student";
+
 /** Figma category labels and official portal destinations, not verified scheme records. */
 export const categories = [
   {
     id: "college-student",
     title: "College students",
     description: "Higher education support",
-    officialHref: "https://mahadbt2.maharashtra.gov.in/college-student",
+    officialHref: collegeSource,
   },
   {
     id: "school-student",
@@ -75,50 +76,67 @@ export const categoriesContent = {
 export const productPreviewContent = {
   heading: "From a question to a clear next step.",
   description:
-    "You don't need to know the scheme name. Start by telling SaySo what you need help with.",
+    "Start with your situation. SaySo helps you find relevant schemes, understand the requirements and check selected scholarships one question at a time.",
   compactDescription:
-    "Tell SaySo what you need help with. You don't need to know the scheme name.",
+    "Find relevant schemes in your own words. Check selected scholarships one question at a time.",
   examplesLabel: "Try an example",
   conversationLabel: "Example conversation",
-  followupPlaceholder: "Ask a follow-up…",
   source: {
     title: "MahaDBT 2.0",
     href: "https://mahadbt2.maharashtra.gov.in/",
   },
 } as const;
 
-/**
- * Local, illustrative conversations only. The farmer example comes from Figma;
- * other examples explain how to find official information, not eligibility results.
- */
 export const previewExamples = {
-  general: {
-    label: "Which schemes can I apply for?",
+  postgraduate: {
+    href: collegeSource,
+    label: "Find a postgraduate scholarship",
     locale: "en",
-    question: "Which schemes can I apply for?",
-    heading: "Start with the right category.",
-    answer:
-      "Explore the categories on MahaDBT 2.0. Eligibility varies by scheme, so review the official requirements and documents before applying.",
+    topic: "postgraduate",
+    question: "I'm a postgraduate student. Are there any scholarships for me?",
+    heading: "Which stream did you graduate from?",
+    answer: "Several reviewed schemes mention postgraduate studies.",
+    continuation: {
+      reply: "Commerce.",
+      offer: "Eklavya Scholarship may be relevant. Would you like to check its requirements?",
+      consent: "Yes.",
+      question: "Is your parents’ combined annual income at most ₹75,000?",
+      note: "Answers stay in your browser. Confirm the remaining requirements on MahaDBT.",
+    },
   },
-  farmer: {
-    label: "What benefits can farmers get?",
+  eklavya: {
+    href: collegeSource,
+    label: "Find required documents",
     locale: "en",
-    question: "I'm a farmer in Maharashtra. How can I find schemes for farm equipment?",
-    heading: "Let's explore your options.",
+    topic: "documents",
+    question: "What documents do I need for Eklavya Scholarship?",
+    heading: "Keep three documents ready.",
     answer:
-      "Explore the Farmer category on MahaDBT 2.0. I can help you understand eligibility, benefits and required documents before you visit the official portal.",
+      "You’ll need an annual income certificate issued by the Tahsildar, last year’s mark sheet and your domicile certificate.",
   },
-  farmerMarathi: {
-    label: "शेतकऱ्यांसाठी कोणत्या योजना आहेत?",
+  eklavyaMarathi: {
+    href: collegeSource,
+    label: "एकलव्य शिष्यवृत्तीसाठी कागदपत्रे?",
     locale: "mr",
-    question: "शेतकऱ्यांसाठी कोणत्या योजना आहेत?",
-    heading: "चला, तुमचे पर्याय पाहूया.",
+    topic: "documents",
+    question: "एकलव्य शिष्यवृत्तीसाठी कोणती कागदपत्रे लागतात?",
+    heading: "ही तीन कागदपत्रे तयार ठेवा.",
     answer:
-      "MahaDBT 2.0 वरील शेतकरी विभागातील योजना पाहा. अर्ज करण्यापूर्वी प्रत्येक योजनेची पात्रता, लाभ आणि आवश्यक कागदपत्रे अधिकृत पोर्टलवर तपासा.",
+      "तहसीलदारांनी दिलेले वार्षिक उत्पन्नाचे प्रमाणपत्र, मागील वर्षाची गुणपत्रिका आणि अधिवास प्रमाणपत्र आवश्यक आहे.",
   },
 } as const;
 
 export type PreviewExampleId = keyof typeof previewExamples;
+
+/** Only public, predefined example IDs may prefill the Ask composer. */
+export function resolveLandingStarter(id: unknown) {
+  if (id === "discovery") return {
+    question: heroContent.suggestion.question, locale: "en", topic: "discovery",
+  } as const;
+  if (typeof id !== "string" || !Object.hasOwn(previewExamples, id)) return undefined;
+  const { question, locale, topic } = previewExamples[id as PreviewExampleId];
+  return { question, locale, topic };
+}
 
 export const guideContent = {
   heading: "Here's how SaySo helps.",
@@ -128,8 +146,8 @@ export const guideContent = {
       description: "Use everyday words in the language you feel comfortable with.",
     },
     {
-      title: "Understand your options",
-      description: "Get information about relevant schemes, eligibility and documents.",
+      title: "Find and check your options",
+      description: "Review scheme details and check requirements for five reviewed scholarships, one question at a time. Eligibility answers stay in your browser.",
     },
     {
       title: "Use the official portal",
@@ -141,7 +159,7 @@ export const guideContent = {
 export const sourcesContent = {
   heading: "Know where the information comes from.",
   description:
-    "For Phase 1, we’re starting with MahaDBT 2.0, Maharashtra’s official scheme portal. We’ll consider additional verified government sources as SaySo expands.",
+    "SaySo covers 126 reviewed schemes from MahaDBT 2.0, Maharashtra’s official scheme portal. We retrieved the information on 24 December 2026.",
   reminder: "Always confirm the latest rules and deadlines on the official portal before applying.",
   source: {
     authority: "Government of Maharashtra",
@@ -151,9 +169,9 @@ export const sourcesContent = {
     description: "Scheme rules · Eligibility · Benefits · Application guidance",
     evidenceHeading: "What you’ll find in SaySo answers",
     evidence: [
-      "Original scheme page",
+      "Official MahaDBT category page",
       "Eligibility and documents",
-      "Date last verified, when available",
+      "Date retrieved",
     ],
     actionLabel: "Visit official portal",
   },
@@ -171,12 +189,12 @@ export const faqContent = {
     {
       question: "Who can use SaySo?",
       answer:
-        "Students, farmers, pensioners, persons with disabilities, women, workers and other citizens can explore the relevant MahaDBT categories.",
+        "Anyone can browse the schemes. For farmers, SaySo links to the official MahaDBT portal because our collection doesn’t cover individual farming schemes.",
     },
     {
       question: "Which languages can I use?",
       answer:
-        "English is currently available. Marathi and Hindi support is planned, so you’ll be able to ask questions in your preferred language.",
+        "You can ask questions in English, Marathi or Hindi in Ask SaySo. Official source documents remain in their original language.",
     },
     {
       question: "Can I apply for a scheme through SaySo?",
@@ -191,7 +209,7 @@ export const faqContent = {
     {
       question: "Can SaySo confirm that I qualify?",
       answer:
-        "No. SaySo provides guidance based on available official information. The department makes the final eligibility and application decision.",
+        "No. SaySo can guide you through selected requirements for five reviewed scholarships. Your eligibility answers stay in your browser. The department makes the final eligibility and application decision.",
     },
   ],
 } as const;

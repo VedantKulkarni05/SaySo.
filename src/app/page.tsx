@@ -1,5 +1,6 @@
+import { pageMetadata } from "@/lib/seo";
 import { Footer } from "@/components/layout/footer";
-import { Navbar, type LandingSection } from "@/components/layout/navbar";
+import { Navbar } from "@/components/layout/navbar";
 import { CategoriesSection } from "@/features/landing/components/categories-section";
 import { ProductPreview } from "@/features/landing/components/product-preview";
 import { CoverageStrip } from "@/features/landing/components/coverage-strip";
@@ -10,7 +11,8 @@ import { SmoothScroll } from "@/components/motion/smooth-scroll";
 import { LandingMotion } from "@/features/landing/components/landing-motion";
 import { FaqSection } from "@/features/landing/components/faq-section";
 
-const availableSections: readonly LandingSection[] = ["explore-schemes", "how-it-works", "sources", "faq"];
+export const metadata = pageMetadata("/", "SaySo | Maharashtra Government Schemes",
+  "Explore MahaDBT schemes, check scholarship eligibility and ask about benefits and documents in English, Marathi or Hindi.");
 
 export default function Home() {
   return (
@@ -21,10 +23,10 @@ export default function Home() {
         Skip to main content
       </a>
       {/* On desktop, the sticky header shares the content grid cell so it floats over the hero. */}
-      <Navbar askHref="/ask" availableSections={availableSections} className="lg:col-start-1 lg:row-start-1 lg:self-start" />
+      <Navbar className="lg:col-start-1 lg:row-start-1 lg:self-start" />
       <div className="min-w-0 lg:col-start-1 lg:row-start-1">
         <main id="main-content" data-scroll-target tabIndex={-1} className="min-w-0 lg:pt-6">
-          <HeroSection askHref="/ask" eligibilityHref="/eligibility" suggestionHref="/ask?starter=discovery" />
+          <HeroSection />
           <CoverageStrip />
           <CategoriesSection />
           <ProductPreview />
@@ -32,7 +34,7 @@ export default function Home() {
           <SourcesSection />
           <FaqSection />
         </main>
-        <Footer askHref="/ask" availableSections={availableSections} artworkSrc="/artwork/HalftoneTajmahal.png" />
+        <Footer />
       </div>
     </div>
   );

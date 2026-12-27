@@ -18,11 +18,15 @@
     "eligibility:check": "node scripts/check-eligibility.mjs",
     "pretest:eligibility": "node scripts/check-eligibility.mjs --build",
     "test:eligibility": "node --experimental-strip-types --test tests/unit/eligibility.test.mjs tests/unit/eligibility-engine.test.mjs && python3 -m unittest discover -s tests/unit -p test_eligibility.py",
+    "test:health": "node --experimental-strip-types --test tests/unit/provider-health.test.mjs",
     "test:voice": "node --experimental-strip-types --test tests/unit/voice.test.mjs",
     "pretest:ask": "npm run data:build",
-    "test:ask": "node --experimental-strip-types --test tests/unit/ask-retrieval.test.mjs tests/unit/ask-api.test.mjs",
+    "test:ask": "node --experimental-strip-types --test tests/unit/ask-retrieval.test.mjs tests/unit/ask-api.test.mjs tests/unit/ask-intent.test.mjs tests/unit/ask-conversation.test.mjs tests/unit/ask-cache.test.mjs",
+    "eval:ask": "npm run data:build && node --experimental-strip-types scripts/evaluate-ask.mjs",
     "pretest:schemes": "npm run data:build",
-    "test:schemes": "node --experimental-strip-types --test tests/unit/schemes.test.mjs",
+    "test:schemes": "node --experimental-strip-types --test tests/unit/schemes.test.mjs tests/unit/seo.test.mjs",
+    "pretest:production": "npm run data:build",
+    "test:production": "node scripts/test-production.mjs",
     "pretypecheck": "npm run data:build"
   },
   "dependencies": {

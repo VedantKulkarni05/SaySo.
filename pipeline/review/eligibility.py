@@ -6,6 +6,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 PILOT = {
+    "college-4812f979cca7fcb8": ("summary", "Confirm institutional recognition and merit selection with the department."),
+    "college-e94e1c05b07e8ca8": ("summary", "Confirm institutional recognition and merit selection with the department."),
     "college-a98f7c6a6e52ca15": ("summary", "Confirm the recognised college and location criteria with MahaDBT."),
     "college-925991566d7fcbf4": ("benefits", "Confirm whether a new application in Class 12 is accepted."),
     "college-a67f7636bfb59ee6": ("summary", "Confirm postgraduate admission requirements with MahaDBT."),
@@ -18,10 +20,20 @@ def check(field, operator, value):
 
 def suggest(line):
     """Only complete recognised sentences can produce a proposed check."""
+    if line == "Student must be pursuing Undergraduation in Physics/Maths":
+        return {"checks": [check("physicsOrMathsUndergraduate", "eq", True)]}
+    if line == "Need to passed 10th standard exam from The State Government Vidyanikethan only.":
+        return {"checks": [check("stateVidyaniketanClass10", "eq", True)]}
+    if line == "Need to get 60% marks in 10th standard.":
+        return {"blocked": "Confirm whether 60% in Class 10 is a minimum."}
+    if line == "Need to get in 12th std with atleast 60% in science exam and more than 60% in Maths & Physics.":
+        return {"blocked": "Class 12 requires at least 60% in Science and more than 60% in Maths and Physics. Confirm how the subject marks are calculated."}
     if line in ("Applicant must be studying in Class 11 or 12.",
                 "Students must be Studying in 11th or 12th"):
         return {"checks": [check("currentClass", "in", [11, 12])]}
     if line in ("Student should be resident of Maharashtra",
+                "The applicant must be a resident of the Maharashtra State",
+                "The applicant must be a resident of the Maharashtra State.",
                 "The applicant must be a resident of Maharashtra State."):
         return {"checks": [check("maharashtraResident", "eq", True)]}
     if line == "Student should belong to SC":
@@ -65,6 +77,14 @@ def draft(raw):
             for line in text.splitlines():
                 if line.strip():
                     criteria.append({"section": section, "evidence": line, **suggest(line)})
+    if scheme["id"] == "college-e94e1c05b07e8ca8":
+        for line in ("• Beneficiary Category: all category (only UG students)", "• 11-12th Rs. 100 per month."):
+            if line not in scheme["benefits"][0].splitlines():
+                raise ValueError("Review Vidyaniketan study levels again")
+        criteria.append({"section": "benefits", "evidence": "• Beneficiary Category: all category (only UG students)",
+                         "blocked": "The record says undergraduate students only but also lists Classes 11 and 12. Confirm the eligible study level."})
+        criteria.append({"section": "benefits", "evidence": "• 11-12th Rs. 100 per month.",
+                         "manual": "The benefit for Classes 11 and 12 needs confirmation."})
     context = scheme[field]
     criteria.append({"section": field, "evidence": context if isinstance(context, str) else context[0].splitlines()[0],
                      "manual": reason})

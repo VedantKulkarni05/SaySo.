@@ -1,7 +1,6 @@
 import { Icon } from "@/components/ui/icon";
 import Link from "next/link";
-import { Button, ButtonLink } from "@/components/ui/button";
-import { LanguageSwitcher, type Locale } from "@/components/ui/language-switcher";
+import { ButtonLink } from "@/components/ui/button";
 
 const sections = [
   { id: "explore-schemes", label: "Explore schemes", compactLabel: "Explore" },
@@ -10,14 +9,9 @@ const sections = [
   { id: "faq", label: "FAQ", compactLabel: "FAQ" },
 ] as const;
 
-export type LandingSection = (typeof sections)[number]["id"];
+type LandingSection = (typeof sections)[number]["id"];
 
 type NavbarProps = {
-  locale?: Locale;
-  localeHrefs?: Partial<Record<Locale, string>>;
-  /** Only expose destinations that have already been implemented. */
-  availableSections?: readonly LandingSection[];
-  askHref?: string;
   schemePage?: boolean;
   className?: string;
 };
@@ -29,29 +23,14 @@ function SectionLink({
   id,
   label,
   compact,
-  available,
 }: {
   id: LandingSection;
   label: string;
   compact?: boolean;
-  available: boolean;
 }) {
   const classes = compact
     ? "flex min-h-11 w-full items-center justify-center rounded-control bg-subtle px-2 py-3.5 text-center text-label leading-4.5 font-medium"
     : "inline-flex items-center rounded-control text-nav font-medium whitespace-nowrap";
-
-  if (!available) {
-    return (
-      <span
-        role="link"
-        aria-disabled="true"
-        title="This section is not available yet"
-        className={`${classes} cursor-not-allowed text-muted`}
-      >
-        {label}
-      </span>
-    );
-  }
 
   const linkClasses = `${classes} ${focusClasses} text-foreground transition-colors hover:text-accent motion-reduce:transition-none`;
   if (id === "explore-schemes") {
@@ -67,13 +46,9 @@ function SectionLink({
 
 /**
  * Landing-page header. The desktop design is a floating pill; on tablet and
- * mobile the compact language header and section shortcuts form two rows.
+ * mobile the compact header and section shortcuts form two rows.
  */
 export function Navbar({
-  locale = "en",
-  localeHrefs,
-  availableSections = [],
-  askHref,
   schemePage = false,
   className = "",
 }: NavbarProps) {
@@ -96,32 +71,15 @@ export function Navbar({
                 <SectionLink
                   id={id}
                   label={label}
-                  available={availableSections.includes(id)}
                 />
               </li>
             ))}
           </ul>
         </nav>
 
-        <div className="flex shrink-0 items-center gap-3.5">
-          <LanguageSwitcher locale={locale} hrefs={localeHrefs} />
-
-          <div className="hidden lg:block">
-            {askHref ? (
-              <ButtonLink href={askHref} className="whitespace-nowrap">
-                Ask SaySo <Icon name="arrowRight" size={16} />
-              </ButtonLink>
-            ) : (
-              <Button
-                disabled
-                title="Ask SaySo is not available yet"
-                className="whitespace-nowrap"
-              >
-                Ask SaySo <Icon name="arrowRight" size={16} />
-              </Button>
-            )}
-          </div>
-        </div>
+        <ButtonLink href="/ask" className="whitespace-nowrap">
+          Ask SaySo <Icon name="arrowRight" size={16} />
+        </ButtonLink>
       </div>
 
       <nav
@@ -137,7 +95,6 @@ export function Navbar({
                   id={section.id}
                   label={section.compactLabel}
                   compact
-                  available={availableSections.includes(section.id)}
                 />
               </li>
             ) : null,

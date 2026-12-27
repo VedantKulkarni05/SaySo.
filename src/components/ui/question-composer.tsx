@@ -5,6 +5,7 @@ type QuestionComposerProps = {
   variant?: "default" | "preview";
   placeholder?: string;
   inputLabel?: string;
+  inputId?: string;
   speakLabel?: string;
   sendLabel?: string;
 } & (
@@ -35,6 +36,7 @@ export function QuestionComposer({
   variant = "default",
   placeholder = "Ask your question…",
   inputLabel = "Your question",
+  inputId,
   speakLabel = "Speak",
   sendLabel = "Send",
 }: QuestionComposerProps) {
@@ -47,7 +49,7 @@ export function QuestionComposer({
   const preview = variant === "preview";
   const actionClasses = preview
     ? "min-h-8 shrink-0 rounded-pill px-2 py-1.5 text-label font-semibold lg:p-2.25"
-    : "min-h-11 rounded-card px-3 text-nav font-semibold text-primary-foreground sm:px-6";
+    : "min-h-11 min-w-11 rounded-card px-3 text-nav font-semibold text-primary-foreground sm:px-6";
   const focusClasses =
     "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent disabled:cursor-not-allowed disabled:opacity-50";
 
@@ -70,6 +72,7 @@ export function QuestionComposer({
         <span className={preview ? undefined : "max-sm:sr-only"}>{speakLabel}</span>
       </button>}
       <input
+        id={inputId}
         maxLength={500}
         autoComplete="off"
         type="text"
@@ -89,7 +92,7 @@ export function QuestionComposer({
         disabled={disabled || !value.trim()}
         className={`${actionClasses} ${focusClasses} inline-flex items-center justify-center gap-1.5 order-3 ml-auto shrink-0 whitespace-nowrap bg-dark-surface text-primary-foreground`}
       >
-        {sendLabel}
+        <span className={preview ? undefined : "max-sm:sr-only"}>{sendLabel}</span>
         {!preview && <Icon name="send" size={18} />}
       </button>
     </form>

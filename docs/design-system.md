@@ -41,8 +41,6 @@ All three are configured through `next/font/google` with font swapping. The firs
 | Compact editorial accent | `text-editorial-compact` | 38 / 47px |
 | Desktop editorial accent | `text-editorial` | 79 / 92px |
 
-These are the initial shared styles, not an exhaustive inventory of every text layer. Use the specific Figma screen as the source of truth for locale-specific hero sizing and one-off text roles.
-
 ## Shape, spacing and elevation
 
 | Utility | Value |
@@ -61,57 +59,21 @@ These are the initial shared styles, not an exhaustive inventory of every text l
 
 Use Tailwind's native 4px spacing scale for common gaps and padding. Only introduce named spacing tokens where a dimension has a clear recurring purpose.
 
-## Initial shared components
+## Shared components
 
-- `Button` (native button), `ButtonLink` (Next.js link): primary and secondary Figma pill variants (4:19, 4:21, 12:93, 12:95). Use a link for navigation and a button for user actions.
-- `QuestionSuggestion`: semantic, keyboard-accessible question chip (4:23).
-
-The focus, hover, disabled, and reduced-motion behavior are implementation additions that complement the Figma base states. Shared primitives live in `src/components/ui/`. Features own their business logic and page-specific compositions.
-
-```tsx
-import { Button, ButtonLink } from "@/components/ui/button";
-
-<Button type="submit">Continue</Button>
-<ButtonLink href="/eligibility" variant="secondary">
-  Check eligibility
-</ButtonLink>
-```
-
-Avoid repeating raw hex values in TSX or adding components that are just wrappers around a single utility. Add new tokens and variants only when the approved designs establish a recurring pattern.
+Use `ButtonLink` for navigation and `Button` for actions. Shared controls live in `src/components/ui/`. Features own the request logic, eligibility evaluation and answer state.
 
 ## Landing navigation
 
 `src/components/layout/navbar.tsx` follows the desktop floating navigation (Figma 4:33, prototype 40:854) and tablet/mobile two-row design (24:396, 24:408, 6:32, 23:395; prototype 40:857). It is sticky, uses a 1216px maximum width, and switches to the compact header below Tailwind's `lg` breakpoint. The text wordmark matches the Figma navbar rather than the separate app-icon lockup.
 
-The reusable `LanguageSwitcher` accepts the active locale and localized page URLs from the future routing layer. English is active until translations are implemented; unavailable languages are disabled.
-
-Pass only implemented destinations to the navbar. The initial placeholder deliberately disables section shortcuts and Ask SaySo instead of linking to missing content or returning 404s. Once the landing sections and Ask page are ready:
-
-```tsx
-<Navbar
-  locale="en"
-  availableSections={["explore-schemes", "how-it-works", "sources", "faq"]}
-  askHref="/ask"
-/>
-```
-
-Those section IDs are the contract for the landing page; provide scroll clearance for the sticky header when implementing them. The desktop/header navigation uses `text-nav`, `text-wordmark`, and `max-w-navbar`; mobile uses `text-wordmark-compact`.
+The navbar links to `/schemes`, `/ask` and the guide, sources and FAQ on the home page. The compact guide layout hides the extra row of section shortcuts. In Ask SaySo and Check Eligibility, `LanguageSwitcher` changes the interface language between English, Marathi and Hindi while preserving active guide answers. Official English passages retain English language markup.
 
 ## Footer
 
 `src/components/layout/footer.tsx` implements the responsive Figma footer (desktop 4:145, tablet 24:526, mobile 6:135). It includes the final CTA, grouped navigation, MahaDBT 2.0 link, independent-guide disclaimer, and decorative artwork.
 
-Pass the same implemented destinations as the navbar. The current home page enables all four landing-section anchors, the back-to-top link and the official-portal link. The Ask CTA remains disabled until its destination exists.
-
-```tsx
-<Footer
-  availableSections={["explore-schemes", "how-it-works", "sources", "faq"]}
-  askHref="/ask"
-  artworkSrc="/artwork/HalftoneTajmahal.png"
-/>
-```
-
-The artwork uses the locally supplied `public/artwork/HalftoneTajmahal.png` original and Next.js image optimization. The image area reserves 190px on phones, 300px on tablets and 390px on desktop, with the Figma warm gradient and responsive cropping. Omitting `artworkSrc` intentionally keeps the same empty slot without rendering a broken image. The source artwork is large; retain the original, and evaluate an optimized source export before committing if repository size becomes a concern.
+The footer links to Ask SaySo, Explore schemes, landing sections and the official portal. The decorative image at `public/artwork/HalftoneTajmahal.png` loads lazily.
 
 The footer uses shared `rounded-panel`, `text-body-emphasis` and `text-brand-purpose` tokens alongside `text-footer-heading` and `text-footer-accent` (with compact variants). The gradient lives in the `footer-artwork-fade` utility, referencing the existing subtle color token.
 
@@ -119,47 +81,26 @@ The footer uses shared `rounded-panel`, `text-body-emphasis` and `text-brand-pur
 
 | Component | Purpose | Figma reference |
 | --- | --- | --- |
-| `CategoryCard` | Responsive detailed card/compact row; navigates via `href` or opens a preview via `onSelect` | 20:367, 50:854 |
+| `CategoryCard` | Responsive detailed card/compact row; navigates via `href` | 20:367, 50:854 |
 | `FaqItem` | Keyboard-accessible native accordion; accepts question and answer content | 20:451 |
 | `Dialog` | Native modal with close button, Escape and focus handling | 20:371 |
-| `ChoiceButton` | Full-width eligibility category option, link or action | 82:1088 |
 | `RadioGroup` | Native radio tiles; controlled or uncontrolled | 82:1157 |
 | `StepProgress` | Step indicator with a zero-based current step | 82:1073 |
 | `QuestionComposer` | Controlled question field, submit handler and optional voice handler | 62:1233 |
 | `Notice` | Neutral, verification and positive guidance blocks | 68:918, 82:1227 |
 | `SourceCard` | Official-source citation card with external portal link | 62:1295, 82:1241 |
 
-The compact category rows are intended to be grouped in a bordered, rounded wrapper with dividers between rows; desktop cards provide their own border. The composer exposes handlers rather than making Gemini/Sarvam requests. Eligibility choices collect values rather than evaluating eligibility. Source cards take a source URL from verified data; do not hardcode example scheme content or infer that someone qualifies.
+Use `QuestionSuggestion` for follow-ups and `FactEvidence` for expandable source quotes. Keep source wording and retrieval dates visible when changing languages. FAQ disclosures work without JavaScript.
 
-Components remain presentational except where a browser API is required (the dialog). Compose callback-based controls inside client features. FAQ disclosures work without JavaScript. Pass labels and content from locale messages once localization is implemented.
+## Landing page
 
-## Landing page — hero and coverage (Phase 1)
+The route in `src/app/page.tsx` composes sections from `src/features/landing/`. Shared copy, portal destinations and sample conversations live in `content.ts`.
 
-The landing-specific composition lives in `src/features/landing/`. Static approved copy lives in `content.ts`; this copy is not a source of individual scheme data. The route continues to compose sections in `src/app/page.tsx`.
-
-- `HeroSection`: matches the desktop (4:32), tablet (24:415) and mobile (6:40) layouts. The desktop navbar floats over the same grid cell as the content while remaining sticky; compact layouts retain the normal header flow. The original `public/artwork/HalftoneMumbai.png` is a full hero backdrop on desktop and a 16:9 rounded image below the actions on compact screens. The desktop backdrop uses the token-based `hero-readability-fade` utility. The desktop suggested-question card is part of the hero, not a working chat.
-- `CoverageStrip`: matches the desktop (4:62), tablet (24:431) and mobile (6:58) layouts. It presents the Phase 1 geographic/source scope and target languages; it does not indicate that Marathi and Hindi routing are already implemented.
-- Hero accents use the existing display/editorial typography and shared CTA buttons. `text-hero-description` and `text-question` define the remaining recurring text roles.
-
-The hero links to the scholarship chooser at `/eligibility`. Ask remains disabled until its route exists. The suggested question links to the product preview.
-
-## Landing page — scheme discovery and product preview (Phase 2)
-
-- `CategoriesSection` links each category to the filtered scheme directory. Reviewed scheme details link directly to their guided check. All details show published criteria and the official source.
-- `ProductPreview` (desktop 4:97, tablet 24:453, mobile 6:88) uses the approved farmer conversation by default. The three example buttons select local illustrative conversations, with an accessible selected state and live region. This is an intentional local interaction in place of the prototype's example-button navigation: no personal questions, Gemini, Sarvam, API calls or eligibility results are involved. The compact composer is visibly disabled. The Marathi example demonstrates the target language, not active locale routing.
-- `Button` and `ButtonLink` support the compact size and soft variant for the modal. `QuestionComposer` supports a preview presentation and a disabled-only state; `SourceCard` supports a compact presentation. Their existing defaults are unchanged.
-- `content.ts` owns the category labels, approved portal links and example copy. Actual scheme records and eligibility logic remain in the future data/domain features.
-- The hero suggested-question link scrolls to `#product-preview`; all four landing-section links are now active.
-
-## Landing page — guide, official source and FAQ (Phases 3–4)
-
-- `HowItWorksSection` (4:130, 24:484, 6:121): ordered three-step guide with desktop cards and stacked tablet/mobile rows.
-- `SourcesSection` (10:103, 24:498, 10:162): official-source story and MahaDBT 2.0 proof panel, including the portal link and planned citation details.
-- `FaqSection` (10:116, 24:516, 10:171): six native `FaqItem` disclosures using the original Figma questions and answers, with small copy adjustments to distinguish planned functionality from currently available features.
-- `Icon`: a shared, typed Hugeicons wrapper for consistent decorative action icons. Icons inherit text color, use a consistent stroke weight and are hidden from assistive technology; interactive controls retain descriptive labels.
-- `CategoryPreviewDialog`: deferred with `next/dynamic` in the client-side category section and conditionally rendered on the first category selection. A transition preserves the existing UI during the import. The static guide, sources and FAQ remain server-rendered. The hero artwork is preloaded; footer artwork uses native image lazy loading. Both use Next.js image optimization.
-
-All landing section anchors are enabled in the route and respect the sticky header. Ask, eligibility, actual scheme retrieval and locale routing are still separate work.
+- The hero (4:32, 24:415, 6:40) uses `HalftoneMumbai.png` as a desktop backdrop with `hero-readability-fade` and a rounded image on compact screens. The actions lead to `/ask` and `/eligibility`. The suggested question opens `/ask?starter=discovery`.
+- The coverage strip (4:62, 24:431, 6:58) shows the source, retrieval date and supported chat languages.
+- Category cards open filtered results in Explore schemes. The farmer category directs visitors to MahaDBT for details.
+- The interactive preview switches between local examples without sending requests. The default example demonstrates the postgraduate discovery and private eligibility journey. The document examples use the Eklavya Scholarship document list. Each example links to Ask with a predefined, editable starting question and language.
+- The guide, official source panel (10:103, 24:498, 10:162) and FAQ (10:116, 24:516, 10:171) explain the workflow, data coverage and limits of eligibility guidance.
 
 ## Motion and scrolling
 

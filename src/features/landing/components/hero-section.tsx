@@ -1,62 +1,27 @@
 import { Icon } from "@/components/ui/icon";
 import Image from "next/image";
 import Link from "next/link";
-import { Button, ButtonLink } from "@/components/ui/button";
+import { ButtonLink } from "@/components/ui/button";
 import { heroContent } from "../content";
 
-type HeroSectionProps = {
-  /** Enable Ask once its route exists. */
-  askHref?: string;
-  eligibilityHref: string;
-  /** Link to the product preview, or the future Ask flow with a prefilled question. */
-  suggestionHref?: string;
-};
-
-function SuggestedQuestion({ href }: { href?: string }) {
+function SuggestedQuestion() {
   const { suggestion } = heroContent;
-  const actionClasses =
-    "inline-flex w-fit items-center gap-2 rounded-control text-nav font-semibold text-accent";
-  const action = (
-    <>
-      {suggestion.actionLabel} <Icon name="arrowRight" size={16} />
-    </>
-  );
-
-  const SuggestionLink = href?.startsWith("/#") ? "a" : Link;
-
   return (
     <div className="relative z-10 hidden justify-end pt-20 lg:mt-auto lg:flex">
       <aside className="motion-suggested-question flex w-full max-w-94 flex-col gap-2.25 rounded-popover border border-border bg-surface p-5 text-left shadow-popover">
         <p className="text-label leading-4.5 font-medium text-muted">{suggestion.label}</p>
         <p className="text-question font-semibold text-foreground">{suggestion.question}</p>
-        {href ? (
-          <SuggestionLink
-            href={href}
-            className={`${actionClasses} hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent`}
-          >
-            {action}
-          </SuggestionLink>
-        ) : (
-          <span
-            role="link"
-            aria-disabled="true"
-            title="Ask SaySo is not available yet"
-            className={`${actionClasses} cursor-not-allowed opacity-60`}
-          >
-            {action}
-          </span>
-        )}
+        <Link href="/ask?starter=discovery"
+          className="inline-flex w-fit items-center gap-2 rounded-control text-nav font-semibold text-accent hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
+          {suggestion.actionLabel} <Icon name="arrowRight" size={16} />
+        </Link>
       </aside>
     </div>
   );
 }
 
 /** The original Mumbai artwork is a desktop backdrop and a compact image below the CTAs. */
-export function HeroSection({
-  askHref,
-  eligibilityHref,
-  suggestionHref,
-}: HeroSectionProps) {
+export function HeroSection() {
   return (
     <section
       aria-labelledby="hero-heading"
@@ -70,6 +35,7 @@ export function HeroSection({
           src="/artwork/HalftoneMumbai.png"
           alt=""
           fill
+          quality={65}
           preload
           sizes="(min-width: 768px) calc(100vw - 48px), calc(100vw - 24px)"
           className="object-cover lg:object-left-bottom"
@@ -95,22 +61,16 @@ export function HeroSection({
         </p>
 
         <div className="mt-4 flex flex-wrap items-center justify-center gap-2 lg:mt-6 lg:gap-3">
-          {askHref ? (
-            <ButtonLink href={askHref} className="whitespace-nowrap">
-              {heroContent.askLabel} <Icon name="arrowRight" size={16} />
-            </ButtonLink>
-          ) : (
-            <Button disabled title="Ask SaySo is not available yet" className="whitespace-nowrap">
-              {heroContent.askLabel} <Icon name="arrowRight" size={16} />
-            </Button>
-          )}
-          <ButtonLink href={eligibilityHref} variant="secondary" className="whitespace-nowrap">
+          <ButtonLink href="/ask" className="whitespace-nowrap">
+            {heroContent.askLabel} <Icon name="arrowRight" size={16} />
+          </ButtonLink>
+          <ButtonLink href="/eligibility" variant="secondary" className="whitespace-nowrap">
             {heroContent.eligibilityLabel}
           </ButtonLink>
         </div>
       </div>
 
-      <SuggestedQuestion href={suggestionHref} />
+      <SuggestedQuestion />
     </section>
   );
 }

@@ -1,4 +1,4 @@
-export const maxSeconds = 20;
+const maxSeconds = 20;
 const rate = 16000;
 
 export function encodeWav(samples: Float32Array) {
@@ -35,7 +35,10 @@ export async function record(signal: AbortSignal, onStart: (stop: () => void) =>
     signal.throwIfAborted();
     const recorder = new MediaRecorder(stream);
     const chunks: Blob[] = [];
+    let dispose: (() => void) | undefined;
+    let silent = false;
     const stop = () => {
+      dispose?.();
       if (recorder.state !== "inactive") recorder.stop();
       release();
     };
@@ -47,17 +50,84 @@ export async function record(signal: AbortSignal, onStart: (stop: () => void) =>
         recorder.onerror = () => reject(new Error("Recording failed"));
         recorder.onstop = () => resolve();
         recorder.start();
+        dispose = monitorInput(stream, empty => {
+          silent = empty;
+          stop();
+        });
         onStart(stop);
       });
     } finally {
+      dispose?.();
       clearTimeout(timeout);
       signal.removeEventListener("abort", stop);
     }
     signal.throwIfAborted();
+    if (silent) throw new Error("silent");
     const context = new OfflineAudioContext(1, maxSeconds * rate, rate);
     const decoded = await context.decodeAudioData(await new Blob(chunks).arrayBuffer());
     return encodeWav(decoded.getChannelData(0));
   } finally {
     release();
+  }
+}
+
+// Each sample represents 50 ms. Require several voiced frames so a single
+// click cannot arm the trailing-silence timer. Count samples, not wall time,
+// so a suspended audio context or throttled tab cannot manufacture silence.
+export function createSilenceDetector() {
+  let floor = 0.004;
+  let voiced = 0;
+  let quiet = 0;
+  let frames = 0;
+  let started = false;
+  return (rms: number) => {
+    frames++;
+    // Seed from modest ambient noise, keeping immediate speech detectable.
+    if (frames === 1) floor = Math.max(floor, Math.min(0.01, rms));
+    const loud = rms >= Math.max(0.012, floor * (started ? 2 : 3));
+    if (loud) {
+      voiced++;
+      if (voiced >= 4) started = true;
+      quiet = 0;
+    } else {
+      floor += (rms - floor) * (rms < floor ? 0.25 : 0.04);
+      voiced = 0;
+      quiet++;
+    }
+    if (started && quiet >= 30) return "finished";
+    if (!started && frames >= 120 && quiet >= 10) return "silent";
+  };
+}
+
+function monitorInput(stream: MediaStream, finish: (empty: boolean) => void) {
+  if (typeof AudioContext === "undefined") return;
+  let context: AudioContext | undefined;
+  let timer: ReturnType<typeof setInterval> | undefined;
+  const dispose = () => {
+    clearInterval(timer);
+    if (context && context.state !== "closed") void context.close().catch(() => {});
+    context = undefined;
+  };
+  try {
+    const audio = new AudioContext();
+    context = audio;
+    const analyser = audio.createAnalyser();
+    analyser.fftSize = 2048;
+    audio.createMediaStreamSource(stream).connect(analyser);
+    if (audio.state === "suspended") void audio.resume().catch(dispose);
+    const buffer = new Float32Array(analyser.fftSize);
+    const detect = createSilenceDetector();
+    timer = setInterval(() => {
+      if (audio.state !== "running") return;
+      analyser.getFloatTimeDomainData(buffer);
+      let power = 0;
+      for (const sample of buffer) power += sample * sample;
+      const result = detect(Math.sqrt(power / buffer.length));
+      if (result) finish(result === "silent");
+    }, 50);
+    return dispose;
+  } catch {
+    // Audio analysis is optional. Manual stop and the hard limit still apply.
+    dispose();
   }
 }
